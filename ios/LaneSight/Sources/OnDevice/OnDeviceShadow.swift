@@ -140,6 +140,16 @@ enum OnDeviceShadow {
                         mph = nil; avgFoulToPins = nil; basis = "unavailable"
                         engineDisagree = true
                         note = String(format: "ENGINE_DISAGREE classical=%.2f learned=%.2f", c, l)
+                    } else if let c = cAvg, lAvg == nil, ltrack.points.count >= 6, ltrack.impactT == nil {
+                        // DEC-136 pin-contact disagree guard: classical found a pin contact but the learned detector
+                        // TRACKED the ball and could NOT confirm one. The classical deck-motion changepoint can latch
+                        // a late/spurious pin-settle (IMG_8968: 12 mph for a 17 mph ball) that the learned path
+                        // correctly withholds; when the two engines disagree on WHETHER contact happened, withhold —
+                        // never ship the lone classical number. (Requires a real learned track so a mere learned
+                        // tracking miss can't force a withhold.)
+                        mph = nil; avgFoulToPins = nil; basis = "unavailable"
+                        engineDisagree = true
+                        note = String(format: "ENGINE_DISAGREE classical=%.2f learned=no-contact", c)
                     } else if cAvg == nil, let l = lAvg {
                         mph = lsp.mph; avgFoulToPins = l; basis = lsp.basis
                         note = "learned-fallback: " + lsp.note
