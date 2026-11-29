@@ -71,7 +71,13 @@ final class OnDeviceFormGateTests: XCTestCase {
             throw XCTSkip("pose_landmarker_heavy.task not in the test bundle (gitignored) — add it to run the gate.")
         }
 
-        let clips = ["IMG_8824", "IMG_8825", "IMG_8826", "IMG_8846", "IMG_8847", "IMG_8848", "IMG_8980"]
+        // Default: the labeled parity set. `TEST_RUNNER_LS_FORM_CLIPS=IMG_x,IMG_y` runs ARBITRARY clips (no labels/
+        // golden needed) — the label-gated assertions below self-skip when a label is absent, so unlabeled clips just
+        // report their measured form metrics (for e.g. the Ruby comparison). Clips must be bundled in FormGateClips/.
+        var clips = ["IMG_8824", "IMG_8825", "IMG_8826", "IMG_8846", "IMG_8847", "IMG_8848", "IMG_8980"]
+        if let allow = ProcessInfo.processInfo.environment["LS_FORM_CLIPS"], !allow.isEmpty {
+            clips = allow.split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }
+        }
         print("ONDEV_FORM_GATE_BEGIN")
         var found = 0
         for clip in clips {
@@ -167,6 +173,8 @@ final class OnDeviceFormGateTests: XCTestCase {
                 "n_strikes": strikes.count, "plants_visible": visible.count,
                 "plant_df_vs_label": plantDf.map { ($0 * 10).rounded() / 10 },
                 "swing_source": a1.swingSource, "events": evRows,
+                // full measured metric values (backswing_time/downswing_time/approach_time/… ) for the Ruby compare.
+                "metrics": a1.metrics.reduce(into: [String: Any]()) { if let v = $1.value.value { $0[$1.key] = v } },
             ]
             if let data = try? JSONSerialization.data(withJSONObject: row),
                let s = String(data: data, encoding: .utf8) { print("ONDEV_FORM_GATE_ROW \(s)") }
