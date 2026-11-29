@@ -1,7 +1,7 @@
 # LaneSight Decision Log
 Status: CANONICAL  
-Version: 1.92  
-Last Updated: 2026-11-23  
+Version: 1.93  
+Last Updated: 2026-11-29  
 Owner: Shayne  
 Supersedes: v1.90 (+ DEC-132 pin contact measured visually, never from audio — renumbered from DEC-131 on the form-ondevice merge)
 
@@ -1854,6 +1854,30 @@ ground-truth labels, so it is the honest headline.
 Active Session rings, and the shot-card "Avg speed" headline).
 **Relates to:** DEC-134 (strict speed), DEC-031 (Accuracy), DEC-027/028 (rev factor validation), DEC-034 (Specto board
 gate), DEC-064/112 (foul→pins average), DEC-030 (release = secondary), DEC-127 (on-device measured metrics).
+
+### DEC-136 — Pin-contact disagree guard: withhold when the classical and learned engines disagree on contact (2026-11-26)
+**Decision:** In the on-device reconcile, if the classical path reports a pin contact (→ a foul→pins speed) but the
+learned detector TRACKED the ball and could NOT confirm a contact, WITHHOLD the speed (reason `ENGINE_DISAGREE`).
+**Why:** The classical deck-motion changepoint can latch a late/spurious pin-settle (IMG_8968: ~12 mph for a 17 mph
+ball) that the learned path correctly rejects. The guard only ever withholds — it never adds a number — so it is
+zero-plausible-but-wrong by construction. Requires a real learned track (≥6 pts) so a mere learned tracking miss can't
+force a withhold. **Status:** ACCEPTED (validated: 22-clip gate 0 regressions, 0 new wrong). **Relates to:** DEC-131
+(ENGINE_DISAGREE on speed), DEC-132 (deck-motion pin contact), DEC-128 (plausibility / zero-wrong).
+
+### DEC-137 — HDR clips are analyzed RAW (per-frame decode), not re-encoded to an SDR file (2026-11-29)
+**Decision:** The on-device analysis entry (`CaptureProbe.gate`) no longer runs HDR clips through a full
+`convertToSDR` AVAssetExportSession re-encode. HDR and SDR take the same path: the engine reads the raw clip and its
+per-frame 32BGRA decode converts each HDR frame to display SDR (the DEC-113 per-frame approach). `convertToSDR` is
+kept only for a caller that truly needs an SDR FILE on disk (none on the analysis path today).
+**Why:** The full HDR→SDR re-encode silently COST COVERAGE — its tone-map changed the deck contrast enough to break
+the pin-contact changepoint, so a measurable HDR shot was withheld (IMG_8751: 18.13 raw → withheld via convertToSDR;
+`02_RESEARCH/RUBY_VS_ONDEVICE_2026-11-28.md §E`). Since iPhone records HDR by default, every HDR upload hit this. The
+raw path recovers IMG_8751 to 18.13 via the production gate, the 22-clip gate stays 5/22 with 0 plausible-but-wrong
+(identical to the raw baseline — no regression), and it removes the known `convertToSDR` crash from the analysis path.
+The device gate (`OnDeviceGateTests`) now routes through `CaptureProbe.gate` by default so it measures the production
+path; `LS_GATE_SDR=1` forces the old re-encode path for comparison. **Status:** ACCEPTED. **Supersedes:** the DEC-133
+"convert HDR→SDR before analysis" clause (the per-metric retirement + capture-floor parts of DEC-133 stand).
+**Relates to:** DEC-113 (per-frame HDR handling; a bad full tone-map broke tracking), DEC-132 (pin contact), DEC-128.
 
 ## Superseded decisions
 - DEC-102 — the **server-as-fallback measurement** role **amended by DEC-133** (one product engine: on-device; the server keeps auth/data/sync + authoritative Score/tiers/achievements/coaching, but is no longer a measurement fallback).

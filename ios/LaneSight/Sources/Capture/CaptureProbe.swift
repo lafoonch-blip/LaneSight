@@ -51,9 +51,11 @@ enum CaptureProbe {
         return out
     }
 
-    /// DEC-133: tone-map an HDR (HLG/PQ, BT.2020) clip to SDR (BT.709) on device before analysis — a mismatched
-    /// HDR tone-map broke ball tracking (DEC-113), so the engine only ever sees SDR frames. Returns a new SDR temp
-    /// URL, or nil if the export failed (caller surfaces HDR_CONVERSION_FAILED). SDR input needs no conversion.
+    /// DEC-137: tone-map an HDR (HLG/PQ, BT.2020) clip to an SDR (BT.709) FILE. NO LONGER on the analysis path — a
+    /// full AVAssetExportSession re-encode degrades the deck contrast and silently withholds measurable HDR shots
+    /// (IMG_8751: 18.13 raw → withheld after this; RUBY_VS_ONDEVICE_2026-11-28 §E). Analysis now reads the RAW clip
+    /// (the engine's per-frame 32BGRA decode converts each HDR frame to display SDR — the DEC-113 per-frame approach,
+    /// no re-encode). Kept ONLY for a caller that truly needs an SDR FILE on disk; returns nil if the export failed.
     static func convertToSDR(_ url: URL) async -> URL? {
         let asset = AVURLAsset(url: url)
         guard asset.tracks(withMediaType: .video).first != nil else { return nil }
@@ -72,20 +74,16 @@ enum CaptureProbe {
         return export.status == .completed ? out : nil
     }
 
-    /// One-call gate used at the on-device analysis entry: probe the clip, tone-map HDR→SDR if needed, and return
-    /// the URL to analyze + the capture block + any capture-floor reasons. `analysisURL == nil` with an
-    /// HDR_CONVERSION_FAILED reason means the HDR clip couldn't be converted.
+    /// One-call gate used at the on-device analysis entry: probe the clip + return the URL to analyze + the capture
+    /// block + any capture-floor reasons. DEC-137: HDR clips are analyzed DIRECTLY (no HDR→SDR re-encode) — the
+    /// engine's per-frame 32BGRA decode converts each HDR frame to display SDR on the fly, and a full `convertToSDR`
+    /// re-encode was silently costing coverage on HDR uploads (it broke the deck-motion changepoint). So HDR and SDR
+    /// take the SAME path now; no HDR_CONVERSION_FAILED, and no `convertToSDR` crash on the analysis path.
     static func gate(url: URL, source: String, formMode: Bool) async
         -> (analysisURL: URL?, capture: CaptureInfo?, reasons: [(code: String, reason: String)]) {
         guard let info = probe(url: url, source: source) else { return (url, nil, []) }
-        var reasons = floorReasons(info, formMode: formMode)
-        var analysisURL: URL? = url
-        if info.dynamicRange != .sdr {
-            if let sdr = await convertToSDR(url) { analysisURL = sdr }
-            else { analysisURL = nil; reasons.append(("HDR_CONVERSION_FAILED",
-                "this clip is in an HDR format we couldn't convert to standard range on your device")) }
-        }
-        return (analysisURL, info, reasons)
+        let reasons = floorReasons(info, formMode: formMode)
+        return (url, info, reasons)   // analyze the raw clip (HDR handled per-frame in the decode, DEC-113/DEC-137)
     }
 
     /// Probe a clip. `source` is "live" (just recorded) or "upload" (imported).
