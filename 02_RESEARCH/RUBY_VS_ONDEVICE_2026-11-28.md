@@ -124,6 +124,41 @@ sensor), so this is a cross-check, not ground truth.
 - The 9 non-held-out clips are queued into the pin-contact classifier training pool
   (`02_RESEARCH/PIN_CONTACT_CLASSIFIER_PLAN.md`).
 
+### F. Codec/bitrate vs framing — codec does NOT explain the 0/13 (report only)
+Does h264/bitrate (not framing) cause the 11-28 0/13? **No.**
+
+**(1) Native h264 already measures.** Of the 5 MEASURED 22-set clips, **4 are native h264** (IMG_8752/8963/8966/8967,
+bt709, ~16–17 Mbps); only IMG_8751 is HEVC. So the engine's working set is mostly h264 — the codec is demonstrably
+fine. The 11-28 clips are also native h264 (bt709, ~25 Mbps, higher bitrate), yet 0/13.
+
+**(2) Per-stage: the 11-28 clips fail at candidate-gating/linking, not segmentation.** Medians, 11-28 (h264) vs the
+22-set:
+| stage signal | 22-set | 11-28 | reading |
+|---|---|---|---|
+| frames-with-blobs | 393 | **673** | 11-28 has MORE foreground (decode isn't starving segmentation) |
+| candidate frames | 145 | **32** | far fewer blobs pass the ball candidate gates |
+| track points | 27.5 | 10 | sparse tracks |
+| learned pts | 31.5 | 26 | learned detector comparable |
+| reached deck | 10/22 | **0/13** | never reach pin-contact |
+More blobs but fewer candidates = a **geometry/framing** signature (behind-ball-return → ball scale/trajectory doesn't
+fit the diameter/shape/lane gates tuned on the portrait set). Codec degradation would give FEWER blobs, not more.
+
+**(3) Generation loss ≠ h264.** Re-encoded 3 SDR working clips h264→h264 at high bitrate, then the gate:
+| clip | re-encode | result | native original |
+|---|---|---|---|
+| H264hi_8966 | h264 **29 Mbps** (near-lossless, > native 16.8) | BALL_TRACK_NOT_FOUND, 0 track pts | 8966 → 17.23 |
+| H264_25M_8966 | h264 25 Mbps | BALL_TRACK_NOT_FOUND, 0 track pts | 17.23 |
+| H264_25M_8752 | h264 25 Mbps | TRACK_TOO_SPARSE, 85 pts | 8752 → 17.59 |
+A working clip re-encoded at a bitrate HIGHER than native still breaks → it's **not bitrate and not h264-the-codec**;
+it's the ffmpeg re-encode itself (generation loss — the ball-segmentation background-diff is gain/level-sensitive, so
+the libx264 output, likely a full↔limited color-range shift, falls outside it). This is the same artifact behind
+CT8751 (§A), the tiers (§B), and corrects §A's "re-encode" note: **CT8751 was ALSO HDR** (HLG→8-bit = the DEC-137
+tone-map), so §A conflated two effects; the clean statement is here. **Does NOT affect real users** (they upload
+native clips, never ffmpeg re-encodes).
+
+**Conclusion:** the 11-28 0/13 is **framing** (behind-ball-return), not codec or bitrate. Native h264 measures;
+only ffmpeg re-encodes break — a test-harness artifact, not a product path. No engine change made.
+
 ### E. LIVE BUG — the app's HDR→SDR conversion costs coverage on real uploads (report before fixing)
 Follow-up to §A (re-encode sensitivity): the production path runs HDR clips through `CaptureProbe.convertToSDR`
 (AVAssetExportSession, BT709 videoComposition, HighestQuality) BEFORE analysis. The gate normally analyzes the RAW
