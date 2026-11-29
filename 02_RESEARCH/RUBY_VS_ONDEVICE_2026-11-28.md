@@ -123,3 +123,22 @@ sensor), so this is a cross-check, not ground truth.
   `validation/labels/ruby_2026-11-28_truth_export.json`.
 - The 9 non-held-out clips are queued into the pin-contact classifier training pool
   (`02_RESEARCH/PIN_CONTACT_CLASSIFIER_PLAN.md`).
+
+### E. LIVE BUG — the app's HDR→SDR conversion costs coverage on real uploads (report before fixing)
+Follow-up to §A (re-encode sensitivity): the production path runs HDR clips through `CaptureProbe.convertToSDR`
+(AVAssetExportSession, BT709 videoComposition, HighestQuality) BEFORE analysis. The gate normally analyzes the RAW
+clip (skips `convertToSDR`), so the shipped 5/22 coverage is measured on raw clips — including the HLG-HDR IMG_8751.
+Ran 3 working clips through the REAL `convertToSDR` (gate `LS_GATE_SDR=1`), then the engine:
+| clip | dynamic range | raw clip | via convertToSDR | Δ |
+|---|---|---|---|---|
+| **IMG_8751** | **HLG HDR** | **18.13 (OK)** | **WITHHELD (TRACK_TOO_SPARSE)** | **lost** |
+| IMG_8752 | SDR (bt709) | 17.59 | 17.21 | −0.38 (still OK) |
+| IMG_8966 | SDR (bt709) | 17.23 | 17.25 | +0.02 |
+**IMG_8751 still TRACKED (119 pts) but the pin-contact/speed stage WITHHELD** — the HLG→BT709 tone-map changes the
+deck contrast enough to break the deck-motion changepoint. The SDR clips (709→709, no real tone-map) survived (one
+shifted −0.38), so it's the **HDR tone-map**, not the re-encode alone, that's destructive. **Impact: every HDR upload
+(iPhone default is HDR) goes through this path, so a shot the engine WOULD measure can be silently withheld.** This is
+a coverage bug, distinct from the known `convertToSDR` on-device *crash*. **Reported, not fixed** (per instruction).
+Likely directions (to scope next): tone-map that preserves deck luma contrast, or analyze the engine on the raw HDR
+frames with an on-the-fly luma conversion instead of a full SDR re-encode (DEC-113 said a bad HDR tone-map broke ball
+tracking — this is the deck-motion analogue). 1 HDR clip in the OK set, so this is one clear data point.

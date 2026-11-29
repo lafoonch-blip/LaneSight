@@ -49,8 +49,14 @@ final class OnDeviceGateTests: XCTestCase {
             // the same) before running the engine, so the gate reproduces what the user sees — and runs fast.
             // LS_GATE_NOTRIM=1 runs the FULL clip (diagnostic: isolate the trim from the detector).
             let noTrim = (ProcessInfo.processInfo.environment["LS_GATE_NOTRIM"] == "1")
-            let trimmed = noTrim ? url : await VideoTrimmer.trimToShotWindow(url, tail: 5.0)
-            defer { if trimmed != url { try? FileManager.default.removeItem(at: trimmed) } }
+            // LS_GATE_SDR=1: run the clip through the REAL app HDR→SDR re-encode (CaptureProbe.convertToSDR) BEFORE
+            // analysis — the production path for HDR uploads. Tests whether that re-encode degrades tracking (the h264
+            // transcode did). nil → fall back to the original (conversion failed). The SDR temp is cleaned up after.
+            let sdrMode = (ProcessInfo.processInfo.environment["LS_GATE_SDR"] == "1")
+            let analyzeSrc = sdrMode ? (await CaptureProbe.convertToSDR(url) ?? url) : url
+            defer { if analyzeSrc != url { try? FileManager.default.removeItem(at: analyzeSrc) } }
+            let trimmed = noTrim ? analyzeSrc : await VideoTrimmer.trimToShotWindow(analyzeSrc, tail: 5.0)
+            defer { if trimmed != analyzeSrc && trimmed != url { try? FileManager.default.removeItem(at: trimmed) } }
             let body = await OnDeviceShadow.run(clipURL: trimmed, shotId: "gate-\(name)", source: "upload",
                                                 sessionId: nil, captureMode: "shot", appVersion: "gate")
             let metrics = body["metrics"] as? [String: Any] ?? [:]
