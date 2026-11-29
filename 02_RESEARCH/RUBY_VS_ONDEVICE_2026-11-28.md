@@ -159,6 +159,49 @@ native clips, never ffmpeg re-encodes).
 **Conclusion:** the 11-28 0/13 is **framing** (behind-ball-return), not codec or bitrate. Native h264 measures;
 only ffmpeg re-encodes break — a test-harness artifact, not a product path. No engine change made.
 
+### G. Ball candidate gates vs behind-ball-return — BLOCKED on Shayne's ball-center labels
+The ball-candidate gate (`OnDeviceTracker` / `cv/track.py candidates()`), per blob at its depth `D = exp_diam(lane,ct)`:
+- **D**: `D < 8 px` → reject (ball projects too small/far).
+- **vert**: contact-row must be between the VP (`ct > vp_y+10`) and just past the foul line (`ct < foul+40`).
+- **shape**: `0.7 < w/D < 1.35` AND `h < 3.2·D` AND `area > 0.25·D²`.
+- **frac**: lateral position in the lane `[-0.05, 1.05]`.
+
+**Cannot do the labeled measurement yet** — `validation/labels/ruby_2026-11-28_truth_export.json` (Shayne's ~1 hr
+pass) does not exist. Aggregate engine gate counts over the 9 non-held-out 11-28 clips: **pass 1.8%**; rejects split
+**vert 33% / shape 32% / D 26% / frac 7%** of 404k blob evaluations. **But these are dominated by NON-ball motion**
+(ball return, bowler, crowd — one ball per frame), so they do NOT tell us whether the BALL is rejected. Loosening a
+gate off these counts would admit noise → wrong tracks. **The labels are essential** to isolate the ball blob and see
+which gate (if any) drops it. Harness ready: `ops/measure_gate_rejections.py` (hooks `candidates()` to record every
+blob's gate outcome, matches to each labeled ball center; one coordinate-mapping TODO, runs on the export).
+
+Early signal (not a substitute for the labels): clips that got track points (9233=126, 9235=40, 9236=22, 9237=18)
+DID form ball candidates but withheld at the deck/pin-contact stage — for those the gates aren't the blocker. Clips at
+0 track points (9231/32/38/40/41) are **vert-dominated** (blobs land off the lane band) — consistent with the
+behind-ball-return geometry putting the ball/lane where the lane-band + depth gates don't expect. The labels will
+confirm whether that's the ball or the return machinery. **No gate change made (would be blind without truth).**
+
+### H. Re-encode brittleness — upload paths + cause (report only; color-range hypothesis DISPROVEN)
+**Which upload paths deliver a re-encoded file:**
+- **In-app PHPicker (`UploadView`)**: uses `.photosPicker` with **no `preferredItemEncoding`** → default `.automatic`,
+  which **may transcode HEVC→h264 on import**. This is IN OUR CONTROL — setting `.photosPickerItemEncoding(.current)`
+  delivers the original (verify on-device). The only re-encode path we own.
+- **Before the clip reaches the app (not in our control):** Messages (heavy re-encode/downscale), iCloud **Shared
+  Albums** (re-encode + ~1080p cap), cross-platform / Android / WhatsApp / Google Photos export (re-encode), email.
+  AirDrop sends the ORIGINAL (no re-encode; "Most Compatible" is a *recording* setting, not a transfer re-encode).
+
+**Would color-range normalization restore 8966's re-encode? NO — the hypothesis is wrong.** Native 8966 and the
+re-encode are BOTH `tv`/limited range, same `yuv420p`, same codec; `bg_level` (200↔198), `bg_luma` (154↔153) and
+`thr_eff` (42↔42) are identical — gain/threshold unchanged. The real cause is the **ball candidate gates**: the
+libx264 re-encode alters the ball's *segmented blob shape/size*, so `pass` collapses **279 → 10** (shape/frac
+rejections dominate) → `BALL_TRACK_NOT_FOUND`. A 29 Mbps near-lossless re-encode (ABOVE the 16.8 native) fails too, so
+it's the encoder's spatial rendering, not bitrate/range. **Correction to §A:** CT8751 was *also* HDR (HLG→8-bit = the
+DEC-137 tone-map), so §A conflated re-encode + HDR; §F/§H are the clean statement.
+
+**Real mitigations (report first, no change made):** (1) preserve the original on import — `.photosPickerItemEncoding(.current)`
+in `UploadView` (low-risk, ours); covers the one path we control. (2) Make the candidate gates robust to encoder
+blob-shape variation — but that is the SAME gate work as §G and MUST be validated against labels (22-clip 0-wrong +
+held-out), not changed blind. Color-range normalization is NOT a fix here.
+
 ### E. LIVE BUG — the app's HDR→SDR conversion costs coverage on real uploads (report before fixing)
 Follow-up to §A (re-encode sensitivity): the production path runs HDR clips through `CaptureProbe.convertToSDR`
 (AVAssetExportSession, BT709 videoComposition, HighestQuality) BEFORE analysis. The gate normally analyzes the RAW
