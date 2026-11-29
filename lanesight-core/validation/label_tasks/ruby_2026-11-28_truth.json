@@ -1,0 +1,192 @@
+{
+  "title": "Ruby 2026-11-28 session \u2014 speed/pin/form truth (13 clips)",
+  "instructions": "Speed truth = foul_cross -> first_pin_contact (frames). Ruby is a CROSS-CHECK only. For the 5 120fps clips (9226/31/32/33/42) also mark form events E2/E3/E4/E7/E8. Hints are engine detections (rough) - CORRECT them. Held-out {9226,9234,9239,9242} are blind: label them but NEVER tune/train on them.",
+  "clips": [
+    {
+      "id": "IMG_9226",
+      "fps": 120,
+      "format": "120fps",
+      "held_out": true,
+      "slomo_rerender": false,
+      "hints": {
+        "E8": 2493
+      }
+    },
+    {
+      "id": "IMG_9231",
+      "fps": 120,
+      "format": "120fps",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {
+        "E2": 1693,
+        "E4": 1808,
+        "E7": 1853,
+        "E8": 1855
+      }
+    },
+    {
+      "id": "IMG_9232",
+      "fps": 120,
+      "format": "120fps",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {
+        "E8": 1533
+      }
+    },
+    {
+      "id": "IMG_9233",
+      "fps": 120,
+      "format": "120fps",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {
+        "E8": 1370
+      }
+    },
+    {
+      "id": "IMG_9234",
+      "fps": 30,
+      "format": "4K30",
+      "held_out": true,
+      "slomo_rerender": false,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9235",
+      "fps": 30,
+      "format": "4K30",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9236",
+      "fps": 30,
+      "format": "30fps_slomo_rerender",
+      "held_out": false,
+      "slomo_rerender": true,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9237",
+      "fps": 30,
+      "format": "30fps_slomo_rerender",
+      "held_out": false,
+      "slomo_rerender": true,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9238",
+      "fps": 30,
+      "format": "30fps_slomo_rerender",
+      "held_out": false,
+      "slomo_rerender": true,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9239",
+      "fps": 60,
+      "format": "60fps",
+      "held_out": true,
+      "slomo_rerender": false,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9240",
+      "fps": 60,
+      "format": "60fps",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9241",
+      "fps": 30,
+      "format": "4K30",
+      "held_out": false,
+      "slomo_rerender": false,
+      "hints": {}
+    },
+    {
+      "id": "IMG_9242",
+      "fps": 120,
+      "format": "120fps",
+      "held_out": true,
+      "slomo_rerender": false,
+      "hints": {
+        "E8": 2173
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "foul_cross",
+      "label": "Foul line crossing (ball)",
+      "export_key": "foul_cross",
+      "export_unit": "frame"
+    },
+    {
+      "id": "first_pin_contact",
+      "label": "First pin contact",
+      "export_key": "first_pin_contact",
+      "export_unit": "frame"
+    },
+    {
+      "id": "E2",
+      "label": "Ball start (120fps only)",
+      "export_key": "E2_frame",
+      "export_unit": "frame",
+      "optional": true
+    },
+    {
+      "id": "E3",
+      "label": "Downswing start (120fps)",
+      "export_key": "E3_frame",
+      "export_unit": "frame",
+      "optional": true
+    },
+    {
+      "id": "E4",
+      "label": "Backswing top (120fps)",
+      "export_key": "E4_frame",
+      "export_unit": "frame",
+      "optional": true
+    },
+    {
+      "id": "E7",
+      "label": "Release (120fps)",
+      "export_key": "E7_frame",
+      "export_unit": "frame",
+      "optional": true
+    },
+    {
+      "id": "E8",
+      "label": "Slide stop (120fps)",
+      "export_key": "E8_frame",
+      "export_unit": "frame",
+      "optional": true
+    }
+  ],
+  "boxes": [
+    {
+      "id": "ball_center",
+      "kind": "point",
+      "per_frame": true,
+      "export_key": "ball_centers",
+      "instructions": "Click the ball center on 5-8 frames spanning foul line \u2192 pins."
+    },
+    {
+      "id": "pin_deck",
+      "kind": "box",
+      "per_frame": false,
+      "required": true,
+      "export_key": "pin_deck_box",
+      "instructions": "One box around the standing pin deck (before contact)."
+    }
+  ],
+  "export": {
+    "path": "validation/labels/ruby_2026-11-28_truth_export.json"
+  }
+}

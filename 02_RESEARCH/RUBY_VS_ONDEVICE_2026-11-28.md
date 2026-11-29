@@ -70,3 +70,56 @@ timing is out of its design envelope here — not a form-engine regression, just
 3. **Form needs the right clips:** these lane-view clips can't drive form timing. To compare form to Ruby we need
    dedicated side/rear close-ups of the bowler (as the form gate's labeled set uses).
 4. **No tuning was done on these clips** (held as unseen, per instruction).
+
+---
+
+## Follow-up (2026-11-29): orientation check, capture tiers, rev blind-test, labeling (no engine tuning)
+
+### A. Is the 0/13 an orientation bug? — NO.
+The 22-set is 1920×1080 HEVC + a −90 rotation tag (engine rotates to upright, `rot=r90cw`); the 11-28 clips are
+1080×1920 h264 upright, no tag (`rot=r0`). Test: re-saved 3 OK 22-clips upright (like 11-28) and rotated 2 11-28
+clips into the 22-set format. Result (all withheld, **0 plausible-but-wrong**):
+| clip | what | rot | result | vs reference |
+|---|---|---|---|---|
+| UP8751 / UP8752 / UP8966 | 22-clips re-saved upright (r0) | r0 | withheld | originals measure |
+| **CT8751 (control)** | 8751, SAME r90cw, codec-only h264 re-encode | r90cw | **withheld** | original measures 18.13 |
+| RT9226 / RT9242 | 11-28 clips rotated into 22-set r90cw format | r90cw | withheld (TRACK_TOO_SPARSE) | upright also withheld |
+
+**The control is the key:** CT8751 keeps the working orientation and only re-encodes HEVC→h264, and it STILL
+withholds → the UP drop is a **re-encode artifact, not the `r0` input path**. And RT clips in the exact 22-set
+format still withhold → rotation is not a recovery lever. **Conclusion: not an orientation bug; the 11-28
+behind-ball-return framing is a genuine detection failure (DECISIONS #3 — must be supported; fix detection, don't
+change filming).** Side finding: the engine's tracking is **sensitive to re-encoding** (a clean HEVC clip broke after
+an h264 transcode) — relevant because it confounds any transcode-based test (below).
+
+### B. Capture tiers (representative; transcode-confounded)
+120 fps `IMG_9233` → 60 fps / 30 fps; 4K30 `IMG_9235` → 1080p. All **withheld (TRACK_TOO_SPARSE), 0 plausible-but-wrong
+at every tier**; track points fall with fps (59@60, 31@30) as expected. Native already 0/13, so no tier helps — but
+critically **no lower tier introduces a wrong number.** Caveat: these tiers are transcodes, and §A shows re-encoding
+alone degrades tracking, so this can't cleanly separate "tier" from "re-encode." A clean tier test needs clips
+RECORDED natively at each tier.
+
+### C. Rev blind-test — existing `REV_SENSOR_FACTOR = 1.12`, NOT refit
+Rev is measurable only on the **120 fps** clips (4/13; 60 fps / 4K30 / slo-mo → unavailable — rev needs the temporal
+resolution). Blind error vs Ruby (dev − Ruby rpm):
+| clip | dev rev | Ruby rev | Δ | held-out |
+|---|---|---|---|---|
+| IMG_9226 | 402.6 | 410 | −7.4 | held-out |
+| IMG_9232 | 391.2 | 413 | −21.8 | — |
+| IMG_9233 | 384.9 | 413 | −28.1 | — |
+| IMG_9242 | 398.6 | 455 | −56.4 | held-out |
+
+**mean |Δ| = 28 rpm, max 56** (non-held-out only, 9232/9233: ~25 rpm). The dev **consistently under-reads** Ruby
+(all negative) — a small systematic low bias; **not refit** (per instruction). Ruby rev is best_effort (a wrist
+sensor), so this is a cross-check, not ground truth.
+
+### D. Labeled data produced
+- **Held-out set** (`validation/heldout_2026-11-28.json`): `IMG_9226/9234/9239/9242` (one per format) — NEVER
+  tune/train on these. Training-eligible: the other 9 (slo-mo 9236/37/38 flagged: visual-onset only, retimed fps).
+- **Labeler batch** (`validation/label_tasks/ruby_2026-11-28_truth.json`): all 13 clips — foul_cross + first_pin_contact
+  (speed truth = foul→first-contact), 5–8 ball centers, pin-deck box; plus form E2/E3/E4/E7/E8 on the 5 120 fps clips.
+  Foul/pin hints are empty (the engine withheld all 13, so nothing to pre-fill); form E-event hints pre-filled from the
+  on-device form detections. **Estimate: ~45–60 min to label all 13.** Export →
+  `validation/labels/ruby_2026-11-28_truth_export.json`.
+- The 9 non-held-out clips are queued into the pin-contact classifier training pool
+  (`02_RESEARCH/PIN_CONTACT_CLASSIFIER_PLAN.md`).

@@ -18,6 +18,13 @@ for `model.onset(crops) → frame` (or None).
 
 ## Labels / data
 - **Clips:** 123 shot clips in `~/LaneSightData` (+10 form). Each clip = one onset example (the contact frame).
+- **+ 11-28 Ruby session (2026-11-28):** 9 non-held-out clips added to the training pool once labeled —
+  `IMG_9231/9232/9233/9235/9236/9237/9238/9240/9241` (see `validation/heldout_2026-11-28.json`;
+  9236/37/38 are 30 fps slo-mo re-renders — usable for the VISUAL onset but handle the retimed fps, never for speed).
+  Held-out/blind (NEVER train/tune): `IMG_9226/9234/9239/9242` (one per format). Labels come from
+  `validation/label_tasks/ruby_2026-11-28_truth.json` → `validation/labels/ruby_2026-11-28_truth_export.json`.
+  **Note:** these are behind-ball-return framing where the current engine is 0/13 — exactly the hard cases the
+  classifier needs, and a different camera position from the portrait 22-set (broadens the training distribution).
 - **Gold labels:** the 22 hand-labeled clips (foul→first-pin-contact ⇒ contact frame) + Shayne's **box labels** when
   the export lands (`validation/labels/shot_box_truth_export.json`) — these anchor the HARD clips the changepoint fails.
 - **Auto-labels (bootstrap):** run the reference `detect_contact` on all 123 clips, **keep only high-confidence fires**

@@ -1,0 +1,27 @@
+{
+  "_note": "11-28 Ruby session held-out set - one per format. NEVER tune or train on these.",
+  "session": "2026-11-28_ruby",
+  "held_out": [
+    "IMG_9226",
+    "IMG_9234",
+    "IMG_9239",
+    "IMG_9242"
+  ],
+  "by_format": {
+    "120fps": "IMG_9242",
+    "4K30": "IMG_9234",
+    "60fps": "IMG_9239"
+  },
+  "training_eligible": [
+    "IMG_9231",
+    "IMG_9232",
+    "IMG_9233",
+    "IMG_9235",
+    "IMG_9236",
+    "IMG_9237",
+    "IMG_9238",
+    "IMG_9240",
+    "IMG_9241"
+  ],
+  "training_slomo_note": "IMG_9236/9237/9238 are 30fps slo-mo re-renders (time-stretched): usable for the VISUAL pin-contact onset but handle the retimed fps; do NOT use for speed."
+}
