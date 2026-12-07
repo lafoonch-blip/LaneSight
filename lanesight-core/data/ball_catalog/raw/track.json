@@ -2,6 +2,79 @@
  {
   "manufacturer": "Track",
   "parent_company": "Brunswick",
+  "name": "Blazing Heat",
+  "product_line": "Heat",
+  "performance_tier": "mid",
+  "release_date": "2026-12",
+  "colors": "Orange / Ruby / Fire",
+  "coverstock_name": "Delayed Response Pearl (HK22)",
+  "cover_type": "pearl",
+  "core_name": "Modified Tri-Core",
+  "core_type": null,
+  "rg_15": 2.5,
+  "diff_15": 0.038,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+  "recommended_oil": "Light to medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with strong backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/track-blazing-heat.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Long",
+   "reaction_label": "Length with strong backend",
+   "fcc": null
+  },
+  "motion_chart": {
+   "oil": 6,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 10,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
+  "reaction_description": "Pearl for lighter oil and higher friction: clean through the front, controlled midlane read, smooth continuous backend.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Blazing_Heat_1600x1600_d034ba66-cc5c-4852-bc4a-a8e59266bee3.png",
+  "image_source": "manufacturer",
+  "product_url": "https://trackbowling.com/products/blazing-heat",
+  "spec_source_urls": [
+   "https://trackbowling.com/products/blazing-heat",
+   "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Blazing_Heat_Info_Sheet_1026-06.pdf",
+   "https://www.bowling.com/products/track-blazing-heat.htm",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  ],
+  "missing": [
+   "core_type",
+   "int_diff_15",
+   "mfr_ratings.hook",
+   "mfr_ratings.hook_scale",
+   "mfr_ratings.length",
+   "mfr_ratings.length_scale",
+   "mfr_ratings.backend",
+   "mfr_ratings.backend_scale",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_scale",
+   "retailer_ratings.length",
+   "retailer_ratings.length_scale",
+   "retailer_ratings.fcc"
+  ],
+  "notes": "Manufacturer performance category: \"Mid\"; bowling.com category: \"Upper Mid-Performance\". product_line from the manufacturer's description (\"The Heat line\"). mfr_ratings.reaction_shape is the manufacturer's \"Reaction\" spec. Core type not published (no ASY value). Manufacturer release date December 10, 2026. motion_chart read from the December 2026 Ball Motion Comparison Chart (Form #1126-01), where it is a newly added ball.",
+  "status": "current"
+ },
+ {
+  "manufacturer": "Track",
+  "parent_company": "Brunswick",
   "name": "Kinetic Sapphire Ice",
   "product_line": "Kinetic",
   "performance_tier": "mid",
@@ -45,13 +118,13 @@
    "shape": 17,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://trackbowling.com/products/kinetic-sapphire-ice",
   "spec_source_urls": [
    "https://trackbowling.com/products/kinetic-sapphire-ice",
    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Kinetic_Sapphire_Ice_Info_Sheet_0226-13.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/track-kinetic-sapphire-ice.htm"
   ],
   "missing": [
@@ -67,7 +140,7 @@
    "retailer_ratings.length_scale",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type asymmetric: manufacturer publishes an ASY value (0.006 @15 lb) for the Shuttle core. int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type asymmetric: manufacturer publishes an ASY value (0.006 @15 lb) for the Shuttle core. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -116,13 +189,13 @@
    "shape": 13,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://trackbowling.com/products/paragon-fire",
   "spec_source_urls": [
    "https://trackbowling.com/products/paragon-fire",
    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Paragon_Fire_Info_Sheet_0426-18.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/track-paragon-fire.htm"
   ],
   "missing": [
@@ -138,7 +211,7 @@
    "retailer_ratings.length_scale",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('sanded, asymmetric options'). int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('sanded, asymmetric options'). int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -320,13 +393,13 @@
    "shape": 14,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://trackbowling.com/products/synthesis-prime",
   "spec_source_urls": [
    "https://trackbowling.com/products/synthesis-prime",
    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Synthesis_Prime_Info_Sheet_0726-36.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/track-synthesis-prime.htm"
   ],
   "missing": [
@@ -344,7 +417,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values for the I-Core Gen4 core. Positioned by manufacturer as a version of the Synthesis. int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values for the I-Core Gen4 core. Positioned by manufacturer as a version of the Synthesis. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -393,13 +466,13 @@
    "shape": 16,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://trackbowling.com/products/theorem-delta",
   "spec_source_urls": [
    "https://trackbowling.com/products/theorem-delta",
    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Theorem_Delta_Info_Sheet_0526-30.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/track-theorem-delta.htm"
   ],
   "missing": [
@@ -415,7 +488,7 @@
    "retailer_ratings.length_scale",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Upper Mid'; bowling.com category: 'Upper Mid-Performance'. core_type per manufacturer core name 'MC² Asym' and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Upper Mid'; bowling.com category: 'Upper Mid-Performance'. core_type per manufacturer core name 'MC² Asym' and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {

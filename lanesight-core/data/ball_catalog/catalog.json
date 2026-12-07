@@ -1,8 +1,8 @@
 {
  "catalog_version": "ball-catalog-1.0",
  "normalizer_version": "ls-reaction-1.0",
- "retrieved_at": "2026-11-16",
- "count": 215,
+ "retrieved_at": "2026-12-06",
+ "count": 219,
  "balls": [
   {
    "manufacturer": "900 Global",
@@ -623,7 +623,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Strongest Combat version: reads the lane early with heavy total hook for demanding, oily patterns.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Pro/Combat_Solid_1600x1600.png",
@@ -632,10 +632,10 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/combat-solid",
     "https://www.bowling.com/products/brunswick-combat-solid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 9.4,
    "ls_length": 3.0,
@@ -653,7 +653,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "75c497b2ac9ee41f50c843e4f8f4c49724962f97ad4ff785f3952187d1e6f3f0"
+   "source_hash": "afe6add897ea9814a70a6f5f7b6b53a8057ee7b081149f11bc96966f7d9b6ff9"
   },
   {
    "manufacturer": "Brunswick",
@@ -701,7 +701,7 @@
     "shape": 2,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Hard 78D urethane with extra flare for smooth, controlled motion on tough patterns and for high-rev players.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Advanced/Crown_78U_1600x1600.png",
@@ -710,13 +710,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/crown-78u",
     "https://www.bowling.com/products/brunswick-crown-78u.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 3.4,
    "ls_length": 5.5,
@@ -734,7 +734,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "922c2f044d2703898762019a9f1b31442381a60a5ff0feeb4cb81e70a7604aff"
+   "source_hash": "108499f5b96ff91ab67fe17a76308fef58bcd2d09fcd2e483715f5639a7f43f0"
   },
   {
    "manufacturer": "Brunswick",
@@ -782,7 +782,7 @@
     "shape": 18,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Pearl skid/flip ball that gets down lane easily and turns sharply at the breakpoint.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Advanced/Crown_Victory_Pearl_1600x1600.png",
@@ -791,13 +791,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/crown-victory-pearl",
     "https://www.bowling.com/products/brunswick-crown-victory-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.2,
    "ls_length": 8.5,
@@ -815,7 +815,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "1461e06ff8dc8ca8aac51419b6cf8ea845fd163daaf26cfc0b5ddf7b6fd5dff7"
+   "source_hash": "42acb953cef44d468408ab35f1472c8f633799a604d01d8efdad4a072ef00f75"
   },
   {
    "manufacturer": "Brunswick",
@@ -863,7 +863,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Modern remake of the 1996 classic; strong, continuous arc for medium conditions.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Advanced/Danger_Zone_Black_2025_1600x1600.png",
@@ -872,12 +872,12 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/danger-zone",
     "https://www.bowling.com/products/brunswick-danger-zone.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it).; core_type symmetric per bowling.com Q&A; Brunswick publishes no ASY value",
+   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it).; core_type symmetric per bowling.com Q&A; Brunswick publishes no ASY value Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 4.0,
    "ls_length": 5.5,
@@ -895,7 +895,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "53893b7714396b229b8fef60bb9661a53218653cce880d0ea4c1cfef46164199"
+   "source_hash": "59991fcbd05befdcbb7416ba3bc3bdde45d8098d51e38e390b193a3f836badb9"
   },
   {
    "manufacturer": "Brunswick",
@@ -943,7 +943,7 @@
     "shape": 16,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Pearl partner to the black Danger Zone: cleaner front part, sharper move at the breakpoint.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Advanced/Danger_Zone_Purple_Ice_2025_1600x1600.png",
@@ -952,13 +952,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/danger-zone-purple-ice",
     "https://www.bowling.com/products/brunswick-danger-zone-purple-ice.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Advanced\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.2,
    "ls_length": 8.5,
@@ -976,7 +976,99 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "8b170abecb12b099bffae44fd7cd674c7d5f8e9d522156212107eb00b367da76"
+   "source_hash": "2a7988acad389c1cdd167692a8a7704ce93f2a384b66158c1b6d0681985387a0"
+  },
+  {
+   "manufacturer": "Brunswick",
+   "parent_company": "Brunswick",
+   "name": "Danger Zone Steel Blue",
+   "product_line": "Advanced",
+   "performance_tier": "mid",
+   "release_date": "2026-12",
+   "colors": "Steel Blue",
+   "coverstock_name": "HK22 - PowerKoil 27",
+   "cover_type": "solid",
+   "core_name": "Danger Zone",
+   "core_type": null,
+   "rg_15": 2.501,
+   "diff_15": 0.048,
+   "int_diff_15": null,
+   "factory_finish": "500, 1000, 2000 Siaair Micro Pad",
+   "recommended_oil": "Medium Oil",
+   "mfr_ratings": {
+    "hook": null,
+    "hook_scale": null,
+    "length": null,
+    "length_scale": null,
+    "backend": null,
+    "backend_scale": null,
+    "reaction_shape": "Traction",
+    "reaction_shape_strength": 68,
+    "reaction_shape_strength_scale": "1-100 (higher = stronger reaction shape)",
+    "system": "Brunswick Performance Index (level > reaction shape > strength)"
+   },
+   "retailer_ratings": {
+    "source_url": "https://www.bowling.com/products/brunswick-danger-zone-steel-blue.htm",
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": "Medium",
+    "length": null,
+    "length_scale": null,
+    "length_label": "Middle",
+    "reaction_label": "Control with smooth shape",
+    "fcc": null
+   },
+   "motion_chart": {
+    "oil": 8,
+    "oil_scale": "1 light - 16 heavy",
+    "shape": 9,
+    "shape_scale": "1 smooth - 18 angular",
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   },
+   "reaction_description": "Solid Danger Zone with less total hook than the original and a smoother, more controlled shape than the Purple Ice.",
+   "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Advanced/Danger_Zone_Steel_Blue_1600x1600.png",
+   "image_source": "manufacturer",
+   "product_url": "https://brunswickbowling.com/products/balls/current/danger-zone-steel-blue",
+   "spec_source_urls": [
+    "https://brunswickbowling.com/products/balls/current/danger-zone-steel-blue",
+    "https://www.bowling.com/products/brunswick-danger-zone-steel-blue.htm",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   ],
+   "missing": [
+    "core_type",
+    "int_diff_15",
+    "mfr_ratings.hook",
+    "mfr_ratings.hook_scale",
+    "mfr_ratings.length",
+    "mfr_ratings.length_scale",
+    "mfr_ratings.backend",
+    "mfr_ratings.backend_scale",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_scale",
+    "retailer_ratings.length",
+    "retailer_ratings.length_scale",
+    "retailer_ratings.fcc"
+   ],
+   "notes": "performance_tier mapped from manufacturer level \"Advanced\" (bowling.com: Mid Performance Balls). Performance Index on the manufacturer page: Advanced / Traction / 68. Manufacturer release date December 10, 2026. recommended_oil from bowling.com (manufacturer page does not state it). Core type not published; no ASY value. motion_chart read from the December 2026 Ball Motion Comparison Chart (Form #1126-01), where it is a newly added ball.",
+   "status": "current",
+   "ls_hook": 5.2,
+   "ls_length": 5.5,
+   "ls_backend": 5.2,
+   "ls_oil": "medium",
+   "ls_oil_min": "medium",
+   "ls_oil_max": "medium",
+   "reaction_shape": "arc",
+   "reaction_basis": {
+    "hook": "mfr_motion_chart",
+    "length": "label",
+    "backend": "mfr_motion_chart",
+    "shape": "retailer_rating",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "medium",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "24c08a587334d95d17e6d8fc520ffa6b60c623f75a730397c5bfabf6f1c333bb"
   },
   {
    "manufacturer": "Brunswick",
@@ -1104,7 +1196,7 @@
     "shape": 10,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Entry reactive hybrid giving moderate midlane read and continuous backend on lighter oil.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Affordable/FURY_Emerald_Black_1600x1600.png",
@@ -1113,13 +1205,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/fury-emerald-black",
     "https://www.bowling.com/products/brunswick-fury-emerald-black-hybrid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 3.4,
    "ls_length": 5.0,
@@ -1137,7 +1229,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a9f27c3b7e897e203ac7792f52b4132fadfd4627ab73aa198eb2851515c8deec"
+   "source_hash": "c6b5e48684acc5caa681c9b1044e8bba35dc2311739274e22665a8ad0bd9bbb3"
   },
   {
    "manufacturer": "Brunswick",
@@ -1185,7 +1277,7 @@
     "shape": 13,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Entry pearl reactive offering length and a skid/flip move on lighter oil.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Affordable/FURY_Orange_Red_2026_1600x1600.png",
@@ -1194,13 +1286,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/fury-orange-red",
     "https://www.bowling.com/products/brunswick-fury-orange-red-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.8,
    "ls_length": 7.8,
@@ -1218,7 +1310,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "ab149ada2b0fdc706e4ac09b6b7bfabb8ed0c3167f250786d9a3564106a4408d"
+   "source_hash": "98f537d4fdc0ac86d5e30a10cbcbc8b9d63a8f9a2ad21d585290088f0ea800de"
   },
   {
    "manufacturer": "Brunswick",
@@ -1266,7 +1358,7 @@
     "shape": 13,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Fury - Orange / Red"
    },
    "reaction_description": "Entry pearl reactive offering length and a skid/flip move on lighter oil.",
@@ -1300,7 +1392,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "b3fde76395032be96db51f7fcfb7c8b388345a9cb378de86964b481236c957aa"
+   "source_hash": "582242afd3138f07eeb6fc0d31c1de558d9276e6be140ae1534387bd116dc8e0"
   },
   {
    "manufacturer": "Brunswick",
@@ -1567,7 +1659,7 @@
     "shape": 16,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Asymmetric pearl that skids through the front and changes direction strongly down lane.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/High/Infinity_Quest_Pearl_1600x1600.png",
@@ -1576,10 +1668,10 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/infinity-quest-pearl",
     "https://www.bowling.com/products/brunswick-infinity-quest-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"High\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"High\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.2,
    "ls_length": 8.5,
@@ -1597,7 +1689,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "48c06dd4964ba93d2234a65f640855e1325766fc95d233eb3b0a267384d33fd5"
+   "source_hash": "42eb4cb41744908d348081d263daddcff1103c76541bd28afb2ca325445e216c"
   },
   {
    "manufacturer": "Brunswick",
@@ -1796,7 +1888,7 @@
     "shape": 8,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Revival of the Purple Rhino name: moderate, controllable solid reactive aimed at today's drier, trickier conditions.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/High/Purple_Rhino_Pro_1600x1600.png",
@@ -1805,13 +1897,13 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/purple-rhino-pro",
     "https://www.bowling.com/products/brunswick-purple-rhino-pro.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"High\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"High\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 3.4,
    "ls_length": 5.5,
@@ -1829,7 +1921,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "f2955308b51bb0259f6d8b844a713e7bf74fa57c361072765222c8036c47c7a7"
+   "source_hash": "7b26afc032c5b163d940d93af1e405fab4656b467a32b75fae613349fa6ad39a"
   },
   {
    "manufacturer": "Brunswick",
@@ -1957,7 +2049,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Rhino - Carbon / Lime / Silver"
    },
    "reaction_description": "First reactive ball option with mild hook and an easy-to-control arc on light oil.",
@@ -1991,7 +2083,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "b03be0bb5915f410c54e37ae4ed7cfa509db3d22ccb133cca9407ef9e206d84b"
+   "source_hash": "158da58d029e87105ac52cf2e89f362923da48958819ffef47da55bf9455b3bb"
   },
   {
    "manufacturer": "Brunswick",
@@ -2039,7 +2131,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "First reactive ball option with mild hook and an easy-to-control arc on light oil.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Affordable/Rhino_Carbon_Lime_Silver_1600x1600.png",
@@ -2048,14 +2140,14 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/rhino-carbon-lime-silver",
     "https://www.bowling.com/products/brunswick-rhino-carbon-lime-silver-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "release_date",
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 1.0,
    "ls_length": 8.0,
@@ -2073,7 +2165,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "67145df78048f99cac288a8a320c063d0ebffdb9a395d084327bf711c25c68ac"
+   "source_hash": "c07a51f0cc72659c6395434ce1b3101c47f0a39dd27ba02b724d6221e1c6750d"
   },
   {
    "manufacturer": "Brunswick",
@@ -2121,7 +2213,7 @@
     "shape": 8,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Solid-cover Rhino giving a slightly earlier, mild hook for first-time reactive users.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Affordable/Rhino_Purple-Black_2025_1600x1600.png",
@@ -2130,14 +2222,14 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/rhino-purple-black",
     "https://www.bowling.com/products/brunswick-rhino-purple-black-solid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "release_date",
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Affordable\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.2,
    "ls_length": 5.5,
@@ -2155,7 +2247,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "cbbc5e1c2f5eb4042675adc53d3560ba35ee3bac4c14c44d7859c6b624f02492"
+   "source_hash": "8be90cd285efb07b952c442e789b148cf32fce08c3dc692e32ec52166d9ef267"
   },
   {
    "manufacturer": "Brunswick",
@@ -2203,7 +2295,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Rhino - Carbon / Lime / Silver"
    },
    "reaction_description": "First reactive ball option with mild hook and an easy-to-control arc on light oil.",
@@ -2237,7 +2329,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "151d837327f20422f54014a8134f85f87a6054137b06d509e37e8b01e012b237"
+   "source_hash": "83e39294ac6cbf7423db5176302b0ff1f418f9a479ce54547c1dfbe7e309bb33"
   },
   {
    "manufacturer": "Brunswick",
@@ -2285,7 +2377,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Rhino - Carbon / Lime / Silver"
    },
    "reaction_description": "First reactive ball option with mild hook and an easy-to-control arc on light oil.",
@@ -2320,7 +2412,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "41503e04580d3fb69dcbdf852050463a8f4aee7261effcf8aa258d0c775eb606"
+   "source_hash": "64d4a5e82e7d5000d00145c825e2ef57d378e7c2910121fb898d82dda9beadc2"
   },
   {
    "manufacturer": "Brunswick",
@@ -2751,7 +2843,7 @@
     "shape": 15,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Hybrid follow-up to Strategy with more length, quicker friction response and a cleaner front end.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Pro/Strategy_Logic_1600x1600.png",
@@ -2760,10 +2852,10 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/strategy-logic",
     "https://www.bowling.com/products/brunswick-strategy-logic.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 7.0,
    "ls_length": 8.5,
@@ -2781,7 +2873,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "25183d74028472de3e2b7aadaac69163a48ed1b151ded0b45d3d3f09fa18b65d"
+   "source_hash": "a15fe883e72c324f7d44311ee84e70136dd1c1801f0f6a3185196cd244a8f555"
   },
   {
    "manufacturer": "Brunswick",
@@ -4083,7 +4175,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Hybrid version of Alert with more length and a sharper, more dynamic backend for medium oil.",
    "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/High/Warning_Alert_1600x1600.png",
@@ -4092,12 +4184,12 @@
    "spec_source_urls": [
     "https://brunswickbowling.com/products/balls/current/warning-alert",
     "https://www.bowling.com/products/brunswick-warning-alert.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"High\". core_type from bowling.com \"Core Type\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"High\". core_type from bowling.com \"Core Type\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 3.4,
    "ls_length": 8.0,
@@ -4115,7 +4207,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "e95bd096f5e04e6ee2f40b0fb9ddbcee006ab94cf1d9627df5315a00f829c1a0"
+   "source_hash": "167980000090bce1a92c44119bd7d57df7fb7a27a85493d092d6cab5775cd480"
   },
   {
    "manufacturer": "Brunswick",
@@ -4403,6 +4495,95 @@
   {
    "manufacturer": "DV8",
    "parent_company": "Brunswick",
+   "name": "Egomaniac",
+   "product_line": "$$$$$",
+   "performance_tier": "upper_mid",
+   "release_date": "2026-12",
+   "colors": "Lime / Silver / Purple",
+   "coverstock_name": "HK22C\u00b2 - Jailbreak (T8)",
+   "cover_type": "hybrid",
+   "core_name": "Duplexity",
+   "core_type": "symmetric",
+   "rg_15": 2.53,
+   "diff_15": 0.053,
+   "int_diff_15": null,
+   "factory_finish": "500, 2000 Siaair Micro Pad",
+   "recommended_oil": "Medium to heavy oil",
+   "mfr_ratings": {
+    "hook": null,
+    "hook_scale": null,
+    "length": null,
+    "length_scale": null,
+    "backend": null,
+    "backend_scale": null,
+    "reaction_shape": "Strong overall hook"
+   },
+   "retailer_ratings": {
+    "source_url": "https://www.bowling.com/products/dv8-egomaniac.htm",
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": "Medium-High",
+    "length": null,
+    "length_scale": null,
+    "length_label": "Middle",
+    "reaction_label": "Strong overall hook",
+    "fcc": null
+   },
+   "motion_chart": {
+    "oil": 11,
+    "oil_scale": "1 light - 16 heavy",
+    "shape": 9,
+    "shape_scale": "1 smooth - 18 angular",
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   },
+   "reaction_description": "Strong symmetric hybrid for no-thumb and rev-dominant players: picks up in the midlane with a round, continuous motion.",
+   "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSS/Egomaniac_1600x1600.png",
+   "image_source": "manufacturer",
+   "product_url": "https://dv8bowling.com/products/balls/current/egomaniac",
+   "spec_source_urls": [
+    "https://dv8bowling.com/products/balls/current/egomaniac",
+    "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Info-sheets/Egomaniac_Info_Sheet_1026-04.pdf",
+    "https://www.bowling.com/products/dv8-egomaniac.htm",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   ],
+   "missing": [
+    "int_diff_15",
+    "mfr_ratings.hook",
+    "mfr_ratings.hook_scale",
+    "mfr_ratings.length",
+    "mfr_ratings.length_scale",
+    "mfr_ratings.backend",
+    "mfr_ratings.backend_scale",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_scale",
+    "retailer_ratings.length",
+    "retailer_ratings.length_scale",
+    "retailer_ratings.fcc"
+   ],
+   "notes": "performance_tier mapped from manufacturer level \"$$$$$\" (bowling.com: High-Performance Balls). mfr_ratings.reaction_shape is the manufacturer's \"Performance\" spec. No Hook/Length numbers on the DV8 page. core_type symmetric: manufacturer calls Duplexity a symmetric core. Manufacturer release date December 10, 2026. motion_chart read from the December 2026 Ball Motion Comparison Chart (Form #1126-01), where it is a newly added ball.",
+   "status": "current",
+   "ls_hook": 7.0,
+   "ls_length": 5.5,
+   "ls_backend": 5.2,
+   "ls_oil": "medium_heavy",
+   "ls_oil_min": "medium",
+   "ls_oil_max": "heavy",
+   "reaction_shape": "continuous",
+   "reaction_basis": {
+    "hook": "mfr_motion_chart",
+    "length": "label",
+    "backend": "mfr_motion_chart",
+    "shape": "spec_estimate",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "medium",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "9da8da77e9823cc241c292aa909243e018dd800b84a8bfe592bac87cdcbc89bf"
+  },
+  {
+   "manufacturer": "DV8",
+   "parent_company": "Brunswick",
    "name": "Heckler Taunt",
    "product_line": "$$$$$$",
    "performance_tier": "high",
@@ -4440,10 +4621,10 @@
    "motion_chart": {
     "oil": 12,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14,
+    "shape": 10,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Strong no-thumb hybrid that slows down early and keeps a forward, controlled motion in heavier oil.",
    "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Heckler_Taunt_1600x1600.png",
@@ -4452,18 +4633,18 @@
    "spec_source_urls": [
     "https://dv8bowling.com/products/balls/current/heckler-taunt",
     "https://www.bowling.com/products/dv8-heckler-taunt.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null. motion_chart corrected 2026-12-06: the ball sits at oil 12 x shape 10 on both the Oct-Nov and December 2026 charts; the earlier record had shape 14, which is The Great One's position.",
    "status": "current",
    "ls_hook": 7.6,
    "ls_length": 5.5,
-   "ls_backend": 7.9,
+   "ls_backend": 5.8,
    "ls_oil": "medium_heavy",
    "ls_oil_min": "medium",
    "ls_oil_max": "heavy",
-   "reaction_shape": "angular",
+   "reaction_shape": "continuous",
    "reaction_basis": {
     "hook": "mfr_motion_chart",
     "length": "label",
@@ -4473,7 +4654,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "6e0a7a24bb4faf60f53a2e6be827014d747f8229b43f539e88e330547c1aefe1"
+   "source_hash": "975d0db69ac7317704f1e1cb17aea1786532657474b21676a594cecbc2262abb"
   },
   {
    "manufacturer": "DV8",
@@ -4518,7 +4699,7 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "No-thumb asymmetric pearl that gets length and makes a strong backend move on medium-heavy oil.",
    "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Intense_Collision_1600x1600.png",
@@ -4527,10 +4708,10 @@
    "spec_source_urls": [
     "https://dv8bowling.com/products/balls/current/intense-collision",
     "https://www.bowling.com/products/dv8-intense-collision.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.8,
    "ls_length": 8.0,
@@ -4548,7 +4729,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "968449098e27e2d9544e36ceae2ecf3cb661234a69d9f744c39442c9eccd042d"
+   "source_hash": "ea44ddfe54f6eb27eea102b79432e8a4b9d32f0841e09af72a821723e5b2f017"
   },
   {
    "manufacturer": "DV8",
@@ -4593,7 +4774,7 @@
     "shape": 15,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "No-thumb asymmetric solid whose shape changes markedly with layout; benchmark drilling is versatile.",
    "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Outsider_1600x1600.png",
@@ -4602,10 +4783,10 @@
    "spec_source_urls": [
     "https://dv8bowling.com/products/balls/current/outsider",
     "https://www.bowling.com/products/dv8-outsider.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb).",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 4.6,
    "ls_length": 8.0,
@@ -4623,7 +4804,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "129afdd509123943237c1c20ac3824fb5722bcf0f8d7e6d83d534b41e33b5f5c"
+   "source_hash": "b0f4c93a28428a589a02c1f40a74b833fb48529bd67de741aa6c725520444f16"
   },
   {
    "manufacturer": "DV8",
@@ -4668,7 +4849,7 @@
     "shape": 8,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Low-RG, low-diff no-thumb control ball that blends lane friction on short and wet/dry patterns.",
    "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSS/Smooth_Criminal_1600x1600.png",
@@ -4677,13 +4858,13 @@
    "spec_source_urls": [
     "https://dv8bowling.com/products/balls/current/smooth-criminal",
     "https://www.bowling.com/products/dv8-smooth-criminal.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "core_type",
     "int_diff_15"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$\".",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$\". Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 4.6,
    "ls_length": 5.5,
@@ -4701,7 +4882,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "bf324b55239ab033e3e18219c20eea7371a94616298c10c8f80b1b5024ff0ef7"
+   "source_hash": "101218e827a9f78cd962b673328ae5803d6562fe8ecce89c0c85d4df9b18de4d"
   },
   {
    "manufacturer": "Ebonite",
@@ -4833,13 +5014,13 @@
     "shape": 9,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/game-breaker-5-hybrid",
    "spec_source_urls": [
     "https://ebonite.com/products/game-breaker-5-hybrid",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/GB5_Hybrid_Info_Sheet_0126-34.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-game-breaker-5-hybrid.htm"
    ],
    "missing": [
@@ -4858,7 +5039,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type per manufacturer copy ('symmetrical option').",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type per manufacturer copy ('symmetrical option'). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 6.4,
    "ls_length": 4.4,
@@ -4876,7 +5057,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "7922b1d3913c034de4db989a67235d76108e1d44df4a58aff2d6645a29138fa8"
+   "source_hash": "abadfc91bfdf199fefd4ff8cec23673d8bfe971c56e04ea36010398f5c7b6d2d"
   },
   {
    "manufacturer": "Ebonite",
@@ -5008,13 +5189,13 @@
     "shape": 10,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/go-time",
    "spec_source_urls": [
     "https://ebonite.com/products/go-time",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Go_Time_Info_Sheet_0726-28.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-go-time.htm"
    ],
    "missing": [
@@ -5034,7 +5215,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer-listed release date November 19, 2026 is after today (2026-10-21); ball is already listed in the current lineup.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer-listed release date November 19, 2026 is after today (2026-10-21); ball is already listed in the current lineup. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 7.0,
    "ls_length": 3.4,
@@ -5052,7 +5233,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "9c26f97a38bbce0afdfd629721fc739fdd17cfe0f3a18a37f356e1d6fb65f200"
+   "source_hash": "04c98a8f9ef5f9d187ff63cc7fdb8f43b12bc78765f48f1f6779eddcbdceb51c"
   },
   {
    "manufacturer": "Ebonite",
@@ -5183,13 +5364,13 @@
     "shape": 16,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/spartan-pearl",
    "spec_source_urls": [
     "https://ebonite.com/products/spartan-pearl",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Spartan_Pearl_Info_Sheet_0526-11.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-spartan-pearl.htm"
    ],
    "missing": [
@@ -5208,7 +5389,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('shiny asymmetric') and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('shiny asymmetric') and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 7.0,
    "ls_length": 7.1,
@@ -5226,7 +5407,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "f39ae26867a30a348d8d41dd4adc5367c42466565d6849c730bc3f12d82d5ad8"
+   "source_hash": "d0ace9a8c59a684d68e4808f9e689b7e0cdf931cef1cb37d6daef02a62420aec"
   },
   {
    "manufacturer": "Ebonite",
@@ -5274,13 +5455,13 @@
     "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/the-great-one",
    "spec_source_urls": [
     "https://ebonite.com/products/the-great-one",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/The_Great_One_Info_Sheet_0726-09.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-the-great-one.htm"
    ],
    "missing": [
@@ -5297,7 +5478,7 @@
     "retailer_ratings.length_scale",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'Upper Mid-Performance'. core_type left null: manufacturer names the core 'Centrex Symmetrical Mass Bias' but also publishes an ASY value (0.027 @15 lb). int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'Upper Mid-Performance'. core_type left null: manufacturer names the core 'Centrex Symmetrical Mass Bias' but also publishes an ASY value (0.027 @15 lb). int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 7.6,
    "ls_length": 5.5,
@@ -5315,7 +5496,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "cbf0ab7a271512420b53500cd3b6f91d0b5d38a32d322b33efcee599d8f4de30"
+   "source_hash": "32ead91eae7c69d9bfd56b9cb86e747d8b1b2ca3694c5c4fa453cf987d04c038"
   },
   {
    "manufacturer": "Ebonite",
@@ -5363,13 +5544,13 @@
     "shape": 5,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/turbo-x-nu",
    "spec_source_urls": [
     "https://ebonite.com/products/turbo-x-nu",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Turbo_X_NU_Info_Sheet_0326-14.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-turbo-x-nu.htm"
    ],
    "missing": [
@@ -5388,7 +5569,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer cover type is 'Not Urethane' (NU), recorded as cover_type 'other'.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer cover type is 'Not Urethane' (NU), recorded as cover_type 'other'. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 4.6,
    "ls_length": 4.0,
@@ -5406,7 +5587,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a5655173c8b06eb60c99d7e06062c86fbf1be5744ce6d2a0b28988d1699d79ee"
+   "source_hash": "f846b6baa51375a7ca3aea49932ec2a6d76489fabeaa5589fb6f2b1c05044832"
   },
   {
    "manufacturer": "Ebonite",
@@ -5454,13 +5635,13 @@
     "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://ebonite.com/products/turbo-x-pearl",
    "spec_source_urls": [
     "https://ebonite.com/products/turbo-x-pearl",
     "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Turbo_X_Pearl_Info_Sheet_0726-11.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/ebonite-turbo-x-pearl.htm"
    ],
    "missing": [
@@ -5479,7 +5660,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.8,
    "ls_length": 7.7,
@@ -5497,7 +5678,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "7b77fd9e8f71611f6d814171b4a3a17e6a6bc3e09bf55aa3606c03ab4d8421d1"
+   "source_hash": "258f337eee61511a80d68f5b596f85e3362ae4fab165168064762c6ac4adab36"
   },
   {
    "manufacturer": "Ebonite",
@@ -6044,7 +6225,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/black-pearl-urethane",
     "https://www.bowwwl.com/bowling-ball-database/hammer/black-pearl-urethane",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-black-pearl-urethane.htm"
    ],
    "missing": [
@@ -6057,15 +6238,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14, Finish- 10, Core- 2, Cover- 2",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14, Finish- 10, Core- 2, Cover- 2 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 3.0,
+    "oil": 3,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 1.0,
+    "shape": 1,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 2.2,
    "ls_length": 3.3,
    "ls_backend": 1.0,
@@ -6082,7 +6264,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "1e563c3156a36f60b2f030b2f78fe893fc3858ad1f5cb670f1c1c08e2874a2cd"
+   "source_hash": "8b3be233f071a33240defdfa8936c1e895182c198e2eff927a7b9136373cd5ec"
   },
   {
    "manufacturer": "Hammer",
@@ -6289,7 +6471,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/black-widow-3-0-dynasty",
     "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-30-dynasty",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-black-widow-3-0-dynasty.htm"
    ],
    "missing": [
@@ -6299,15 +6481,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-28.5, Finish-8.75, Core-8.75, Cover-11",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-28.5, Finish-8.75, Core-8.75, Cover-11 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 12.0,
+    "oil": 12,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 15.0,
+    "shape": 15,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 7.6,
    "ls_length": 5.5,
    "ls_backend": 8.4,
@@ -6324,7 +6507,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "19a1aa6979d1e906dbbfed1e48ee431c44dfc7683b549a1e3ebe8509a833335e"
+   "source_hash": "e7d902892b93cfc4cceeb09152157581bd19f9d6709936ad67bfd2f2f476f437"
   },
   {
    "manufacturer": "Hammer",
@@ -6375,7 +6558,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/black-widow-mania",
     "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-mania",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-black-widow-mania.htm"
    ],
    "missing": [
@@ -6385,15 +6568,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-27, Finish-7.75, Core-8.75, Cover-10.5",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-27, Finish-7.75, Core-8.75, Cover-10.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 9.0,
+    "oil": 9,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 17.0,
+    "shape": 17,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 5.8,
    "ls_length": 8.0,
    "ls_backend": 9.5,
@@ -6410,7 +6594,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "dd3090a8e96f9b3b6d6fa8da0d7788fde63fb37f65254dc4242cc5656260df38"
+   "source_hash": "cb6d6c529aecb36755b343f9f4a03f8e52196184df6359645dcd80227a11ce86"
   },
   {
    "manufacturer": "Hammer",
@@ -6455,7 +6639,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/black-widow-spare-plus",
     "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-spare-plus",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "product_line",
@@ -6469,15 +6653,16 @@
     "retailer_ratings.reaction_label",
     "retailer_ratings.source_url"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com has only the older discontinued Black Widow Spare (Orange/Black Pearl, different specs) - not used; no bowling.com page found for Spare+; Hammer performance category \"Spare\"",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com has only the older discontinued Black Widow Spare (Orange/Black Pearl, different specs) - not used; no bowling.com page found for Spare+; Hammer performance category \"Spare\" Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 1.0,
+    "oil": 1,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 1.0,
+    "shape": 1,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 1.0,
    "ls_length": 8.7,
    "ls_backend": 1.0,
@@ -6494,7 +6679,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "637471eb6578477342a0b21f2fc880a0c4305c5954c78cd64d9f1822b5da9274"
+   "source_hash": "44ad141ef929f22537bb9c13d5871e476e142eeced8a5f7e315c649f94874a45"
   },
   {
    "manufacturer": "Hammer",
@@ -6696,7 +6881,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/blacklist",
     "https://www.bowwwl.com/bowling-ball-database/hammer/blacklist",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-blacklist.htm"
    ],
    "missing": [
@@ -6707,15 +6892,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-24.75, Finish-7.75, Core-6.5, Cover-10.5; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release)",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-24.75, Finish-7.75, Core-6.5, Cover-10.5; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 9.0,
+    "oil": 9,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 18.0,
+    "shape": 18,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 5.8,
    "ls_length": 8.5,
    "ls_backend": 10.0,
@@ -6732,7 +6918,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "2c104614193e3ff10802364597e2eb6ee15163496ee809bb98ab2cc9881e4b67"
+   "source_hash": "755ee9b636c413d1f9b57b95a869f9b8b9323141ca2974a0c70657f5a3af1604"
   },
   {
    "manufacturer": "Hammer",
@@ -6783,7 +6969,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/bubblegum-vibe",
     "https://www.bowwwl.com/bowling-ball-database/hammer/bubblegum-vibe",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-bubblegum-vibe.htm"
    ],
    "missing": [
@@ -6793,15 +6979,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 4.0,
+    "oil": 4,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 15.0,
+    "shape": 15,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 2.8,
    "ls_length": 8.5,
    "ls_backend": 8.4,
@@ -6818,7 +7005,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "8b81b9de035735a9ed0026dbd3cbc022eb9a65838553ea896b01511fb39cd01e"
+   "source_hash": "16f822d1a20a6e0b92e9a84e19b3f0dbd62386737383f3285bb5d8ab07da14a0"
   },
   {
    "manufacturer": "Hammer",
@@ -6869,7 +7056,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/deep-ocean-vibe",
     "https://www.bowwwl.com/bowling-ball-database/hammer/deep-ocean-vibe",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-deep-ocean-vibe.htm"
    ],
    "missing": [
@@ -6881,15 +7068,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20, Finish-7.5, Core-6.5, Cover-6",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20, Finish-7.5, Core-6.5, Cover-6 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 5.0,
+    "oil": 5,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 3.4,
    "ls_length": 5.1,
    "ls_backend": 7.9,
@@ -6906,7 +7094,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "ea18967b97c4d08507d16e3917b990e1290a37c671f847c51cdef3f5e12af3e7"
+   "source_hash": "138f584cfaf05d6807331bfb410bebebb83a224599a3d88fe3d41f5cf30cc6a8"
   },
   {
    "manufacturer": "Hammer",
@@ -7035,7 +7223,7 @@
    "product_url": "https://hammerbowling.com/products/fallout",
    "spec_source_urls": [
     "https://hammerbowling.com/products/fallout",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-fallout.htm"
    ],
    "missing": [
@@ -7047,15 +7235,16 @@
     "retailer_ratings.hook_potential_label",
     "retailer_ratings.length"
    ],
-   "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 10 (scale 1 light oil-16 heavy oil) x shape 10 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-28.25, Finish-9, Core-7.25, Cover-12",
-   "status": "current",
+   "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 10 (scale 1 light oil-16 heavy oil) x shape 10 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-28.25, Finish-9, Core-7.25, Cover-12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 10.0,
+    "oil": 10,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 10.0,
+    "shape": 10,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 6.4,
    "ls_length": 5.5,
    "ls_backend": 5.8,
@@ -7072,7 +7261,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "ada572bd597c2a9fb55a168e3039108bafa3ee2a51d14facc2cc10d2aba689ec"
+   "source_hash": "9e61249f85ed164a0834155d28f6adb23679721441364ff88e61f96dc19ea8f7"
   },
   {
    "manufacturer": "Hammer",
@@ -7123,7 +7312,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/full-effect",
     "https://www.bowwwl.com/bowling-ball-database/hammer/full-effect",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-full-effect.htm"
    ],
    "missing": [
@@ -7133,15 +7322,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 28.5, Finish- 7.75, Core- 9, Cover- 11.75",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 28.5, Finish- 7.75, Core- 9, Cover- 11.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 12.0,
+    "oil": 12,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 17.0,
+    "shape": 17,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 7.6,
    "ls_length": 8.5,
    "ls_backend": 9.5,
@@ -7158,7 +7348,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "53470d4254a9fde6c0ddb8f2b678585d3b08c71c721b5d7fca413902db60d2b8"
+   "source_hash": "969f96e8eef1176a9cea5edfb5ee8a7ef99dd5f4e1f1254022930fd3c0cd6bff"
   },
   {
    "manufacturer": "Hammer",
@@ -7287,7 +7477,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/nu-2-0",
     "https://www.bowwwl.com/bowling-ball-database/hammer/nu-20",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-nu-2-0.htm"
    ],
    "missing": [
@@ -7299,15 +7489,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 6 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 17.25, Finish- 9, Core- 3.75, Cover- 4.5; Hammer cover type \"Not Urethane\" (NU Active reactive cover meant to mimic urethane) mapped to other",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 6 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 17.25, Finish- 9, Core- 3.75, Cover- 4.5; Hammer cover type \"Not Urethane\" (NU Active reactive cover meant to mimic urethane) mapped to other Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 5.0,
+    "oil": 5,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 6.0,
+    "shape": 6,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 3.4,
    "ls_length": 5.4,
    "ls_backend": 3.6,
@@ -7324,7 +7515,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "b813bb37999316f6517cc58a2dda3d6ba342587184df9796e1cbd56d4c2619cd"
+   "source_hash": "ff00dce850fb59a392d086bb83e9a166dac7803c41311c35de01fea37ec567be"
   },
   {
    "manufacturer": "Hammer",
@@ -7374,7 +7565,7 @@
    "product_url": "https://hammerbowling.com/products/purple-pearl-urethane",
    "spec_source_urls": [
     "https://hammerbowling.com/products/purple-pearl-urethane",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-purple-pearl-urethane.htm"
    ],
    "missing": [
@@ -7387,15 +7578,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 7 (scale 1 light oil-16 heavy oil) x shape 2 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14.5, Finish- 9, Core- 2, Cover- 3.5",
-   "status": "current",
+   "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 7 (scale 1 light oil-16 heavy oil) x shape 2 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14.5, Finish- 9, Core- 2, Cover- 3.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 7.0,
+    "oil": 7,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 2.0,
+    "shape": 2,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 4.6,
    "ls_length": 4.3,
    "ls_backend": 1.5,
@@ -7412,7 +7604,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "0bc7ae9311d1bfbd53db8ccbe28019b2588c17e0fa52e55df78c6e5d6a744ad3"
+   "source_hash": "789df54945a24a8b0d584c60ea9b2a860812ce87ef9129836e52f154122dc0bf"
   },
   {
    "manufacturer": "Hammer",
@@ -7463,7 +7655,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/purple-pearl-urethane-78d",
     "https://www.bowwwl.com/bowling-ball-database/hammer/purple-pearl-urethane-78d",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-purple-pearl-urethane-78d.htm"
    ],
    "missing": [
@@ -7476,15 +7668,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 6 (scale 1 light oil-16 heavy oil) x shape 3 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 15, Finish- 10, Core- 3, Cover- 2",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 6 (scale 1 light oil-16 heavy oil) x shape 3 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 15, Finish- 10, Core- 3, Cover- 2 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 6.0,
+    "oil": 6,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 3.0,
+    "shape": 3,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 4.0,
    "ls_length": 3.3,
    "ls_backend": 2.1,
@@ -7501,7 +7694,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "bdee46916bd90b80e275a72b91d9661888de791c41eb32984562e7dc6835d9cd"
+   "source_hash": "15066bf5ed7a09f15d852a461fdfc21fbe11aa20577e9db605429bf3790d3482"
   },
   {
    "manufacturer": "Hammer",
@@ -7552,7 +7745,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/raw-hammer-black-grey",
     "https://www.bowwwl.com/bowling-ball-database/hammer/raw-hammer-blackgrey",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-raw-solid-black-grey.htm"
    ],
    "missing": [
@@ -7564,15 +7757,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 9 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-27.75, Finish-8.5, Core-5.25, Cover-9; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 9 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-27.75, Finish-8.5, Core-5.25, Cover-9; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 3.0,
+    "oil": 3,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 9.0,
+    "shape": 9,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 2.2,
    "ls_length": 4.5,
    "ls_backend": 5.2,
@@ -7589,7 +7783,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "3991a803ecede254ccf57e885d7f7049036ca697c642042b4e2b40b46ea154cf"
+   "source_hash": "f3a705ca2d5ac2ccca0e772126f4c90d5a8215a450c7e2c0026ca0ac4ff69c4c"
   },
   {
    "manufacturer": "Hammer",
@@ -7654,11 +7848,12 @@
    "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish; motion_chart shared from colorway Raw Hammer - Red / White / Purple",
    "status": "current",
    "motion_chart": {
-    "oil": 1.0,
+    "oil": 1,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Raw Hammer - Red / White / Purple"
    },
    "ls_hook": 1.0,
@@ -7677,7 +7872,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "8f98b475ca4bbfd5079618106d3e6b18368eefed38427440564648eaac70cb61"
+   "source_hash": "9812ac7719c593bf626a81ca30c065687cb7ca88e50686655bdc8063eb3ddf6d"
   },
   {
    "manufacturer": "Hammer",
@@ -7888,7 +8083,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/raw-hammer-red-white-purple",
     "https://www.bowwwl.com/bowling-ball-database/hammer/raw-hammer-redwhitepurple",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-raw-pearl-red-white-purple.htm"
    ],
    "missing": [
@@ -7900,15 +8095,16 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 1.0,
+    "oil": 1,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 1.0,
    "ls_length": 7.9,
    "ls_backend": 7.9,
@@ -7925,7 +8121,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "5dfca40478845d17af7ae705355bb51c9f45b2b5a3416aa34a5f55a54528f14c"
+   "source_hash": "2b37c3541fe5f201f56399e3026e4ad8cc72ae7a6e263e55004903fb90735ad5"
   },
   {
    "manufacturer": "Hammer",
@@ -7990,11 +8186,12 @@
    "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish; motion_chart shared from colorway Raw Hammer - Red / White / Purple",
    "status": "current",
    "motion_chart": {
-    "oil": 1.0,
+    "oil": 1,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "from_colorway": "Raw Hammer - Red / White / Purple"
    },
    "ls_hook": 1.0,
@@ -8013,7 +8210,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "7369bf1319d3667a36ad27e5363ed4637a86744a638c8e9fd56558acc880ef56"
+   "source_hash": "8014872b97fc69f9bae839844a6c75cd7029be6bed2d144a2f03f89d4d9bad75"
   },
   {
    "manufacturer": "Hammer",
@@ -8064,7 +8261,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/reckoning",
     "https://www.bowwwl.com/bowling-ball-database/hammer/reckoning",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-reckoning.htm"
    ],
    "missing": [
@@ -8075,15 +8272,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 12 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30.5, Finish- 9.5, Core- 9, Cover- 12; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release)",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 12 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30.5, Finish- 9.5, Core- 9, Cover- 12; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 16.0,
+    "oil": 16,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 12.0,
+    "shape": 12,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 10.0,
    "ls_length": 5.5,
    "ls_backend": 6.8,
@@ -8100,7 +8298,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "e86011f0c50cc6098ffc2520e9b3c61d40fda206ff4dbb74e0e1a4e77556ea98"
+   "source_hash": "2013ea0d62f25c0c60c85550556ecad4c1dc50d192f931a00fd28721c59c072a"
   },
   {
    "manufacturer": "Hammer",
@@ -8151,7 +8349,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/spawn",
     "https://www.bowwwl.com/bowling-ball-database/hammer/spawn",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-spawn.htm"
    ],
    "missing": [
@@ -8162,15 +8360,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30, Finish- 9.5, Core- 8.5, Cover- 12",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30, Finish- 9.5, Core- 8.5, Cover- 12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 14.0,
+    "oil": 14,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 8.8,
    "ls_length": 5.5,
    "ls_backend": 7.9,
@@ -8187,7 +8386,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "253f10bcb102a7fcbd4bee3664664c94001f743218f4e6ed5b8478161fbedcb0"
+   "source_hash": "2b755f5d7c304efab0c38390aac93d373bb04a95ea14082396e8e50b4d77ac00"
   },
   {
    "manufacturer": "Hammer",
@@ -8317,7 +8516,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/zero-mercy-hybrid",
     "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-hybrid",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-zero-mercy-hybrid.htm"
    ],
    "missing": [
@@ -8327,15 +8526,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 16 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 7.75, Core- 8.25, Cover- 11.75",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 16 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 7.75, Core- 8.25, Cover- 11.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 14.0,
+    "oil": 14,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 16.0,
+    "shape": 16,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 8.8,
    "ls_length": 8.5,
    "ls_backend": 8.9,
@@ -8352,7 +8552,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "b0a34bd2677b9bf2bda890a9e979146b7d8d36f8fb8ec712856a43ce9f999bbe"
+   "source_hash": "56dbc2ac751dad242a82043139fcee0a4ceec2700daacbf2c751e44c0f5e1ec2"
   },
   {
    "manufacturer": "Hammer",
@@ -8403,7 +8603,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/zero-mercy-pearl",
     "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-pearl",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-zero-mercy-pearl.htm"
    ],
    "missing": [
@@ -8413,15 +8613,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.5, Finish- 7.75, Core- 8.25, Cover- 11.5",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.5, Finish- 7.75, Core- 8.25, Cover- 11.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 14.0,
+    "oil": 14,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 18.0,
+    "shape": 18,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 8.8,
    "ls_length": 8.5,
    "ls_backend": 10.0,
@@ -8438,7 +8639,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "3f37f6b08e8ff2c7705317071e405b4b6646851965fa273ee72f24bef25b27b9"
+   "source_hash": "fbad5883759606a9b1c08f5f33798f67ae6bc9d1fca2eeb2ace11c365b4deede"
   },
   {
    "manufacturer": "Hammer",
@@ -8489,7 +8690,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/zero-mercy-solid",
     "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-solid",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-zero-mercy-solid.htm"
    ],
    "missing": [
@@ -8499,15 +8700,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 29.5, Finish- 9.25, Core- 8.25, Cover- 12",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 29.5, Finish- 9.25, Core- 8.25, Cover- 12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 16.0,
+    "oil": 16,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 14.0,
+    "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 10.0,
    "ls_length": 5.5,
    "ls_backend": 7.9,
@@ -8524,7 +8726,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "cfb38b0de241e9d59eff795be8115c11d34bf2269a409d02a9a7727198381a1b"
+   "source_hash": "a54fdaacc8027baa2699c8259dd74cace0123989fafe53737f5ca0baacdee824"
   },
   {
    "manufacturer": "Hammer",
@@ -8575,7 +8777,7 @@
    "spec_source_urls": [
     "https://hammerbowling.com/products/zero-mercy-tour",
     "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-tour",
-    "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/hammer-zero-mercy-tour.htm"
    ],
    "missing": [
@@ -8585,15 +8787,16 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 11 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 9.5, Core- 7, Cover- 10.75; Hammer text ties it to both the Zero Mercy line (cover) and the Obsession/Envy Tour series (core)",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 11 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 9.5, Core- 7, Cover- 10.75; Hammer text ties it to both the Zero Mercy line (cover) and the Obsession/Envy Tour series (core) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "motion_chart": {
-    "oil": 12.0,
+    "oil": 12,
     "oil_scale": "1 light - 16 heavy",
-    "shape": 11.0,
+    "shape": 11,
     "shape_scale": "1 smooth - 18 angular",
-    "source": "Brunswick Ball Motion Comparison Chart"
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
+   "status": "current",
    "ls_hook": 7.6,
    "ls_length": 5.5,
    "ls_backend": 6.3,
@@ -8610,7 +8813,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "b7a385079a23d51f9c9ed7ceec8fd071912bc8c331f828b78ad6803fb7d03839"
+   "source_hash": "ef571a9f92eb77bb5bad58c8b9dcb49c687c3b9493077c5d234edd8b64f198f4"
   },
   {
    "manufacturer": "Motiv",
@@ -9532,6 +9735,86 @@
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
    "source_hash": "adecd75b5663d94072d6d75791fa3fc84e7781812628407ca6c74ba2af44a536"
+  },
+  {
+   "manufacturer": "Motiv",
+   "parent_company": "Motiv",
+   "name": "Jackal Warpath",
+   "product_line": "Heavy Oil",
+   "performance_tier": null,
+   "release_date": "2027-01",
+   "colors": null,
+   "coverstock_name": "Leverage MXT Solid Reactive",
+   "cover_type": "solid",
+   "core_name": "Predator V2 Asymmetric",
+   "core_type": "asymmetric",
+   "rg_15": 2.47,
+   "diff_15": 0.054,
+   "int_diff_15": 0.015,
+   "factory_finish": "1000 Grit LSS",
+   "recommended_oil": "Heavy Oil",
+   "mfr_ratings": {
+    "hook": 90,
+    "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
+    "length": 51,
+    "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
+    "backend": 70,
+    "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
+    "reaction_shape": null
+   },
+   "retailer_ratings": {
+    "source_url": null,
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": null,
+    "length": null,
+    "length_scale": null,
+    "length_label": null,
+    "reaction_label": null,
+    "fcc": null
+   },
+   "reaction_description": "Strongest Jackal: early, heavy traction and continuous shape on heavy oil; cover responds well to surface changes.",
+   "image_url": null,
+   "image_source": null,
+   "product_url": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
+   "spec_source_urls": [
+    "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
+    "https://www.motivbowling.com/ball-guide/ball-guide.html"
+   ],
+   "missing": [
+    "image_url",
+    "performance_tier",
+    "colors",
+    "mfr_ratings.reaction_shape",
+    "retailer_ratings.source_url",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_scale",
+    "retailer_ratings.hook_potential_label",
+    "retailer_ratings.length",
+    "retailer_ratings.length_scale",
+    "retailer_ratings.length_label",
+    "retailer_ratings.reaction_label",
+    "retailer_ratings.fcc"
+   ],
+   "notes": "product_line is Motiv's own site category (Heavy Oil). Motiv page: 'AVAILABLE 1/6/2027' (pre-release; listed in the Ball Guide). Motiv reaction chart Flare Potential: 7\"+. Motiv does not publish a tier or name the color; bowling.com has no page for this ball yet (404 on 2026-12-06), so performance_tier, colors and retailer ratings are null. image_url null: Motiv's product photo (https://www.motivbowling.com/userfiles/filemanager/d6n9vnmjlysfk9jmjwq4) returned HTTP 403 to the catalog image check on 2026-12-06, and bowling.com has no product page yet.",
+   "status": "current",
+   "ls_hook": 9.1,
+   "ls_length": 5.6,
+   "ls_backend": 7.3,
+   "ls_oil": "heavy",
+   "ls_oil_min": "heavy",
+   "ls_oil_max": "heavy",
+   "reaction_shape": "angular",
+   "reaction_basis": {
+    "hook": "mfr_rating_inferred_scale",
+    "length": "mfr_rating_inferred_scale",
+    "backend": "mfr_rating_inferred_scale",
+    "shape": "spec_estimate",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "high",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "9b354b04c2f1cf5aac4643024cd855d8a443e4d8bcfb59c50170a30ddf3d1d35"
   },
   {
    "manufacturer": "Motiv",
@@ -10666,7 +10949,7 @@
     "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Pearl Evil Eye adding length and more flip down lane than the solid version.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Evil_Eye_Pearl_1600x1600.png",
@@ -10675,13 +10958,13 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/evil-eye-pearl",
     "https://www.bowling.com/products/radical-evil-eye-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.8,
    "ls_length": 5.5,
@@ -10699,7 +10982,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "235407f991ebf2ed3e5adc90de755bbe7b30ef9377d02aec5c0f0c2bf5e3f706"
+   "source_hash": "f92969d5f46883c586c10d90c6872d64f3096d55596228c9226fa93b9224b1ce"
   },
   {
    "manufacturer": "Radical",
@@ -10736,7 +11019,7 @@
     "shape": 10,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "High-hook asymmetric pearl with an upgraded, more friction-responsive cover.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Guru_Oracle_Pearl_1600x1600.png",
@@ -10745,12 +11028,12 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/guru-oracle-pearl",
     "https://www.bowling.com/products/radical-guru-oracle-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.2,
    "ls_length": 5.5,
@@ -10768,7 +11051,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "0fbe25e3be23c3ee707d3b854662a25d3a0729110d066c5a223d4b72d053d2e4"
+   "source_hash": "e878a583d8fb62bb08a9004dcdd8956bbabe123832cebf32e23ed3d12561b472"
   },
   {
    "manufacturer": "Radical",
@@ -10805,7 +11088,7 @@
     "shape": 11,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Low-diff symmetric benchmark with a hybrid cover for controllable, consistent motion.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Reliable/Intel_Recon_Hybrid_1600x1600.png",
@@ -10814,13 +11097,13 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/intel-recon-hybrid",
     "https://www.bowling.com/products/radical-intel-recon-hybrid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Reliable\". recommended_oil from bowling.com (manufacturer page does not state it). Manufacturer lists release date November 19, 2026 (after this catalog date) while already showing it under Current.",
+   "notes": "performance_tier mapped from manufacturer level \"Reliable\". recommended_oil from bowling.com (manufacturer page does not state it). Manufacturer lists release date November 19, 2026 (after this catalog date) while already showing it under Current. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 3.4,
    "ls_length": 8.5,
@@ -10838,7 +11121,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "398c7ef8d75b12fc1fdc7100a2fd8df14895d8c1348282174334d3cf1f1564bd"
+   "source_hash": "55cf2dd48b54914ddfa53dc192c65d5e4bec5c0279bd1dfed357ffaa77ceaae8"
   },
   {
    "manufacturer": "Radical",
@@ -10875,7 +11158,7 @@
     "shape": 6,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Low-diff symmetric benchmark using a control-oriented solid cover for high-friction conditions.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Reliable/Intel_Tour_1600x1600.png",
@@ -10884,13 +11167,13 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/intel-tour",
     "https://www.bowling.com/products/radical-intel-tour.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Reliable\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Reliable\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.8,
    "ls_length": 3.0,
@@ -10908,7 +11191,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "37f7362ee46bac6302229c9a353e84492865dd47d62594e5389d1dfa4feafa78"
+   "source_hash": "4526ad9a3a32ccafdb97b5708fe247d79a1f84f1ea80246a9b3cb84c6b44ff09"
   },
   {
    "manufacturer": "Radical",
@@ -10935,7 +11218,7 @@
     "shape": 8,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Symmetric hybrid with a new cover that reads midlane a bit sooner and stays controllable late.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Reliable-Plus/No_Doubt_Hybrid_1600x1600.png",
@@ -10944,14 +11227,14 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/no-doubt-hybrid",
     "https://www.bowling.com/products/radical-no-doubt-hybrid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings",
     "retailer_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Reliable Plus\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Reliable Plus\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 5.8,
    "ls_length": 5.1,
@@ -10969,7 +11252,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "2aaa5b9d50aa3f47b7304fde797715c474d2b8ae9f4a0b1ac72e841e9035175d"
+   "source_hash": "5381ae0e72de8a71b9a0f8dd9ca66587d1513343dcfbf650e9153b06c08cf20b"
   },
   {
    "manufacturer": "Radical",
@@ -11068,7 +11351,7 @@
     "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Entry-level symmetric pearl with easy length and a usable backend.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/EZ-Use/Revenge_Pearl_1600x1600.png",
@@ -11077,13 +11360,13 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/revenge-pearl",
     "https://www.bowling.com/products/radical-revenge-pearl.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"EZ-Use\". recommended_oil from bowling.com (manufacturer page does not state it). bowling.com Breakpoint Shape: Medium.",
+   "notes": "performance_tier mapped from manufacturer level \"EZ-Use\". recommended_oil from bowling.com (manufacturer page does not state it). bowling.com Breakpoint Shape: Medium. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.2,
    "ls_length": 8.5,
@@ -11101,7 +11384,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "5f0580d9bd33ce48a952795dd596d7a7281eb21cbc5b2aa175c0a9e328326c7a"
+   "source_hash": "dd4361b211400a926dae8224feefd7acc536823befb873cba6ca059e301164b4"
   },
   {
    "manufacturer": "Radical",
@@ -11138,7 +11421,7 @@
     "shape": 11,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Entry-level symmetric solid with an earlier, smoother read than the pearl.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/EZ-Use/Revenge_Solid_1600x1600.png",
@@ -11147,13 +11430,13 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/revenge-solid",
     "https://www.bowling.com/products/radical-revenge-solid.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "int_diff_15",
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"EZ-Use\". recommended_oil from bowling.com (manufacturer page does not state it). bowling.com Breakpoint Shape: Medium.",
+   "notes": "performance_tier mapped from manufacturer level \"EZ-Use\". recommended_oil from bowling.com (manufacturer page does not state it). bowling.com Breakpoint Shape: Medium. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 2.8,
    "ls_length": 5.5,
@@ -11171,7 +11454,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "1c30bbb0e6652921f1ae3bb809d7294c7c6a7c82db423615dd6ab014d87ac262"
+   "source_hash": "cadc933f219d10d997f6e757e341449877b9d56d8a5d62b12d1549aa05653fc5"
   },
   {
    "manufacturer": "Radical",
@@ -11333,7 +11616,7 @@
     "shape": 13,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "reaction_description": "Updated Vexed core with higher differential for more flare and stronger overall motion.",
    "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Vexed_Variant_1600x1600.png",
@@ -11342,12 +11625,12 @@
    "spec_source_urls": [
     "https://radicalbowling.com/products/balls/current/vexed-variant",
     "https://www.bowling.com/products/radical-vexed-variant.htm",
-    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    ],
    "missing": [
     "mfr_ratings"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
+   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 8.2,
    "ls_length": 5.5,
@@ -11365,7 +11648,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "1158b166d11f1131d546bf0dfb6165f1ecaf927ab13b0d7fbedadf86a7f22837"
+   "source_hash": "9cf8102072e98e45f0b586b7ab906fe203d642d154cf46486bd9b49927ed5d08"
   },
   {
    "manufacturer": "Roto Grip",
@@ -15591,6 +15874,96 @@
   {
    "manufacturer": "Track",
    "parent_company": "Brunswick",
+   "name": "Blazing Heat",
+   "product_line": "Heat",
+   "performance_tier": "mid",
+   "release_date": "2026-12",
+   "colors": "Orange / Ruby / Fire",
+   "coverstock_name": "Delayed Response Pearl (HK22)",
+   "cover_type": "pearl",
+   "core_name": "Modified Tri-Core",
+   "core_type": null,
+   "rg_15": 2.5,
+   "diff_15": 0.038,
+   "int_diff_15": null,
+   "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+   "recommended_oil": "Light to medium oil",
+   "mfr_ratings": {
+    "hook": null,
+    "hook_scale": null,
+    "length": null,
+    "length_scale": null,
+    "backend": null,
+    "backend_scale": null,
+    "reaction_shape": "Length with strong backend"
+   },
+   "retailer_ratings": {
+    "source_url": "https://www.bowling.com/products/track-blazing-heat.htm",
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": "Medium",
+    "length": null,
+    "length_scale": null,
+    "length_label": "Long",
+    "reaction_label": "Length with strong backend",
+    "fcc": null
+   },
+   "motion_chart": {
+    "oil": 6,
+    "oil_scale": "1 light - 16 heavy",
+    "shape": 10,
+    "shape_scale": "1 smooth - 18 angular",
+    "source": "Brunswick Ball Motion Comparison Chart",
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   },
+   "reaction_description": "Pearl for lighter oil and higher friction: clean through the front, controlled midlane read, smooth continuous backend.",
+   "image_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Blazing_Heat_1600x1600_d034ba66-cc5c-4852-bc4a-a8e59266bee3.png",
+   "image_source": "manufacturer",
+   "product_url": "https://trackbowling.com/products/blazing-heat",
+   "spec_source_urls": [
+    "https://trackbowling.com/products/blazing-heat",
+    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Blazing_Heat_Info_Sheet_1026-06.pdf",
+    "https://www.bowling.com/products/track-blazing-heat.htm",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+   ],
+   "missing": [
+    "core_type",
+    "int_diff_15",
+    "mfr_ratings.hook",
+    "mfr_ratings.hook_scale",
+    "mfr_ratings.length",
+    "mfr_ratings.length_scale",
+    "mfr_ratings.backend",
+    "mfr_ratings.backend_scale",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_scale",
+    "retailer_ratings.length",
+    "retailer_ratings.length_scale",
+    "retailer_ratings.fcc"
+   ],
+   "notes": "Manufacturer performance category: \"Mid\"; bowling.com category: \"Upper Mid-Performance\". product_line from the manufacturer's description (\"The Heat line\"). mfr_ratings.reaction_shape is the manufacturer's \"Reaction\" spec. Core type not published (no ASY value). Manufacturer release date December 10, 2026. motion_chart read from the December 2026 Ball Motion Comparison Chart (Form #1126-01), where it is a newly added ball.",
+   "status": "current",
+   "ls_hook": 4.0,
+   "ls_length": 8.5,
+   "ls_backend": 5.8,
+   "ls_oil": "light",
+   "ls_oil_min": "light",
+   "ls_oil_max": "medium",
+   "reaction_shape": "angular",
+   "reaction_basis": {
+    "hook": "mfr_motion_chart",
+    "length": "label",
+    "backend": "mfr_motion_chart",
+    "shape": "mfr_rating",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "medium",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "beaa7a0e50f69abf90691322210e19f5b71b0b4dfa87c6afd509a15ac7d0de85"
+  },
+  {
+   "manufacturer": "Track",
+   "parent_company": "Brunswick",
    "name": "Kinetic Sapphire Ice",
    "product_line": "Kinetic",
    "performance_tier": "mid",
@@ -15634,13 +16007,13 @@
     "shape": 17,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://trackbowling.com/products/kinetic-sapphire-ice",
    "spec_source_urls": [
     "https://trackbowling.com/products/kinetic-sapphire-ice",
     "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Kinetic_Sapphire_Ice_Info_Sheet_0226-13.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/track-kinetic-sapphire-ice.htm"
    ],
    "missing": [
@@ -15656,7 +16029,7 @@
     "retailer_ratings.length_scale",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type asymmetric: manufacturer publishes an ASY value (0.006 @15 lb) for the Shuttle core. int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type asymmetric: manufacturer publishes an ASY value (0.006 @15 lb) for the Shuttle core. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 4.0,
    "ls_length": 8.5,
@@ -15674,7 +16047,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "c76a36e24e3ebc1a782fb2e7f03c387b54b1f178a325e700cb656bd0d76a7149"
+   "source_hash": "7ecc60cba24162185a7bf6502702071a8da841c2e500d63c1baa9d359249901a"
   },
   {
    "manufacturer": "Track",
@@ -15722,13 +16095,13 @@
     "shape": 13,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://trackbowling.com/products/paragon-fire",
    "spec_source_urls": [
     "https://trackbowling.com/products/paragon-fire",
     "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Paragon_Fire_Info_Sheet_0426-18.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/track-paragon-fire.htm"
    ],
    "missing": [
@@ -15744,7 +16117,7 @@
     "retailer_ratings.length_scale",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('sanded, asymmetric options'). int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('sanded, asymmetric options'). int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 6.4,
    "ls_length": 8.5,
@@ -15762,7 +16135,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a3d9199f7793c41f295e5c2ba055709f27bc2c2d3d37d70f9dcc5920f20dce51"
+   "source_hash": "99232c1659d5c2124c7f097d06c44ac681ce60e215e902dc3e2ef090f139d4ab"
   },
   {
    "manufacturer": "Track",
@@ -15977,13 +16350,13 @@
     "shape": 14,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://trackbowling.com/products/synthesis-prime",
    "spec_source_urls": [
     "https://trackbowling.com/products/synthesis-prime",
     "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Synthesis_Prime_Info_Sheet_0726-36.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/track-synthesis-prime.htm"
    ],
    "missing": [
@@ -16001,7 +16374,7 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values for the I-Core Gen4 core. Positioned by manufacturer as a version of the Synthesis. int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values for the I-Core Gen4 core. Positioned by manufacturer as a version of the Synthesis. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 7.0,
    "ls_length": 6.3,
@@ -16019,7 +16392,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a872dbc5821e6ee4443fd3d0ee7d2c2469c86ae808ba66d63cd8a134c6cf58c3"
+   "source_hash": "0f755c091a77887dbc7617ffce45715da6987f99ad0830814a0956e325ebbe26"
   },
   {
    "manufacturer": "Track",
@@ -16067,13 +16440,13 @@
     "shape": 16,
     "shape_scale": "1 smooth - 18 angular",
     "source": "Brunswick Ball Motion Comparison Chart",
-    "source_url": "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
    "product_url": "https://trackbowling.com/products/theorem-delta",
    "spec_source_urls": [
     "https://trackbowling.com/products/theorem-delta",
     "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Theorem_Delta_Info_Sheet_0526-30.pdf",
-    "https://cdn.shopify.com/s/files/1/0609/7590/7033/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+    "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
     "https://www.bowling.com/products/track-theorem-delta.htm"
    ],
    "missing": [
@@ -16089,7 +16462,7 @@
     "retailer_ratings.length_scale",
     "retailer_ratings.fcc"
    ],
-   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Upper Mid'; bowling.com category: 'Upper Mid-Performance'. core_type per manufacturer core name 'MC\u00b2 Asym' and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value.",
+   "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Upper Mid'; bowling.com category: 'Upper Mid-Performance'. core_type per manufacturer core name 'MC\u00b2 Asym' and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
    "status": "current",
    "ls_hook": 6.4,
    "ls_length": 8.5,
@@ -16107,7 +16480,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "827db29ce6deeec21998fb98f7767462644fc6911a1fdef91485d60880f4f6a9"
+   "source_hash": "b615f0dd18debc02ada39a5ab433713f1f07c8fb15ba45e631eb297ff3dbd55b"
   },
   {
    "manufacturer": "Track",
