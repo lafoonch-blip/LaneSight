@@ -1,8 +1,8 @@
 {
  "catalog_version": "ball-catalog-1.0",
  "normalizer_version": "ls-reaction-1.0",
- "retrieved_at": "2026-12-06",
- "count": 219,
+ "retrieved_at": "2026-12-20",
+ "count": 221,
  "balls": [
   {
    "manufacturer": "900 Global",
@@ -9741,9 +9741,9 @@
    "parent_company": "Motiv",
    "name": "Jackal Warpath",
    "product_line": "Heavy Oil",
-   "performance_tier": null,
+   "performance_tier": "high",
    "release_date": "2027-01",
-   "colors": null,
+   "colors": "Dark Red/Red/Black Solid",
    "coverstock_name": "Leverage MXT Solid Reactive",
    "cover_type": "solid",
    "core_name": "Predator V2 Asymmetric",
@@ -9763,7 +9763,7 @@
     "reaction_shape": null
    },
    "retailer_ratings": {
-    "source_url": null,
+    "source_url": "https://www.bowling.com/products/motiv-jackal-warpath.htm",
     "hook_potential": null,
     "hook_potential_scale": null,
     "hook_potential_label": null,
@@ -9774,19 +9774,16 @@
     "fcc": null
    },
    "reaction_description": "Strongest Jackal: early, heavy traction and continuous shape on heavy oil; cover responds well to surface changes.",
-   "image_url": null,
-   "image_source": null,
+   "image_url": "https://cdn-images.bowling.com/productimages/motiv-jackal-warpath-bowling-ball-32415.jpg",
+   "image_source": "retailer",
    "product_url": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
    "spec_source_urls": [
     "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
-    "https://www.motivbowling.com/ball-guide/ball-guide.html"
+    "https://www.motivbowling.com/ball-guide/ball-guide.html",
+    "https://www.bowling.com/products/motiv-jackal-warpath.htm"
    ],
    "missing": [
-    "image_url",
-    "performance_tier",
-    "colors",
     "mfr_ratings.reaction_shape",
-    "retailer_ratings.source_url",
     "retailer_ratings.hook_potential",
     "retailer_ratings.hook_potential_scale",
     "retailer_ratings.hook_potential_label",
@@ -9796,7 +9793,7 @@
     "retailer_ratings.reaction_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "product_line is Motiv's own site category (Heavy Oil). Motiv page: 'AVAILABLE 1/6/2027' (pre-release; listed in the Ball Guide). Motiv reaction chart Flare Potential: 7\"+. Motiv does not publish a tier or name the color; bowling.com has no page for this ball yet (404 on 2026-12-06), so performance_tier, colors and retailer ratings are null. image_url null: Motiv's product photo (https://www.motivbowling.com/userfiles/filemanager/d6n9vnmjlysfk9jmjwq4) returned HTTP 403 to the catalog image check on 2026-12-06, and bowling.com has no product page yet.",
+   "notes": "product_line is Motiv's own site category (Heavy Oil). Motiv page: 'AVAILABLE 1/6/2027' (pre-release; listed in the Ball Guide). Motiv reaction chart Flare Potential: 7\"+. Motiv does not publish a tier or name the color; performance_tier is bowling.com's category 'High-Performance Balls' and colors are bowling.com's (both added 2026-12-20, when bowling.com's page went up; it was 404 on 2026-12-06). bowling.com's 15 lb RG 2.47, diff 0.054 and mass bias diff 0.015 match Motiv's. bowling.com shows no hook/length/reaction ratings for this ball, so retailer ratings stay null. image_url is bowling.com's product photo (image_source retailer, as for other Motiv balls); Motiv's own photo returned HTTP 403 to the catalog image check on 2026-12-06.",
    "status": "current",
    "ls_hook": 9.1,
    "ls_length": 5.6,
@@ -9814,7 +9811,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "9b354b04c2f1cf5aac4643024cd855d8a443e4d8bcfb59c50170a30ddf3d1d35"
+   "source_hash": "3181f8fa4fe6ee599470975ea72abc0960ec4b75cf7a052d567f87261f25a3da"
   },
   {
    "manufacturer": "Motiv",
@@ -9865,8 +9862,9 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "performance_tier from bowling.com 'Ball Performance' category (Mid Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Light-Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 3\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).",
-   "status": "current",
+   "notes": "performance_tier from bowling.com 'Ball Performance' category (Mid Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Light-Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 3\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-20",
    "ls_hook": 6.4,
    "ls_length": 5.6,
    "ls_backend": 6.6,
@@ -9883,7 +9881,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "dd22015d9778c64b25d7a415112e33bf478c71bd8dc274f94d7fe51f7db15c75"
+   "source_hash": "4cfb93b6ea81351a8ac33c9a216fbe4ca5fa47b4def86b36cd8b8405c3948c1a"
   },
   {
    "manufacturer": "Motiv",
@@ -10217,8 +10215,9 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).",
-   "status": "current",
+   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-20",
    "ls_hook": 7.0,
    "ls_length": 6.7,
    "ls_backend": 7.3,
@@ -10235,7 +10234,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "78cdfe80e2185ee044655a9ebafc75bc0e22545d1527bec81f8e94f897d181dc"
+   "source_hash": "5545f6fc998b4d29ffa7f68a65d8c54ed492dbfb67463266754fcdcee31370b8"
   },
   {
    "manufacturer": "Motiv",
@@ -10359,8 +10358,9 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Release date from unlabeled date 10/22/2025 shown under title on Motiv page. bowling.com shows hook/length as text labels only (no numeric scale).",
-   "status": "current",
+   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Release date from unlabeled date 10/22/2025 shown under title on Motiv page. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-20",
    "ls_hook": 8.5,
    "ls_length": 6.4,
    "ls_backend": 7.7,
@@ -10377,7 +10377,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "f5ac30d2a39623e79601cabd160bc3b39249e34b965f6f70ff330f49ef818fbc"
+   "source_hash": "0e0fae5373a26051d763676f2fe7ffe23a98d9a9a8492b825e030450456498d8"
   },
   {
    "manufacturer": "Motiv",
@@ -10571,8 +10571,9 @@
     "retailer_ratings.length",
     "retailer_ratings.length_label"
    ],
-   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium-Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Motiv page states no oil category and no labeled release date (unlabeled 8/13/2025 used); placed in Ball Guide row 2 (medium-heavy row). bowling.com lane condition: Medium to Heavy Oil. A reviewer on the Motiv page mentions discontinuation but the page does not mark it retired. bowling.com shows hook/length as text labels only (no numeric scale).",
-   "status": "current",
+   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium-Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Motiv page states no oil category and no labeled release date (unlabeled 8/13/2025 used); placed in Ball Guide row 2 (medium-heavy row). bowling.com lane condition: Medium to Heavy Oil. A reviewer on the Motiv page mentions discontinuation but the page does not mark it retired. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-20",
    "ls_hook": 7.8,
    "ls_length": 7.7,
    "ls_backend": 8.9,
@@ -10589,7 +10590,7 @@
    },
    "reaction_confidence": "high",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "d2c14928b3a35af092d7d8c2c91910724999a15bfda173e4b23df8e1591a89a2"
+   "source_hash": "df3d9a14db453fdb721e29293a7ea8ce3dc943c83c26c889108592512cd1f76d"
   },
   {
    "manufacturer": "Motiv",
@@ -11789,6 +11790,78 @@
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
    "source_hash": "bacbd7c159a78a337effcbfe7eb480c8c995ba33738063e5c20c7293b7f5e56d"
+  },
+  {
+   "manufacturer": "Roto Grip",
+   "parent_company": "Storm Products",
+   "name": "Gremlin STP",
+   "product_line": "HP3",
+   "performance_tier": "upper_mid",
+   "release_date": "2027-01",
+   "colors": "Shadow/Teal/Platinum",
+   "coverstock_name": "V-R2 Pearl Reactive",
+   "cover_type": "pearl",
+   "core_name": "Rondure MaxD Core",
+   "core_type": "asymmetric",
+   "rg_15": 2.5,
+   "diff_15": 0.058,
+   "int_diff_15": 0.01,
+   "factory_finish": "Power Edge",
+   "recommended_oil": "Medium to Medium/Heavy",
+   "mfr_ratings": {
+    "hook": null,
+    "hook_scale": null,
+    "length": "8-10",
+    "length_scale": "Storm 'Hook Length' slider segment(s), 1-11 (1=Early, 11=Late)",
+    "backend": "8-10",
+    "backend_scale": "Storm 'Ball Shape' slider segment(s), 1-11 (1=Smooth, 11=Angular)",
+    "reaction_shape": "Angular"
+   },
+   "retailer_ratings": {
+    "source_url": "https://www.bowling.com/products/roto-grip-gremlin-stp.htm",
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": null,
+    "length": null,
+    "length_scale": null,
+    "length_label": "Late",
+    "reaction_label": "Angular"
+   },
+   "reaction_description": "Polished pearl asymmetric that clears the front, saves energy and makes a quick, angular move downlane.",
+   "image_url": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGJ/BBMRGJ.png",
+   "image_source": "manufacturer",
+   "product_url": "https://www.stormbowling.com/roto-grip-gremlin-stp-bowling-ball",
+   "spec_source_urls": [
+    "https://www.stormbowling.com/roto-grip-gremlin-stp-bowling-ball",
+    "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Roto_Grip/Gremlin_STP/TECH%20DOC_GREMLIN-STP.pdf",
+    "https://www.bowling.com/products/roto-grip-gremlin-stp.htm"
+   ],
+   "motion_chart": null,
+   "missing": [
+    "mfr_ratings.hook",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_label",
+    "retailer_ratings.length"
+   ],
+   "notes": "performance_tier from bowling.com category 'Upper Mid-Performance Balls'; manufacturer line code HP3. Storm page spec block shows the 16 lb ball (RG 2.5, diff 0.056); 15 lb values (2.50 / .058 / PSA .010) from the Roto Grip tech sheet, matching the page's headline specs and bowling.com's 15 lb figures. int_diff_15 is Storm's 15 lb 'PSA'. Same cover family and core as Gremlin, with the next-generation V-R2 cover. Factory finish: tech sheet, page text and bowling.com say Power Edge; the page's spec block says '2000 Grit', so the tech sheet value is used. Storm ball profile: Responsive Asymmetrical; flare potential High; durometer 73-75. mfr_ratings are the Hook Length and Ball Shape slider segments embedded in the stormbowling.com product page (labels 'Mid-lane-Late' and 'Angular'). Release date 01/15/27 per Storm page.",
+   "status": "current",
+   "ls_hook": 7.7,
+   "ls_length": 8.2,
+   "ls_backend": 8.2,
+   "ls_oil": "medium",
+   "ls_oil_min": "medium",
+   "ls_oil_max": "medium_heavy",
+   "reaction_shape": "angular",
+   "reaction_basis": {
+    "hook": "spec_estimate",
+    "length": "mfr_rating",
+    "backend": "mfr_rating",
+    "shape": "mfr_rating",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "medium",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "b51ec7f2e2285870d8be353d64650a76b4ab487ba4bf3aba51b0b4885414b09c"
   },
   {
    "manufacturer": "Roto Grip",
@@ -13383,6 +13456,78 @@
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
    "source_hash": "823ff5d1765a752b4dec148ffe4343d089d2e7a36cdbaa3f9083e1ab8739329f"
+  },
+  {
+   "manufacturer": "Storm",
+   "parent_company": "Storm Products",
+   "name": "EOS",
+   "product_line": "Premier",
+   "performance_tier": "high",
+   "release_date": "2027-01",
+   "colors": "3-tone Purple",
+   "coverstock_name": "N2X Solid Reactive",
+   "cover_type": "solid",
+   "core_name": "Axis Gradient A.I. Core",
+   "core_type": "asymmetric",
+   "rg_15": 2.48,
+   "diff_15": 0.052,
+   "int_diff_15": 0.022,
+   "factory_finish": "2000-grit Abralon",
+   "recommended_oil": "Medium-to-Heavy",
+   "mfr_ratings": {
+    "hook": null,
+    "hook_scale": null,
+    "length": "2-6",
+    "length_scale": "Storm 'Hook Length' slider segment(s), 1-11 (1=Early, 11=Late)",
+    "backend": "5-8",
+    "backend_scale": "Storm 'Ball Shape' slider segment(s), 1-11 (1=Smooth, 11=Angular)",
+    "reaction_shape": "Arc"
+   },
+   "retailer_ratings": {
+    "source_url": "https://www.bowling.com/products/storm-eos.htm",
+    "hook_potential": null,
+    "hook_potential_scale": null,
+    "hook_potential_label": null,
+    "length": null,
+    "length_scale": null,
+    "length_label": "Medium to Long",
+    "reaction_label": "Strong, continuous arc"
+   },
+   "reaction_description": "Strong solid asymmetric that reads in the midlane and turns gradually into a continuous arc; a first ball for fresh, heavier oil.",
+   "image_url": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVEO/BBMVEO.png",
+   "image_source": "manufacturer",
+   "product_url": "https://www.stormbowling.com/storm-eos-bowling-ball",
+   "spec_source_urls": [
+    "https://www.stormbowling.com/storm-eos-bowling-ball",
+    "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Storm/Eos/EOS%20Tech%20Data%20Final.pdf",
+    "https://www.bowling.com/products/storm-eos.htm"
+   ],
+   "motion_chart": null,
+   "missing": [
+    "mfr_ratings.hook",
+    "retailer_ratings.hook_potential",
+    "retailer_ratings.hook_potential_label",
+    "retailer_ratings.length"
+   ],
+   "notes": "performance_tier from bowling.com category 'High-Performance Balls'; Storm line 'Premier'. Storm page spec block shows the 16 lb ball (RG 2.47, diff 0.047, PSA 0.021); 15 lb values (2.48 / .052 / PSA .022) from the Storm tech data sheet, matching bowling.com's 15 lb RG and diff. int_diff_15 is Storm's 15 lb 'PSA'. Symmetry 'Asymmetrical' per Storm page and tech sheet. Storm ball profile: Controlled Asymmetrical; reaction need: Balanced Mid Lane Read; flare potential High; durometer 73-75. mfr_ratings are the Hook Length and Ball Shape slider segments embedded in the stormbowling.com product page (labels 'Mid-lane' and 'Arc'). recommended_oil from the Storm page ('medium-to-heavy oil'; Oil Volume filter Medium-Heavy/Heavy). bowling.com lists coverstock as '2X Solid Reactive'; Storm's name N2X used. Release date 01/15/27 per Storm page.",
+   "status": "current",
+   "ls_hook": 9.2,
+   "ls_length": 3.7,
+   "ls_backend": 6.0,
+   "ls_oil": "medium_heavy",
+   "ls_oil_min": "medium",
+   "ls_oil_max": "heavy",
+   "reaction_shape": "arc",
+   "reaction_basis": {
+    "hook": "spec_estimate",
+    "length": "mfr_rating",
+    "backend": "mfr_rating",
+    "shape": "mfr_rating",
+    "oil": "mfr_rating"
+   },
+   "reaction_confidence": "medium",
+   "normalizer_version": "ls-reaction-1.0",
+   "source_hash": "9386ff0383beda04baed6e84b1ff90256e4141110b11591a63828e83b87305ef"
   },
   {
    "manufacturer": "Storm",

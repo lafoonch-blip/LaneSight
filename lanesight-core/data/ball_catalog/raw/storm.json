@@ -419,6 +419,61 @@
  {
   "manufacturer": "Storm",
   "parent_company": "Storm Products",
+  "name": "EOS",
+  "product_line": "Premier",
+  "performance_tier": "high",
+  "release_date": "2027-01",
+  "colors": "3-tone Purple",
+  "coverstock_name": "N2X Solid Reactive",
+  "cover_type": "solid",
+  "core_name": "Axis Gradient A.I. Core",
+  "core_type": "asymmetric",
+  "rg_15": 2.48,
+  "diff_15": 0.052,
+  "int_diff_15": 0.022,
+  "factory_finish": "2000-grit Abralon",
+  "recommended_oil": "Medium-to-Heavy",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": "2-6",
+   "length_scale": "Storm 'Hook Length' slider segment(s), 1-11 (1=Early, 11=Late)",
+   "backend": "5-8",
+   "backend_scale": "Storm 'Ball Shape' slider segment(s), 1-11 (1=Smooth, 11=Angular)",
+   "reaction_shape": "Arc"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/storm-eos.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": null,
+   "length": null,
+   "length_scale": null,
+   "length_label": "Medium to Long",
+   "reaction_label": "Strong, continuous arc"
+  },
+  "reaction_description": "Strong solid asymmetric that reads in the midlane and turns gradually into a continuous arc; a first ball for fresh, heavier oil.",
+  "image_url": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMVEO/BBMVEO.png",
+  "image_source": "manufacturer",
+  "product_url": "https://www.stormbowling.com/storm-eos-bowling-ball",
+  "spec_source_urls": [
+   "https://www.stormbowling.com/storm-eos-bowling-ball",
+   "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Storm/Eos/EOS%20Tech%20Data%20Final.pdf",
+   "https://www.bowling.com/products/storm-eos.htm"
+  ],
+  "motion_chart": null,
+  "missing": [
+   "mfr_ratings.hook",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_label",
+   "retailer_ratings.length"
+  ],
+  "notes": "performance_tier from bowling.com category 'High-Performance Balls'; Storm line 'Premier'. Storm page spec block shows the 16 lb ball (RG 2.47, diff 0.047, PSA 0.021); 15 lb values (2.48 / .052 / PSA .022) from the Storm tech data sheet, matching bowling.com's 15 lb RG and diff. int_diff_15 is Storm's 15 lb 'PSA'. Symmetry 'Asymmetrical' per Storm page and tech sheet. Storm ball profile: Controlled Asymmetrical; reaction need: Balanced Mid Lane Read; flare potential High; durometer 73-75. mfr_ratings are the Hook Length and Ball Shape slider segments embedded in the stormbowling.com product page (labels 'Mid-lane' and 'Arc'). recommended_oil from the Storm page ('medium-to-heavy oil'; Oil Volume filter Medium-Heavy/Heavy). bowling.com lists coverstock as '2X Solid Reactive'; Storm's name N2X used. Release date 01/15/27 per Storm page.",
+  "status": "current"
+ },
+ {
+  "manufacturer": "Storm",
+  "parent_company": "Storm Products",
   "name": "Equinox Hybrid",
   "product_line": "Premier",
   "performance_tier": "high",
