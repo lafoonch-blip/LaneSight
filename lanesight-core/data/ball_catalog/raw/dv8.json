@@ -110,6 +110,78 @@
  {
   "manufacturer": "DV8",
   "parent_company": "Brunswick",
+  "name": "Egomaniac",
+  "product_line": "$$$$$",
+  "performance_tier": "upper_mid",
+  "release_date": "2026-12",
+  "colors": "Lime / Silver / Purple",
+  "coverstock_name": "HK22C² - Jailbreak (T8)",
+  "cover_type": "hybrid",
+  "core_name": "Duplexity",
+  "core_type": "symmetric",
+  "rg_15": 2.53,
+  "diff_15": 0.053,
+  "int_diff_15": null,
+  "factory_finish": "500, 2000 Siaair Micro Pad",
+  "recommended_oil": "Medium to heavy oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Strong overall hook"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/dv8-egomaniac.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium-High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Middle",
+   "reaction_label": "Strong overall hook",
+   "fcc": null
+  },
+  "motion_chart": {
+   "oil": 11,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 9,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
+  "reaction_description": "Strong symmetric hybrid for no-thumb and rev-dominant players: picks up in the midlane with a round, continuous motion.",
+  "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSS/Egomaniac_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://dv8bowling.com/products/balls/current/egomaniac",
+  "spec_source_urls": [
+   "https://dv8bowling.com/products/balls/current/egomaniac",
+   "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Info-sheets/Egomaniac_Info_Sheet_1026-04.pdf",
+   "https://www.bowling.com/products/dv8-egomaniac.htm",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  ],
+  "missing": [
+   "int_diff_15",
+   "mfr_ratings.hook",
+   "mfr_ratings.hook_scale",
+   "mfr_ratings.length",
+   "mfr_ratings.length_scale",
+   "mfr_ratings.backend",
+   "mfr_ratings.backend_scale",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_scale",
+   "retailer_ratings.length",
+   "retailer_ratings.length_scale",
+   "retailer_ratings.fcc"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"$$$$$\" (bowling.com: High-Performance Balls). mfr_ratings.reaction_shape is the manufacturer's \"Performance\" spec. No Hook/Length numbers on the DV8 page. core_type symmetric: manufacturer calls Duplexity a symmetric core. Manufacturer release date December 10, 2026. motion_chart read from the December 2026 Ball Motion Comparison Chart (Form #1126-01), where it is a newly added ball.",
+  "status": "current"
+ },
+ {
+  "manufacturer": "DV8",
+  "parent_company": "Brunswick",
   "name": "Heckler Taunt",
   "product_line": "$$$$$$",
   "performance_tier": "high",
@@ -147,10 +219,10 @@
   "motion_chart": {
    "oil": 12,
    "oil_scale": "1 light - 16 heavy",
-   "shape": 14,
+   "shape": 10,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "reaction_description": "Strong no-thumb hybrid that slows down early and keeps a forward, controlled motion in heavier oil.",
   "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Heckler_Taunt_1600x1600.png",
@@ -159,10 +231,10 @@
   "spec_source_urls": [
    "https://dv8bowling.com/products/balls/current/heckler-taunt",
    "https://www.bowling.com/products/dv8-heckler-taunt.htm",
-   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   ],
   "missing": [],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
+  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null. motion_chart corrected 2026-12-06: the ball sits at oil 12 x shape 10 on both the Oct-Nov and December 2026 charts; the earlier record had shape 14, which is The Great One's position.",
   "status": "current"
  },
  {
@@ -208,7 +280,7 @@
    "shape": 12,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "reaction_description": "No-thumb asymmetric pearl that gets length and makes a strong backend move on medium-heavy oil.",
   "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Intense_Collision_1600x1600.png",
@@ -217,10 +289,10 @@
   "spec_source_urls": [
    "https://dv8bowling.com/products/balls/current/intense-collision",
    "https://www.bowling.com/products/dv8-intense-collision.htm",
-   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   ],
   "missing": [],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
+  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). DV8 publishes Hook/Length numbers without stating a scale; *_scale left null. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -266,7 +338,7 @@
    "shape": 15,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "reaction_description": "No-thumb asymmetric solid whose shape changes markedly with layout; benchmark drilling is versatile.",
   "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSSS/Outsider_1600x1600.png",
@@ -275,10 +347,10 @@
   "spec_source_urls": [
    "https://dv8bowling.com/products/balls/current/outsider",
    "https://www.bowling.com/products/dv8-outsider.htm",
-   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   ],
   "missing": [],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb).",
+  "notes": "performance_tier mapped from manufacturer level \"$$$$$$\". int_diff_15 = manufacturer \"ASY\" value (15 lb). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -324,7 +396,7 @@
    "shape": 8,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "reaction_description": "Low-RG, low-diff no-thumb control ball that blends lane friction on short and wet/dry patterns.",
   "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSS/Smooth_Criminal_1600x1600.png",
@@ -333,13 +405,13 @@
   "spec_source_urls": [
    "https://dv8bowling.com/products/balls/current/smooth-criminal",
    "https://www.bowling.com/products/dv8-smooth-criminal.htm",
-   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf"
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   ],
   "missing": [
    "core_type",
    "int_diff_15"
   ],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$\".",
+  "notes": "performance_tier mapped from manufacturer level \"$$$$\". Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  }
 ]

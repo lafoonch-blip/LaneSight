@@ -112,13 +112,13 @@
    "shape": 9,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/game-breaker-5-hybrid",
   "spec_source_urls": [
    "https://ebonite.com/products/game-breaker-5-hybrid",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/GB5_Hybrid_Info_Sheet_0126-34.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-game-breaker-5-hybrid.htm"
   ],
   "missing": [
@@ -137,7 +137,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type per manufacturer copy ('symmetrical option').",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type per manufacturer copy ('symmetrical option'). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -253,13 +253,13 @@
    "shape": 10,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/go-time",
   "spec_source_urls": [
    "https://ebonite.com/products/go-time",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Go_Time_Info_Sheet_0726-28.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-go-time.htm"
   ],
   "missing": [
@@ -279,7 +279,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer-listed release date November 19, 2026 is after today (2026-10-21); ball is already listed in the current lineup.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer-listed release date November 19, 2026 is after today (2026-10-21); ball is already listed in the current lineup. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -394,13 +394,13 @@
    "shape": 16,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/spartan-pearl",
   "spec_source_urls": [
    "https://ebonite.com/products/spartan-pearl",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Spartan_Pearl_Info_Sheet_0526-11.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-spartan-pearl.htm"
   ],
   "missing": [
@@ -419,7 +419,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('shiny asymmetric') and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type per manufacturer copy ('shiny asymmetric') and bowling.com Core Type 'Asymmetrical'. int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -468,13 +468,13 @@
    "shape": 14,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/the-great-one",
   "spec_source_urls": [
    "https://ebonite.com/products/the-great-one",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/The_Great_One_Info_Sheet_0726-09.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-the-great-one.htm"
   ],
   "missing": [
@@ -491,7 +491,7 @@
    "retailer_ratings.length_scale",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'Upper Mid-Performance'. core_type left null: manufacturer names the core 'Centrex Symmetrical Mass Bias' but also publishes an ASY value (0.027 @15 lb). int_diff_15 is the manufacturer's published 'ASY' value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'Upper Mid-Performance'. core_type left null: manufacturer names the core 'Centrex Symmetrical Mass Bias' but also publishes an ASY value (0.027 @15 lb). int_diff_15 is the manufacturer's published 'ASY' value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -540,13 +540,13 @@
    "shape": 5,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/turbo-x-nu",
   "spec_source_urls": [
    "https://ebonite.com/products/turbo-x-nu",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Turbo_X_NU_Info_Sheet_0326-14.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-turbo-x-nu.htm"
   ],
   "missing": [
@@ -565,7 +565,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer cover type is 'Not Urethane' (NU), recorded as cover_type 'other'.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Manufacturer cover type is 'Not Urethane' (NU), recorded as cover_type 'other'. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {
@@ -614,13 +614,13 @@
    "shape": 12,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749232"
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "product_url": "https://ebonite.com/products/turbo-x-pearl",
   "spec_source_urls": [
    "https://ebonite.com/products/turbo-x-pearl",
    "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Turbo_X_Pearl_Info_Sheet_0726-11.pdf",
-   "https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/ebonite-turbo-x-pearl.htm"
   ],
   "missing": [
@@ -639,7 +639,7 @@
    "retailer_ratings.length_label",
    "retailer_ratings.fcc"
   ],
-  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value.",
+  "notes": "motion_chart read from the Oct & Nov 2026 Brunswick Ball Motion Comparison Chart (Form #0826-11) linked on the product page. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
  },
  {

@@ -658,53 +658,61 @@
  {
   "manufacturer": "Motiv",
   "parent_company": "Motiv",
-  "name": "Lethal Venom",
-  "product_line": "Light-Medium Oil",
-  "performance_tier": "mid",
-  "release_date": "2025-02",
-  "colors": "Black/Red",
-  "coverstock_name": "Leverage MXC Solid Reactive",
+  "name": "Jackal Warpath",
+  "product_line": "Heavy Oil",
+  "performance_tier": "high",
+  "release_date": "2027-01",
+  "colors": "Dark Red/Red/Black Solid",
+  "coverstock_name": "Leverage MXT Solid Reactive",
   "cover_type": "solid",
-  "core_name": "Gear APG Asymmetrical",
+  "core_name": "Predator V2 Asymmetric",
   "core_type": "asymmetric",
   "rg_15": 2.47,
-  "diff_15": 0.036,
-  "int_diff_15": 0.013,
-  "factory_finish": "3000 Grit LSS",
-  "recommended_oil": "Light-Medium Oil",
+  "diff_15": 0.054,
+  "int_diff_15": 0.015,
+  "factory_finish": "1000 Grit LSS",
+  "recommended_oil": "Heavy Oil",
   "mfr_ratings": {
-   "hook": 60,
+   "hook": 90,
    "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
    "length": 51,
    "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "backend": 62,
+   "backend": 70,
    "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
    "reaction_shape": null
   },
   "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/motiv-lethal-venom.htm",
+   "source_url": "https://www.bowling.com/products/motiv-jackal-warpath.htm",
    "hook_potential": null,
    "hook_potential_scale": null,
-   "hook_potential_label": "Medium",
+   "hook_potential_label": null,
    "length": null,
    "length_scale": null,
-   "length_label": "Early",
-   "reaction_label": null
+   "length_label": null,
+   "reaction_label": null,
+   "fcc": null
   },
-  "reaction_description": "Earliest-reading Venom; a controllable solid for light-medium oil.",
-  "image_url": "https://cdn-images.bowling.com/productimages/motiv-lethal-venom-bowling-ball-26499.jpg",
+  "reaction_description": "Strongest Jackal: early, heavy traction and continuous shape on heavy oil; cover responds well to surface changes.",
+  "image_url": "https://cdn-images.bowling.com/productimages/motiv-jackal-warpath-bowling-ball-32415.jpg",
   "image_source": "retailer",
-  "product_url": "https://www.motivbowling.com/products/balls/light-medium-oil/lethal-venom.html",
+  "product_url": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
   "spec_source_urls": [
-   "https://www.motivbowling.com/n_550479974952297194",
+   "https://www.motivbowling.com/products/balls/heavy-oil/jackal-warpath.html",
    "https://www.motivbowling.com/ball-guide/ball-guide.html",
-   "https://www.bowling.com/products/motiv-lethal-venom.htm"
+   "https://www.bowling.com/products/motiv-jackal-warpath.htm"
   ],
   "missing": [
+   "mfr_ratings.reaction_shape",
    "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
+   "retailer_ratings.hook_potential_scale",
+   "retailer_ratings.hook_potential_label",
+   "retailer_ratings.length",
+   "retailer_ratings.length_scale",
+   "retailer_ratings.length_label",
+   "retailer_ratings.reaction_label",
+   "retailer_ratings.fcc"
   ],
-  "notes": "performance_tier from bowling.com 'Ball Performance' category (Mid Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Light-Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 3\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).",
+  "notes": "product_line is Motiv's own site category (Heavy Oil). Motiv page: 'AVAILABLE 1/6/2027' (pre-release; listed in the Ball Guide). Motiv reaction chart Flare Potential: 7\"+. Motiv does not publish a tier or name the color; performance_tier is bowling.com's category 'High-Performance Balls' and colors are bowling.com's (both added 2026-12-20, when bowling.com's page went up; it was 404 on 2026-12-06). bowling.com's 15 lb RG 2.47, diff 0.054 and mass bias diff 0.015 match Motiv's. bowling.com shows no hook/length/reaction ratings for this ball, so retailer ratings stay null. image_url is bowling.com's product photo (image_source retailer, as for other Motiv balls); Motiv's own photo returned HTTP 403 to the catalog image check on 2026-12-06.",
   "status": "current"
  },
  {
@@ -925,58 +933,6 @@
  {
   "manufacturer": "Motiv",
   "parent_company": "Motiv",
-  "name": "Primal Ghost",
-  "product_line": "Medium Oil",
-  "performance_tier": "high",
-  "release_date": "2025-09",
-  "colors": "Purple/Black Solid with Charcoal/Silver Pearl Neomark",
-  "coverstock_name": "Coercion HFS Reactive",
-  "cover_type": "solid",
-  "core_name": "Impulse V2 Symmetric",
-  "core_type": "symmetric",
-  "rg_15": 2.55,
-  "diff_15": 0.05,
-  "int_diff_15": null,
-  "factory_finish": "3000 Grit LSS",
-  "recommended_oil": "Medium Oil",
-  "mfr_ratings": {
-   "hook": 67,
-   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "length": 63,
-   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "backend": 70,
-   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "reaction_shape": null
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/motiv-primal-ghost.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Middle",
-   "reaction_label": null
-  },
-  "reaction_description": "Solid medium-oil ball with an even, controllable read and steady backend.",
-  "image_url": "https://cdn-images.bowling.com/productimages/motiv-primal-ghost-bowling-ball-28295.jpg",
-  "image_source": "retailer",
-  "product_url": "https://www.motivbowling.com/products/balls/medium-oil/primal-ghost.html",
-  "spec_source_urls": [
-   "https://www.motivbowling.com/n_682645258566245868",
-   "https://www.motivbowling.com/ball-guide/ball-guide.html",
-   "https://www.bowling.com/products/motiv-primal-ghost.htm"
-  ],
-  "missing": [
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).",
-  "status": "current"
- },
- {
-  "manufacturer": "Motiv",
-  "parent_company": "Motiv",
   "name": "Raptor Pursuit",
   "product_line": "Heavy Oil",
   "performance_tier": "high",
@@ -1026,60 +982,6 @@
    "retailer_ratings.length_label"
   ],
   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).",
-  "status": "current"
- },
- {
-  "manufacturer": "Motiv",
-  "parent_company": "Motiv",
-  "name": "Raptor Reign",
-  "product_line": "Heavy Oil",
-  "performance_tier": "high",
-  "release_date": "2025-10",
-  "colors": "Black/Dark Teal/Charcoal Solid",
-  "coverstock_name": "Leverage MXV Solid Reactive",
-  "cover_type": "solid",
-  "core_name": "Affliction V2 Symmetric",
-  "core_type": "symmetric",
-  "rg_15": 2.48,
-  "diff_15": 0.055,
-  "int_diff_15": null,
-  "factory_finish": "2000 Grit LSS",
-  "recommended_oil": "Heavy Oil",
-  "mfr_ratings": {
-   "hook": 83,
-   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "length": 60,
-   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "backend": 74,
-   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "reaction_shape": null
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/motiv-raptor-reign.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": null,
-   "length": null,
-   "length_scale": null,
-   "length_label": null,
-   "reaction_label": "Strong mid-lane read with continuation"
-  },
-  "reaction_description": "Big symmetric solid with a strong midlane read and continuation for heavy oil.",
-  "image_url": "https://cdn-images.bowling.com/productimages/motiv-raptor-reign-bowling-ball-28434.jpg",
-  "image_source": "retailer",
-  "product_url": "https://www.motivbowling.com/products/balls/heavy-oil/raptor-reign.html",
-  "spec_source_urls": [
-   "https://www.motivbowling.com/n_767678396680222492",
-   "https://www.motivbowling.com/ball-guide/ball-guide.html",
-   "https://www.bowling.com/products/motiv-raptor-reign.htm"
-  ],
-  "missing": [
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.hook_potential_label",
-   "retailer_ratings.length",
-   "retailer_ratings.length_label"
-  ],
-  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Release date from unlabeled date 10/22/2025 shown under title on Motiv page. bowling.com shows hook/length as text labels only (no numeric scale).",
   "status": "current"
  },
  {
@@ -1186,61 +1088,6 @@
    "retailer_ratings.length"
   ],
   "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 4\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Motiv category Medium Oil taken from Motiv URL path (motivbowling.com/products/balls/medium-oil/sigma-tour-pearl.html). bowling.com shows hook/length as text labels only (no numeric scale).",
-  "status": "current"
- },
- {
-  "manufacturer": "Motiv",
-  "parent_company": "Motiv",
-  "name": "Steel Forge",
-  "product_line": "Medium-Heavy Oil",
-  "performance_tier": "high",
-  "release_date": "2025-08",
-  "colors": "Gray/Charcoal/Black Pearl with Green/Silver Pearl Neomark",
-  "coverstock_name": "Propulsion MXV Pearl Reactive",
-  "cover_type": "pearl",
-  "core_name": "Detonator Symmetrical",
-  "core_type": "symmetric",
-  "rg_15": 2.47,
-  "diff_15": 0.055,
-  "int_diff_15": null,
-  "factory_finish": "5000 Grit LSS",
-  "recommended_oil": null,
-  "mfr_ratings": {
-   "hook": 76,
-   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "length": 74,
-   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "backend": 88,
-   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
-   "reaction_shape": null
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/motiv-steel-forge.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": null,
-   "length": null,
-   "length_scale": null,
-   "length_label": null,
-   "reaction_label": "Length with down-lane motion"
-  },
-  "reaction_description": "Pearl with easy length and strong downlane motion on medium to heavy oil.",
-  "image_url": "https://cdn-images.bowling.com/productimages/motiv-steel-forge-bowling-ball-27910.jpg",
-  "image_source": "retailer",
-  "product_url": "https://www.motivbowling.com/n_730659436434892417",
-  "spec_source_urls": [
-   "https://www.motivbowling.com/n_730659436434892417",
-   "https://www.motivbowling.com/ball-guide/ball-guide.html",
-   "https://www.bowling.com/products/motiv-steel-forge.htm"
-  ],
-  "missing": [
-   "recommended_oil",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.hook_potential_label",
-   "retailer_ratings.length",
-   "retailer_ratings.length_label"
-  ],
-  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium-Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Motiv page states no oil category and no labeled release date (unlabeled 8/13/2025 used); placed in Ball Guide row 2 (medium-heavy row). bowling.com lane condition: Medium to Heavy Oil. A reviewer on the Motiv page mentions discontinuation but the page does not mark it retired. bowling.com shows hook/length as text labels only (no numeric scale).",
   "status": "current"
  },
  {
@@ -1442,5 +1289,222 @@
   "notes": "product_line is Motiv's own site category (Medium-Heavy Oil). LIMITED EDITION per Motiv page; not in Motiv Ball Guide; not found on bowling.com (no retailer ratings/image). Core: Vanquish Symmetrical in 16-14 lb, Quadfire Symmetrical in 13-12 lb. cover_type 'solid' from Motiv description ('Leverage HFS Solid cover'). Flare Potential 5\"+. Available 6/3/2026.; not in the manufacturer's current lineup as of 2026-11-16",
   "status": "discontinued",
   "discontinued_on": "2026-11-16"
+ },
+ {
+  "manufacturer": "Motiv",
+  "parent_company": "Motiv",
+  "name": "Lethal Venom",
+  "product_line": "Light-Medium Oil",
+  "performance_tier": "mid",
+  "release_date": "2025-02",
+  "colors": "Black/Red",
+  "coverstock_name": "Leverage MXC Solid Reactive",
+  "cover_type": "solid",
+  "core_name": "Gear APG Asymmetrical",
+  "core_type": "asymmetric",
+  "rg_15": 2.47,
+  "diff_15": 0.036,
+  "int_diff_15": 0.013,
+  "factory_finish": "3000 Grit LSS",
+  "recommended_oil": "Light-Medium Oil",
+  "mfr_ratings": {
+   "hook": 60,
+   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "length": 51,
+   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "backend": 62,
+   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "reaction_shape": null
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/motiv-lethal-venom.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Early",
+   "reaction_label": null
+  },
+  "reaction_description": "Earliest-reading Venom; a controllable solid for light-medium oil.",
+  "image_url": "https://cdn-images.bowling.com/productimages/motiv-lethal-venom-bowling-ball-26499.jpg",
+  "image_source": "retailer",
+  "product_url": "https://www.motivbowling.com/products/balls/light-medium-oil/lethal-venom.html",
+  "spec_source_urls": [
+   "https://www.motivbowling.com/n_550479974952297194",
+   "https://www.motivbowling.com/ball-guide/ball-guide.html",
+   "https://www.bowling.com/products/motiv-lethal-venom.htm"
+  ],
+  "missing": [
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "performance_tier from bowling.com 'Ball Performance' category (Mid Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Light-Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 3\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-20"
+ },
+ {
+  "manufacturer": "Motiv",
+  "parent_company": "Motiv",
+  "name": "Primal Ghost",
+  "product_line": "Medium Oil",
+  "performance_tier": "high",
+  "release_date": "2025-09",
+  "colors": "Purple/Black Solid with Charcoal/Silver Pearl Neomark",
+  "coverstock_name": "Coercion HFS Reactive",
+  "cover_type": "solid",
+  "core_name": "Impulse V2 Symmetric",
+  "core_type": "symmetric",
+  "rg_15": 2.55,
+  "diff_15": 0.05,
+  "int_diff_15": null,
+  "factory_finish": "3000 Grit LSS",
+  "recommended_oil": "Medium Oil",
+  "mfr_ratings": {
+   "hook": 67,
+   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "length": 63,
+   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "backend": 70,
+   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "reaction_shape": null
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/motiv-primal-ghost.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Middle",
+   "reaction_label": null
+  },
+  "reaction_description": "Solid medium-oil ball with an even, controllable read and steady backend.",
+  "image_url": "https://cdn-images.bowling.com/productimages/motiv-primal-ghost-bowling-ball-28295.jpg",
+  "image_source": "retailer",
+  "product_url": "https://www.motivbowling.com/products/balls/medium-oil/primal-ghost.html",
+  "spec_source_urls": [
+   "https://www.motivbowling.com/n_682645258566245868",
+   "https://www.motivbowling.com/ball-guide/ball-guide.html",
+   "https://www.bowling.com/products/motiv-primal-ghost.htm"
+  ],
+  "missing": [
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-20"
+ },
+ {
+  "manufacturer": "Motiv",
+  "parent_company": "Motiv",
+  "name": "Raptor Reign",
+  "product_line": "Heavy Oil",
+  "performance_tier": "high",
+  "release_date": "2025-10",
+  "colors": "Black/Dark Teal/Charcoal Solid",
+  "coverstock_name": "Leverage MXV Solid Reactive",
+  "cover_type": "solid",
+  "core_name": "Affliction V2 Symmetric",
+  "core_type": "symmetric",
+  "rg_15": 2.48,
+  "diff_15": 0.055,
+  "int_diff_15": null,
+  "factory_finish": "2000 Grit LSS",
+  "recommended_oil": "Heavy Oil",
+  "mfr_ratings": {
+   "hook": 83,
+   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "length": 60,
+   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "backend": 74,
+   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "reaction_shape": null
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/motiv-raptor-reign.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": null,
+   "length": null,
+   "length_scale": null,
+   "length_label": null,
+   "reaction_label": "Strong mid-lane read with continuation"
+  },
+  "reaction_description": "Big symmetric solid with a strong midlane read and continuation for heavy oil.",
+  "image_url": "https://cdn-images.bowling.com/productimages/motiv-raptor-reign-bowling-ball-28434.jpg",
+  "image_source": "retailer",
+  "product_url": "https://www.motivbowling.com/products/balls/heavy-oil/raptor-reign.html",
+  "spec_source_urls": [
+   "https://www.motivbowling.com/n_767678396680222492",
+   "https://www.motivbowling.com/ball-guide/ball-guide.html",
+   "https://www.bowling.com/products/motiv-raptor-reign.htm"
+  ],
+  "missing": [
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_label",
+   "retailer_ratings.length",
+   "retailer_ratings.length_label"
+  ],
+  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Release date from unlabeled date 10/22/2025 shown under title on Motiv page. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-20"
+ },
+ {
+  "manufacturer": "Motiv",
+  "parent_company": "Motiv",
+  "name": "Steel Forge",
+  "product_line": "Medium-Heavy Oil",
+  "performance_tier": "high",
+  "release_date": "2025-08",
+  "colors": "Gray/Charcoal/Black Pearl with Green/Silver Pearl Neomark",
+  "coverstock_name": "Propulsion MXV Pearl Reactive",
+  "cover_type": "pearl",
+  "core_name": "Detonator Symmetrical",
+  "core_type": "symmetric",
+  "rg_15": 2.47,
+  "diff_15": 0.055,
+  "int_diff_15": null,
+  "factory_finish": "5000 Grit LSS",
+  "recommended_oil": null,
+  "mfr_ratings": {
+   "hook": 76,
+   "hook_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "length": 74,
+   "length_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "backend": 88,
+   "backend_scale": "not stated on Motiv page (Motiv reaction chart number)",
+   "reaction_shape": null
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/motiv-steel-forge.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": null,
+   "length": null,
+   "length_scale": null,
+   "length_label": null,
+   "reaction_label": "Length with down-lane motion"
+  },
+  "reaction_description": "Pearl with easy length and strong downlane motion on medium to heavy oil.",
+  "image_url": "https://cdn-images.bowling.com/productimages/motiv-steel-forge-bowling-ball-27910.jpg",
+  "image_source": "retailer",
+  "product_url": "https://www.motivbowling.com/n_730659436434892417",
+  "spec_source_urls": [
+   "https://www.motivbowling.com/n_730659436434892417",
+   "https://www.motivbowling.com/ball-guide/ball-guide.html",
+   "https://www.bowling.com/products/motiv-steel-forge.htm"
+  ],
+  "missing": [
+   "recommended_oil",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_label",
+   "retailer_ratings.length",
+   "retailer_ratings.length_label"
+  ],
+  "notes": "performance_tier from bowling.com 'Ball Performance' category (High-Performance Balls); Motiv does not publish a tier. product_line is Motiv's own site category (Medium-Heavy Oil). colors from bowling.com spec table (Motiv page does not name the color). Motiv reaction chart Flare Potential: 5\"+. image is bowling.com product photo; Motiv product pages expose no direct image file URL. Motiv page states no oil category and no labeled release date (unlabeled 8/13/2025 used); placed in Ball Guide row 2 (medium-heavy row). bowling.com lane condition: Medium to Heavy Oil. A reviewer on the Motiv page mentions discontinuation but the page does not mark it retired. bowling.com shows hook/length as text labels only (no numeric scale).; not in the manufacturer's current lineup as of 2026-12-20",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-20"
  }
 ]
