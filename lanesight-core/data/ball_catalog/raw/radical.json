@@ -2,42 +2,6 @@
  {
   "manufacturer": "Radical",
   "parent_company": "Brunswick",
-  "name": "Deep Impact",
-  "product_line": "Top Shelf",
-  "performance_tier": "high",
-  "release_date": "2026-02",
-  "colors": "Red / Magenta / Purple",
-  "coverstock_name": "HK22C+ Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Torpedo Asymmetric",
-  "core_type": "asymmetric",
-  "rg_15": 2.48,
-  "diff_15": 0.052,
-  "int_diff_15": 0.019,
-  "factory_finish": "500, 2000 Siaair Micro Pad",
-  "recommended_oil": "Heavy Oil",
-  "mfr_ratings": null,
-  "retailer_ratings": null,
-  "motion_chart": null,
-  "reaction_description": "Strong asymmetric hybrid with a firm midlane read and powerful recovery for heavy oil.",
-  "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Deep_Impact_1600x1600.png",
-  "image_source": "manufacturer",
-  "product_url": "https://radicalbowling.com/products/balls/current/deep-impact",
-  "spec_source_urls": [
-   "https://radicalbowling.com/products/balls/current/deep-impact",
-   "https://www.bowling.com/products/radical-deep-impact.htm"
-  ],
-  "missing": [
-   "mfr_ratings",
-   "retailer_ratings",
-   "motion_chart"
-  ],
-  "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
-  "status": "current"
- },
- {
-  "manufacturer": "Radical",
-  "parent_company": "Brunswick",
   "name": "Evil Eye",
   "product_line": "Top Shelf",
   "performance_tier": "high",
@@ -536,51 +500,6 @@
  {
   "manufacturer": "Radical",
   "parent_company": "Brunswick",
-  "name": "Vexed",
-  "product_line": "Top Shelf",
-  "performance_tier": "high",
-  "release_date": "2026-03",
-  "colors": "Sky Blue / Purple / Navy",
-  "coverstock_name": "HK22C+ Solid",
-  "cover_type": "solid",
-  "core_name": "Vexed Asymmetric",
-  "core_type": "asymmetric",
-  "rg_15": 2.498,
-  "diff_15": 0.036,
-  "int_diff_15": 0.012,
-  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
-  "recommended_oil": "Medium",
-  "mfr_ratings": null,
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/radical-vexed.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Middle",
-   "reaction_label": null,
-   "fcc": null
-  },
-  "motion_chart": null,
-  "reaction_description": "Asymmetric solid with a 3:1 diff ratio, more overall hook and sharper backend than Evil Eye.",
-  "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Vexed_1600x1600.png",
-  "image_source": "manufacturer",
-  "product_url": "https://radicalbowling.com/products/balls/current/vexed",
-  "spec_source_urls": [
-   "https://radicalbowling.com/products/balls/current/vexed",
-   "https://www.bowling.com/products/radical-vexed.htm"
-  ],
-  "missing": [
-   "mfr_ratings",
-   "motion_chart"
-  ],
-  "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
-  "status": "current"
- },
- {
-  "manufacturer": "Radical",
-  "parent_company": "Brunswick",
   "name": "Vexed Variant",
   "product_line": "Top Shelf",
   "performance_tier": "high",
@@ -629,5 +548,88 @@
   ],
   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it). Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
+ },
+ {
+  "manufacturer": "Radical",
+  "parent_company": "Brunswick",
+  "name": "Deep Impact",
+  "product_line": "Top Shelf",
+  "performance_tier": "high",
+  "release_date": "2026-02",
+  "colors": "Red / Magenta / Purple",
+  "coverstock_name": "HK22C+ Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Torpedo Asymmetric",
+  "core_type": "asymmetric",
+  "rg_15": 2.48,
+  "diff_15": 0.052,
+  "int_diff_15": 0.019,
+  "factory_finish": "500, 2000 Siaair Micro Pad",
+  "recommended_oil": "Heavy Oil",
+  "mfr_ratings": null,
+  "retailer_ratings": null,
+  "motion_chart": null,
+  "reaction_description": "Strong asymmetric hybrid with a firm midlane read and powerful recovery for heavy oil.",
+  "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Deep_Impact_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://radicalbowling.com/products/balls/current/deep-impact",
+  "spec_source_urls": [
+   "https://radicalbowling.com/products/balls/current/deep-impact",
+   "https://www.bowling.com/products/radical-deep-impact.htm"
+  ],
+  "missing": [
+   "mfr_ratings",
+   "retailer_ratings",
+   "motion_chart"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Radical",
+  "parent_company": "Brunswick",
+  "name": "Vexed",
+  "product_line": "Top Shelf",
+  "performance_tier": "high",
+  "release_date": "2026-03",
+  "colors": "Sky Blue / Purple / Navy",
+  "coverstock_name": "HK22C+ Solid",
+  "cover_type": "solid",
+  "core_name": "Vexed Asymmetric",
+  "core_type": "asymmetric",
+  "rg_15": 2.498,
+  "diff_15": 0.036,
+  "int_diff_15": 0.012,
+  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
+  "recommended_oil": "Medium",
+  "mfr_ratings": null,
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/radical-vexed.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Middle",
+   "reaction_label": null,
+   "fcc": null
+  },
+  "motion_chart": null,
+  "reaction_description": "Asymmetric solid with a 3:1 diff ratio, more overall hook and sharper backend than Evil Eye.",
+  "image_url": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Balls/Top-Shelf/Vexed_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://radicalbowling.com/products/balls/current/vexed",
+  "spec_source_urls": [
+   "https://radicalbowling.com/products/balls/current/vexed",
+   "https://www.bowling.com/products/radical-vexed.htm"
+  ],
+  "missing": [
+   "mfr_ratings",
+   "motion_chart"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
  }
 ]

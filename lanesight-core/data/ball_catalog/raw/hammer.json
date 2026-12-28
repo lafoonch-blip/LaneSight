@@ -362,61 +362,6 @@
  {
   "manufacturer": "Hammer",
   "parent_company": "Brunswick",
-  "name": "Black Widow 2.0 Hybrid",
-  "product_line": "Black Widow",
-  "performance_tier": "upper_mid",
-  "release_date": "2022-02",
-  "colors": "Red / Black",
-  "coverstock_name": "HK22 - Aggression Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Gas Mask",
-  "core_type": "asymmetric",
-  "rg_15": 2.5,
-  "diff_15": 0.058,
-  "int_diff_15": 0.016,
-  "factory_finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
-  "recommended_oil": "Medium to heavy oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with aggressive backend"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with aggressive backend"
-  },
-  "reaction_description": "Hybrid Widow that goes farther down the lane than the Ghost with a considerably sharper breakpoint.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_2_0_Hybrid_1600x1707_website.png?v=1709759850",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/black-widow-2-0-hybrid",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/black-widow-2-0-hybrid",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-20-hybrid",
-   "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
   "name": "Black Widow 3.0",
   "product_line": "Black Widow",
   "performance_tier": "upper_mid",
@@ -668,61 +613,6 @@
  {
   "manufacturer": "Hammer",
   "parent_company": "Brunswick",
-  "name": "Black Widow Tour V1",
-  "product_line": "Black Widow",
-  "performance_tier": "upper_mid",
-  "release_date": "2025-09",
-  "colors": "Black / Blue / Purple",
-  "coverstock_name": "HK22 - Aggression Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Gas Mask Low Diff",
-  "core_type": "asymmetric",
-  "rg_15": 2.5,
-  "diff_15": 0.034,
-  "int_diff_15": 0.016,
-  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with continuous backend"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "Medium-High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with continuous backend"
-  },
-  "reaction_description": "Lower-differential Gas Mask core for a more controlled Widow motion with length and a continuous backend.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_Tour_V1_1600x1707_website.png?v=1754663967",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/black-widow-tour-v1",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/black-widow-tour-v1",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-tour-v1",
-   "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
   "name": "Black Widow Viz-A-Ball",
   "product_line": "Black Widow",
   "performance_tier": "spare",
@@ -835,70 +725,6 @@
    "oil": 9,
    "oil_scale": "1 light - 16 heavy",
    "shape": 18,
-   "shape_scale": "1 smooth - 18 angular",
-   "source": "Brunswick Ball Motion Comparison Chart",
-   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
-  },
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Bubblegum Vibe",
-  "product_line": "Vibe",
-  "performance_tier": "mid",
-  "release_date": "2025-07",
-  "colors": "Hot Pink",
-  "coverstock_name": "HK22 - CT Max Pearl",
-  "cover_type": "pearl",
-  "core_name": "Vibe",
-  "core_type": "symmetric",
-  "rg_15": 2.51,
-  "diff_15": 0.042,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 2000 Siaair / Factory Compound",
-  "recommended_oil": "Light to medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Skid / Flip"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-bubblegum-vibe.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "Medium",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Long",
-   "reaction_label": "Skid/Flip"
-  },
-  "reaction_description": "Effortless front-end length with a flippy, angular backend for lighter oil.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Bubblegum_VIBE_1600x1707_website.png?v=1749480405",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/bubblegum-vibe",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/bubblegum-vibe",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/bubblegum-vibe",
-   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
-   "https://www.bowling.com/products/hammer-bubblegum-vibe.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
-  "motion_chart": {
-   "oil": 4,
-   "oil_scale": "1 light - 16 heavy",
-   "shape": 15,
    "shape_scale": "1 smooth - 18 angular",
    "source": "Brunswick Ball Motion Comparison Chart",
    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
@@ -1160,61 +986,6 @@
    "source": "Brunswick Ball Motion Comparison Chart",
    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Hammerhead Pearl",
-  "product_line": "Hammerhead",
-  "performance_tier": "mid",
-  "release_date": "2026-01",
-  "colors": "Onyx / Silver / Yellow",
-  "coverstock_name": "HK22 - Aggression Pearl",
-  "cover_type": "pearl",
-  "core_name": "Spheroid",
-  "core_type": "symmetric",
-  "rg_15": 2.481,
-  "diff_15": 0.048,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with aggressive backend"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-hammerhead-pearl.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with aggressive backend"
-  },
-  "reaction_description": "Pearl benchmark for medium to broken-down lanes with an explosive backend.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Hammerhead_Pearl_1600x1600_71c42bf4-c9b0-40ec-bfec-3c33d60afe24.png?v=1765292164",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/hammerhead-pearl",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/hammerhead-pearl",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/hammerhead-pearl",
-   "https://www.bowling.com/products/hammer-hammerhead-pearl.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75",
   "status": "current"
  },
  {
@@ -2223,5 +1994,238 @@
    "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
   "status": "current"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Black Widow 2.0 Hybrid",
+  "product_line": "Black Widow",
+  "performance_tier": "upper_mid",
+  "release_date": "2022-02",
+  "colors": "Red / Black",
+  "coverstock_name": "HK22 - Aggression Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Gas Mask",
+  "core_type": "asymmetric",
+  "rg_15": 2.5,
+  "diff_15": 0.058,
+  "int_diff_15": 0.016,
+  "factory_finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
+  "recommended_oil": "Medium to heavy oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with aggressive backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with aggressive backend"
+  },
+  "reaction_description": "Hybrid Widow that goes farther down the lane than the Ghost with a considerably sharper breakpoint.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_2_0_Hybrid_1600x1707_website.png?v=1709759850",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/black-widow-2-0-hybrid",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/black-widow-2-0-hybrid",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-20-hybrid",
+   "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Black Widow Tour V1",
+  "product_line": "Black Widow",
+  "performance_tier": "upper_mid",
+  "release_date": "2025-09",
+  "colors": "Black / Blue / Purple",
+  "coverstock_name": "HK22 - Aggression Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Gas Mask Low Diff",
+  "core_type": "asymmetric",
+  "rg_15": 2.5,
+  "diff_15": 0.034,
+  "int_diff_15": 0.016,
+  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with continuous backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium-High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with continuous backend"
+  },
+  "reaction_description": "Lower-differential Gas Mask core for a more controlled Widow motion with length and a continuous backend.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_Tour_V1_1600x1707_website.png?v=1754663967",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/black-widow-tour-v1",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/black-widow-tour-v1",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-tour-v1",
+   "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Bubblegum Vibe",
+  "product_line": "Vibe",
+  "performance_tier": "mid",
+  "release_date": "2025-07",
+  "colors": "Hot Pink",
+  "coverstock_name": "HK22 - CT Max Pearl",
+  "cover_type": "pearl",
+  "core_name": "Vibe",
+  "core_type": "symmetric",
+  "rg_15": 2.51,
+  "diff_15": 0.042,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 2000 Siaair / Factory Compound",
+  "recommended_oil": "Light to medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Skid / Flip"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-bubblegum-vibe.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Long",
+   "reaction_label": "Skid/Flip"
+  },
+  "reaction_description": "Effortless front-end length with a flippy, angular backend for lighter oil.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Bubblegum_VIBE_1600x1707_website.png?v=1749480405",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/bubblegum-vibe",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/bubblegum-vibe",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/bubblegum-vibe",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
+   "https://www.bowling.com/products/hammer-bubblegum-vibe.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.; not in the manufacturer's current lineup as of 2026-12-27",
+  "motion_chart": {
+   "oil": 4,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 15,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Hammerhead Pearl",
+  "product_line": "Hammerhead",
+  "performance_tier": "mid",
+  "release_date": "2026-01",
+  "colors": "Onyx / Silver / Yellow",
+  "coverstock_name": "HK22 - Aggression Pearl",
+  "cover_type": "pearl",
+  "core_name": "Spheroid",
+  "core_type": "symmetric",
+  "rg_15": 2.481,
+  "diff_15": 0.048,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with aggressive backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-hammerhead-pearl.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with aggressive backend"
+  },
+  "reaction_description": "Pearl benchmark for medium to broken-down lanes with an explosive backend.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Hammerhead_Pearl_1600x1600_71c42bf4-c9b0-40ec-bfec-3c33d60afe24.png?v=1765292164",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/hammerhead-pearl",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/hammerhead-pearl",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/hammerhead-pearl",
+   "https://www.bowling.com/products/hammer-hammerhead-pearl.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
  }
 ]

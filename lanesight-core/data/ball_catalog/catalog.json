@@ -1,7 +1,7 @@
 {
  "catalog_version": "ball-catalog-1.0",
  "normalizer_version": "ls-reaction-1.0",
- "retrieved_at": "2026-12-20",
+ "retrieved_at": "2026-12-27",
  "count": 221,
  "balls": [
   {
@@ -557,8 +557,9 @@
    "missing": [
     "motion_chart"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).",
-   "status": "current",
+   "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 5.5,
    "ls_backend": 6.3,
@@ -575,7 +576,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "1b29c5597b5b86c7637e22b3c872161074b91863e757fc56ae6ca0487fe58d0f"
+   "source_hash": "c14a8894f9e9bd480038317d9b1ced6ce016975a995cc0167f7e8deb84ead838"
   },
   {
    "manufacturer": "Brunswick",
@@ -4401,8 +4402,9 @@
     "int_diff_15",
     "motion_chart"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
-   "status": "current",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 5.0,
    "ls_length": 5.5,
    "ls_backend": 4.8,
@@ -4419,7 +4421,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "f409a9f51712d4f65f414407c6c558e4d33949cd9d6c4981942a3cc19077e6f7"
+   "source_hash": "7f37b6191225340def509c2df7b4fbb511b36392b383740e0a47ea53aec2586d"
   },
   {
    "manufacturer": "DV8",
@@ -4472,8 +4474,9 @@
     "int_diff_15",
     "motion_chart"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"$$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
-   "status": "current",
+   "notes": "performance_tier mapped from manufacturer level \"$$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 8.0,
    "ls_backend": 8.3,
@@ -4490,7 +4493,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "53f4b4d0df2bd594a11c7467477b3939bdbbea8a86300c0ef022706db8773ec3"
+   "source_hash": "55af6f8acb1948a9deb9221a094be411116dd024335fb416bede9ade90736354"
   },
   {
    "manufacturer": "DV8",
@@ -4948,8 +4951,9 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "Not on the Oct & Nov 2026 Ball Motion Comparison Chart or any other chart linked from the manufacturer page, so motion_chart is null. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Marketed on bowling.com as 'Game Breaker 5 Solid'.",
-   "status": "current",
+   "notes": "Not on the Oct & Nov 2026 Ball Motion Comparison Chart or any other chart linked from the manufacturer page, so motion_chart is null. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value. Marketed on bowling.com as 'Game Breaker 5 Solid'.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.5,
    "ls_length": 3.1,
    "ls_backend": 4.7,
@@ -4966,7 +4970,7 @@
    },
    "reaction_confidence": "low",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "8a32b10f8617b95b938533d8cb84a038c54b77d215b27b8f760b9859cf52d989"
+   "source_hash": "720d01a4ff2e30935556952ff99a68a4b383775964d50eb06867392dcea999d6"
   },
   {
    "manufacturer": "Ebonite",
@@ -5123,8 +5127,9 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "Not on the Oct & Nov 2026 Ball Motion Comparison Chart or any other chart linked from the manufacturer page, so motion_chart is null. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value.",
-   "status": "current",
+   "notes": "Not on the Oct & Nov 2026 Ball Motion Comparison Chart or any other chart linked from the manufacturer page, so motion_chart is null. Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Mid'; bowling.com category: 'Mid Performance'. core_type 'symmetric' inferred: manufacturer publishes RG/DIFF only, no ASY (intermediate) value.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 6.3,
    "ls_length": 7.2,
    "ls_backend": 8.5,
@@ -5141,7 +5146,7 @@
    },
    "reaction_confidence": "low",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a1d45ea17e18a8793f7dad12c0a37870da77a838eada46ae1e8612b7bf508ba8"
+   "source_hash": "bc835b9586394d8a6389c5dc6081ff973cf71ff8bccdf0d6af68b53377482318"
   },
   {
    "manufacturer": "Ebonite",
@@ -5298,8 +5303,9 @@
     "retailer_ratings.length_scale",
     "retailer_ratings.fcc"
    ],
-   "notes": "Not on the current Oct & Nov 2026 Ball Motion Comparison Chart, so motion_chart is null. On the earlier September 2026 chart linked from the manufacturer page it sits at oil=15 (1 light-16 heavy), shape=11 (1 smooth-18 angular). Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes an ASY value for the Iron Fist V2 core (same core the Spartan Pearl page calls asymmetric). Not on the Oct-Nov 2026 chart; position taken from the September 2026 chart. int_diff_15 is the manufacturer's published 'ASY' value.",
-   "status": "current",
+   "notes": "Not on the current Oct & Nov 2026 Ball Motion Comparison Chart, so motion_chart is null. On the earlier September 2026 chart linked from the manufacturer page it sits at oil=15 (1 light-16 heavy), shape=11 (1 smooth-18 angular). Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'Pro'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes an ASY value for the Iron Fist V2 core (same core the Spartan Pearl page calls asymmetric). Not on the Oct-Nov 2026 chart; position taken from the September 2026 chart. int_diff_15 is the manufacturer's published 'ASY' value.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 5.5,
    "ls_backend": 4.9,
@@ -5316,7 +5322,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "721e32e3a51d29e2c723d5ea46a06b104862977f1ac439138d3a6e0a06bf7c2e"
+   "source_hash": "326558fe366711de74a4e8b40e1bb013c390bef7384a339f263ba47387a1d82b"
   },
   {
    "manufacturer": "Ebonite",
@@ -6324,8 +6330,9 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 8.0,
    "ls_backend": 7.5,
@@ -6342,7 +6349,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "f42536bb0008028c0a10bb042b0f18ead9753fa3d7bb2286b56e63aa1f5c74ac"
+   "source_hash": "1ce6b20c2a4ad1ddc82b71323f8c30659bddba313c22f2066dd7cdd544cfc945"
   },
   {
    "manufacturer": "Hammer",
@@ -6739,8 +6746,9 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 6.5,
    "ls_length": 8.0,
    "ls_backend": 6.2,
@@ -6757,7 +6765,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "e9f62bcef8cef3514ada8b43b5fbdea778d426eb3c5e6caafc4073bcac33178a"
+   "source_hash": "3f36a6e03f51d44a43ea8fff4440a52b40d3a4d1de91e9f99f9aa344a978aeac"
   },
   {
    "manufacturer": "Hammer",
@@ -6979,7 +6987,7 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.; not in the manufacturer's current lineup as of 2026-12-27",
    "motion_chart": {
     "oil": 4,
     "oil_scale": "1 light - 16 heavy",
@@ -6988,7 +6996,8 @@
     "source": "Brunswick Ball Motion Comparison Chart",
     "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
    },
-   "status": "current",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 2.8,
    "ls_length": 8.5,
    "ls_backend": 8.4,
@@ -7005,7 +7014,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "16f822d1a20a6e0b92e9a84e19b3f0dbd62386737383f3285bb5d8ab07da14a0"
+   "source_hash": "c38574f4ef80cefdf0573c80c8b7d5d2113bb359e43ef9a1dc3d3dd9ef10d3c3"
   },
   {
    "manufacturer": "Hammer",
@@ -7408,8 +7417,9 @@
     "retailer_ratings.hook_potential",
     "retailer_ratings.length"
    ],
-   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75",
-   "status": "current",
+   "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 8.0,
    "ls_backend": 8.5,
@@ -7426,7 +7436,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "5feac49d11a6c1b56908696378294896773859eae8306bcdfaeb6453cdf7101f"
+   "source_hash": "81d8543f193d618383eb06a42fedca858c6a441c3ba2cbfcb9ca5b19db25f787"
   },
   {
    "manufacturer": "Hammer",
@@ -10832,8 +10842,9 @@
     "retailer_ratings",
     "motion_chart"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
-   "status": "current",
+   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.6,
    "ls_length": 4.4,
    "ls_backend": 6.3,
@@ -10850,7 +10861,7 @@
    },
    "reaction_confidence": "low",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "c3ab1d4394411645fb0f05e12200b1d49430191bb0d6bed8a7da918be3c940c2"
+   "source_hash": "26920e52f557c948c0de71e7d93f145debe22edf47a27bc2f131b44028551159"
   },
   {
    "manufacturer": "Radical",
@@ -11562,8 +11573,9 @@
     "mfr_ratings",
     "motion_chart"
    ],
-   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).",
-   "status": "current",
+   "notes": "performance_tier mapped from manufacturer level \"Top Shelf\". recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 8.0,
    "ls_length": 5.5,
    "ls_backend": 4.8,
@@ -11580,7 +11592,7 @@
    },
    "reaction_confidence": "medium",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "a8c51ba11d4e39eee17828a066bbad6bb9296fe2215e069ea2de6e6c3b7e1d54"
+   "source_hash": "04d05839dfcab65805b5378fa82b21a7f615b69bd67d851f10bc4a349a69cbc5"
   },
   {
    "manufacturer": "Radical",
@@ -16429,8 +16441,9 @@
     "retailer_ratings.length_label",
     "retailer_ratings.fcc"
    ],
-   "notes": "Not on the current Oct & Nov 2026 Ball Motion Comparison Chart, so motion_chart is null. On the earlier September 2026 chart linked from the manufacturer page it sits at oil=14 (1 light-16 heavy), shape=13 (1 smooth-18 angular). Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values and cites increased intermediate differential. Not on the Oct-Nov 2026 chart; position from the September 2026 chart (same position on Feb 2026 chart). int_diff_15 is the manufacturer's published 'ASY' value.",
-   "status": "current",
+   "notes": "Not on the current Oct & Nov 2026 Ball Motion Comparison Chart, so motion_chart is null. On the earlier September 2026 chart linked from the manufacturer page it sits at oil=14 (1 light-16 heavy), shape=13 (1 smooth-18 angular). Brunswick publishes no numeric hook/length rating on the product page; mfr_ratings.reaction_shape is the manufacturer's 'Reaction' spec. Manufacturer performance category: 'High'; bowling.com category: 'High-Performance'. core_type asymmetric: manufacturer publishes ASY values and cites increased intermediate differential. Not on the Oct-Nov 2026 chart; position from the September 2026 chart (same position on Feb 2026 chart). int_diff_15 is the manufacturer's published 'ASY' value.; not in the manufacturer's current lineup as of 2026-12-27",
+   "status": "discontinued",
+   "discontinued_on": "2026-12-27",
    "ls_hook": 9.2,
    "ls_length": 3.1,
    "ls_backend": 4.9,
@@ -16447,7 +16460,7 @@
    },
    "reaction_confidence": "low",
    "normalizer_version": "ls-reaction-1.0",
-   "source_hash": "6f02ee483ccbc3e6fd134b6f1862154e07f1a14e417bc6a24be7ee68fe85ae9c"
+   "source_hash": "c86bba27fe669741ed4134ca4e47baa2f7289358093ea4f022337ca773c0b9c2"
   },
   {
    "manufacturer": "Track",

@@ -2,114 +2,6 @@
  {
   "manufacturer": "DV8",
   "parent_company": "Brunswick",
-  "name": "Dark Side Curse",
-  "product_line": "$$$$",
-  "performance_tier": "mid",
-  "release_date": "2026-01",
-  "colors": "Burgundy / Red",
-  "coverstock_name": "Inciter Solid",
-  "cover_type": "solid",
-  "core_name": "Duality",
-  "core_type": null,
-  "rg_15": 2.48,
-  "diff_15": 0.036,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": 245,
-   "hook_scale": null,
-   "length": 150,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Control"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/dv8-dark-side-curse.htm",
-   "hook_potential": 245,
-   "hook_potential_scale": null,
-   "hook_potential_label": "Medium",
-   "length": 150,
-   "length_scale": null,
-   "length_label": "Middle",
-   "reaction_label": "Control",
-   "fcc": null
-  },
-  "motion_chart": null,
-  "reaction_description": "No-thumb control piece: smooth, consistent, non-flippy motion for medium oil.",
-  "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSS/Dark_Side_Curse_1600x1600.png",
-  "image_source": "manufacturer",
-  "product_url": "https://dv8bowling.com/products/balls/current/dark-side-curse",
-  "spec_source_urls": [
-   "https://dv8bowling.com/products/balls/current/dark-side-curse",
-   "https://www.bowling.com/products/dv8-dark-side-curse.htm"
-  ],
-  "missing": [
-   "core_type",
-   "int_diff_15",
-   "motion_chart"
-  ],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
-  "status": "current"
- },
- {
-  "manufacturer": "DV8",
-  "parent_company": "Brunswick",
-  "name": "Double Trouble",
-  "product_line": "$$$$$",
-  "performance_tier": "upper_mid",
-  "release_date": "2026-03",
-  "colors": "Blue / White / Teal",
-  "coverstock_name": "HK22 - Havoc Pearl",
-  "cover_type": "pearl",
-  "core_name": "Dualistic",
-  "core_type": null,
-  "rg_15": 2.496,
-  "diff_15": 0.045,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": 285,
-   "hook_scale": null,
-   "length": 140,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with strong backend"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/dv8-double-trouble-pearl.htm",
-   "hook_potential": 285,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with strong backend",
-   "fcc": null
-  },
-  "motion_chart": null,
-  "reaction_description": "No-thumb pearl with more midlane traction and a rounder, controlled backend than Dark Side Curse.",
-  "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSS/Double_Trouble_1600x1600.png",
-  "image_source": "manufacturer",
-  "product_url": "https://dv8bowling.com/products/balls/current/double-trouble",
-  "spec_source_urls": [
-   "https://dv8bowling.com/products/balls/current/double-trouble",
-   "https://www.bowling.com/products/dv8-double-trouble-pearl.htm"
-  ],
-  "missing": [
-   "core_type",
-   "int_diff_15",
-   "motion_chart"
-  ],
-  "notes": "performance_tier mapped from manufacturer level \"$$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.",
-  "status": "current"
- },
- {
-  "manufacturer": "DV8",
-  "parent_company": "Brunswick",
   "name": "Egomaniac",
   "product_line": "$$$$$",
   "performance_tier": "upper_mid",
@@ -413,5 +305,115 @@
   ],
   "notes": "performance_tier mapped from manufacturer level \"$$$$\". Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
   "status": "current"
+ },
+ {
+  "manufacturer": "DV8",
+  "parent_company": "Brunswick",
+  "name": "Dark Side Curse",
+  "product_line": "$$$$",
+  "performance_tier": "mid",
+  "release_date": "2026-01",
+  "colors": "Burgundy / Red",
+  "coverstock_name": "Inciter Solid",
+  "cover_type": "solid",
+  "core_name": "Duality",
+  "core_type": null,
+  "rg_15": 2.48,
+  "diff_15": 0.036,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": 245,
+   "hook_scale": null,
+   "length": 150,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Control"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/dv8-dark-side-curse.htm",
+   "hook_potential": 245,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium",
+   "length": 150,
+   "length_scale": null,
+   "length_label": "Middle",
+   "reaction_label": "Control",
+   "fcc": null
+  },
+  "motion_chart": null,
+  "reaction_description": "No-thumb control piece: smooth, consistent, non-flippy motion for medium oil.",
+  "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSS/Dark_Side_Curse_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://dv8bowling.com/products/balls/current/dark-side-curse",
+  "spec_source_urls": [
+   "https://dv8bowling.com/products/balls/current/dark-side-curse",
+   "https://www.bowling.com/products/dv8-dark-side-curse.htm"
+  ],
+  "missing": [
+   "core_type",
+   "int_diff_15",
+   "motion_chart"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "DV8",
+  "parent_company": "Brunswick",
+  "name": "Double Trouble",
+  "product_line": "$$$$$",
+  "performance_tier": "upper_mid",
+  "release_date": "2026-03",
+  "colors": "Blue / White / Teal",
+  "coverstock_name": "HK22 - Havoc Pearl",
+  "cover_type": "pearl",
+  "core_name": "Dualistic",
+  "core_type": null,
+  "rg_15": 2.496,
+  "diff_15": 0.045,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": 285,
+   "hook_scale": null,
+   "length": 140,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with strong backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/dv8-double-trouble-pearl.htm",
+   "hook_potential": 285,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with strong backend",
+   "fcc": null
+  },
+  "motion_chart": null,
+  "reaction_description": "No-thumb pearl with more midlane traction and a rounder, controlled backend than Dark Side Curse.",
+  "image_url": "https://dv8bowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/DV8/SSSSS/Double_Trouble_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://dv8bowling.com/products/balls/current/double-trouble",
+  "spec_source_urls": [
+   "https://dv8bowling.com/products/balls/current/double-trouble",
+   "https://www.bowling.com/products/dv8-double-trouble-pearl.htm"
+  ],
+  "missing": [
+   "core_type",
+   "int_diff_15",
+   "motion_chart"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"$$$$$\". DV8 publishes Hook/Length numbers without stating a scale; *_scale left null.; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
  }
 ]

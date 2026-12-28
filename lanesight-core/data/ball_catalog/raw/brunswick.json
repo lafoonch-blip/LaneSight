@@ -113,61 +113,6 @@
  {
   "manufacturer": "Brunswick",
   "parent_company": "Brunswick",
-  "name": "Combat Hybrid",
-  "product_line": "Pro",
-  "performance_tier": "high",
-  "release_date": "2026-02",
-  "colors": "Black / Purple / Green / Lime",
-  "coverstock_name": "Alpha Premier Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Rampart",
-  "core_type": "asymmetric",
-  "rg_15": 2.502,
-  "diff_15": 0.051,
-  "int_diff_15": 0.019,
-  "factory_finish": "500, 2000 Siaair Micro Pad",
-  "recommended_oil": "Heavy Oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Traction",
-   "reaction_shape_strength": 94,
-   "reaction_shape_strength_scale": "1-100 (higher = stronger reaction shape)",
-   "system": "Brunswick Performance Index (level > reaction shape > strength)"
-  },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/brunswick-combat-hybrid.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Medium",
-   "reaction_label": "Skid/Flip",
-   "fcc": null
-  },
-  "motion_chart": null,
-  "reaction_description": "Strong asymmetric hybrid that grabs in the midlane on oil and continues predictably through the pins.",
-  "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Pro/Combat_Hybrid_1600x1600.png",
-  "image_source": "manufacturer",
-  "product_url": "https://brunswickbowling.com/products/balls/current/combat-hybrid",
-  "spec_source_urls": [
-   "https://brunswickbowling.com/products/balls/current/combat-hybrid",
-   "https://www.bowling.com/products/brunswick-combat-hybrid.htm"
-  ],
-  "missing": [
-   "motion_chart"
-  ],
-  "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).",
-  "status": "current"
- },
- {
-  "manufacturer": "Brunswick",
-  "parent_company": "Brunswick",
   "name": "Combat Solid",
   "product_line": "Pro",
   "performance_tier": "high",
@@ -3089,5 +3034,61 @@
   ],
   "notes": "Manufacturer product page returned HTTP 500 when fetched (2026-10-21); fields taken from the manufacturer current-ball listing tile/page metadata and bowling.com. performance_tier mapped from manufacturer level \"Polyester\". factory_finish from bowling.com. cover_type polyester per manufacturer listing level \"Polyester\"; bowling.com lists coverstock as \"Plastic\". recommended_oil from bowling.com (manufacturer page does not state it).",
   "status": "current"
+ },
+ {
+  "manufacturer": "Brunswick",
+  "parent_company": "Brunswick",
+  "name": "Combat Hybrid",
+  "product_line": "Pro",
+  "performance_tier": "high",
+  "release_date": "2026-02",
+  "colors": "Black / Purple / Green / Lime",
+  "coverstock_name": "Alpha Premier Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Rampart",
+  "core_type": "asymmetric",
+  "rg_15": 2.502,
+  "diff_15": 0.051,
+  "int_diff_15": 0.019,
+  "factory_finish": "500, 2000 Siaair Micro Pad",
+  "recommended_oil": "Heavy Oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Traction",
+   "reaction_shape_strength": 94,
+   "reaction_shape_strength_scale": "1-100 (higher = stronger reaction shape)",
+   "system": "Brunswick Performance Index (level > reaction shape > strength)"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/brunswick-combat-hybrid.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Medium",
+   "reaction_label": "Skid/Flip",
+   "fcc": null
+  },
+  "motion_chart": null,
+  "reaction_description": "Strong asymmetric hybrid that grabs in the midlane on oil and continues predictably through the pins.",
+  "image_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/bowler_products/Products/Balls/Pro/Combat_Hybrid_1600x1600.png",
+  "image_source": "manufacturer",
+  "product_url": "https://brunswickbowling.com/products/balls/current/combat-hybrid",
+  "spec_source_urls": [
+   "https://brunswickbowling.com/products/balls/current/combat-hybrid",
+   "https://www.bowling.com/products/brunswick-combat-hybrid.htm"
+  ],
+  "missing": [
+   "motion_chart"
+  ],
+  "notes": "performance_tier mapped from manufacturer level \"Pro\". int_diff_15 = manufacturer \"ASY\" value (15 lb). recommended_oil from bowling.com (manufacturer page does not state it).; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
  }
 ]
