@@ -335,7 +335,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/black-pearl-urethane",
    "https://www.bowwwl.com/bowling-ball-database/hammer/black-pearl-urethane",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-black-pearl-urethane.htm"
   ],
   "missing": [
@@ -348,62 +348,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14, Finish- 10, Core- 2, Cover- 2",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Black Widow 2.0 Hybrid",
-  "product_line": "Black Widow",
-  "performance_tier": "upper_mid",
-  "release_date": "2022-02",
-  "colors": "Red / Black",
-  "coverstock_name": "HK22 - Aggression Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Gas Mask",
-  "core_type": "asymmetric",
-  "rg_15": 2.5,
-  "diff_15": 0.058,
-  "int_diff_15": 0.016,
-  "factory_finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
-  "recommended_oil": "Medium to heavy oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with aggressive backend"
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14, Finish- 10, Core- 2, Cover- 2 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 3,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 1,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with aggressive backend"
-  },
-  "reaction_description": "Hybrid Widow that goes farther down the lane than the Ghost with a considerably sharper breakpoint.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_2_0_Hybrid_1600x1707_website.png?v=1709759850",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/black-widow-2-0-hybrid",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/black-widow-2-0-hybrid",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-20-hybrid",
-   "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published",
   "status": "current"
  },
  {
@@ -504,7 +457,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/black-widow-3-0-dynasty",
    "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-30-dynasty",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-black-widow-3-0-dynasty.htm"
   ],
   "missing": [
@@ -514,7 +467,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-28.5, Finish-8.75, Core-8.75, Cover-11",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-28.5, Finish-8.75, Core-8.75, Cover-11 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 12,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 15,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -560,7 +521,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/black-widow-mania",
    "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-mania",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-black-widow-mania.htm"
   ],
   "missing": [
@@ -570,7 +531,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-27, Finish-7.75, Core-8.75, Cover-10.5",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-27, Finish-7.75, Core-8.75, Cover-10.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 9,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 17,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -616,7 +585,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/black-widow-spare-plus",
    "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-spare-plus",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357"
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   ],
   "missing": [
    "product_line",
@@ -630,62 +599,15 @@
    "retailer_ratings.reaction_label",
    "retailer_ratings.source_url"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com has only the older discontinued Black Widow Spare (Orange/Black Pearl, different specs) - not used; no bowling.com page found for Spare+; Hammer performance category \"Spare\"",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Black Widow Tour V1",
-  "product_line": "Black Widow",
-  "performance_tier": "upper_mid",
-  "release_date": "2025-09",
-  "colors": "Black / Blue / Purple",
-  "coverstock_name": "HK22 - Aggression Hybrid",
-  "cover_type": "hybrid",
-  "core_name": "Gas Mask Low Diff",
-  "core_type": "asymmetric",
-  "rg_15": 2.5,
-  "diff_15": 0.034,
-  "int_diff_15": 0.016,
-  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with continuous backend"
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 1 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com has only the older discontinued Black Widow Spare (Orange/Black Pearl, different specs) - not used; no bowling.com page found for Spare+; Hammer performance category \"Spare\" Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 1,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 1,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "Medium-High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with continuous backend"
-  },
-  "reaction_description": "Lower-differential Gas Mask core for a more controlled Widow motion with length and a continuous backend.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_Tour_V1_1600x1707_website.png?v=1754663967",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/black-widow-tour-v1",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/black-widow-tour-v1",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-tour-v1",
-   "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75",
   "status": "current"
  },
  {
@@ -787,7 +709,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/blacklist",
    "https://www.bowwwl.com/bowling-ball-database/hammer/blacklist",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-blacklist.htm"
   ],
   "missing": [
@@ -798,63 +720,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-24.75, Finish-7.75, Core-6.5, Cover-10.5; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release)",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Bubblegum Vibe",
-  "product_line": "Vibe",
-  "performance_tier": "mid",
-  "release_date": "2025-07",
-  "colors": "Hot Pink",
-  "coverstock_name": "HK22 - CT Max Pearl",
-  "cover_type": "pearl",
-  "core_name": "Vibe",
-  "core_type": "symmetric",
-  "rg_15": 2.51,
-  "diff_15": 0.042,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 2000 Siaair / Factory Compound",
-  "recommended_oil": "Light to medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Skid / Flip"
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 9 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-24.75, Finish-7.75, Core-6.5, Cover-10.5; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 9,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 18,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-bubblegum-vibe.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "Medium",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Long",
-   "reaction_label": "Skid/Flip"
-  },
-  "reaction_description": "Effortless front-end length with a flippy, angular backend for lighter oil.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Bubblegum_VIBE_1600x1707_website.png?v=1749480405",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/bubblegum-vibe",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/bubblegum-vibe",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/bubblegum-vibe",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
-   "https://www.bowling.com/products/hammer-bubblegum-vibe.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75",
   "status": "current"
  },
  {
@@ -900,7 +774,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/deep-ocean-vibe",
    "https://www.bowwwl.com/bowling-ball-database/hammer/deep-ocean-vibe",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-deep-ocean-vibe.htm"
   ],
   "missing": [
@@ -912,7 +786,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20, Finish-7.5, Core-6.5, Cover-6",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20, Finish-7.5, Core-6.5, Cover-6 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 5,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 14,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1019,7 +901,7 @@
   "product_url": "https://hammerbowling.com/products/fallout",
   "spec_source_urls": [
    "https://hammerbowling.com/products/fallout",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-fallout.htm"
   ],
   "missing": [
@@ -1031,7 +913,15 @@
    "retailer_ratings.hook_potential_label",
    "retailer_ratings.length"
   ],
-  "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 10 (scale 1 light oil-16 heavy oil) x shape 10 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-28.25, Finish-9, Core-7.25, Cover-12",
+  "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 10 (scale 1 light oil-16 heavy oil) x shape 10 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-28.25, Finish-9, Core-7.25, Cover-12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 10,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 10,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1077,7 +967,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/full-effect",
    "https://www.bowwwl.com/bowling-ball-database/hammer/full-effect",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-full-effect.htm"
   ],
   "missing": [
@@ -1087,62 +977,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 28.5, Finish- 7.75, Core- 9, Cover- 11.75",
-  "status": "current"
- },
- {
-  "manufacturer": "Hammer",
-  "parent_company": "Brunswick",
-  "name": "Hammerhead Pearl",
-  "product_line": "Hammerhead",
-  "performance_tier": "mid",
-  "release_date": "2026-01",
-  "colors": "Onyx / Silver / Yellow",
-  "coverstock_name": "HK22 - Aggression Pearl",
-  "cover_type": "pearl",
-  "core_name": "Spheroid",
-  "core_type": "symmetric",
-  "rg_15": 2.481,
-  "diff_15": 0.048,
-  "int_diff_15": null,
-  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
-  "recommended_oil": "Medium oil",
-  "mfr_ratings": {
-   "hook": null,
-   "hook_scale": null,
-   "length": null,
-   "length_scale": null,
-   "backend": null,
-   "backend_scale": null,
-   "reaction_shape": "Length with aggressive backend"
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 17 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 28.5, Finish- 7.75, Core- 9, Cover- 11.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 12,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 17,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
   },
-  "retailer_ratings": {
-   "source_url": "https://www.bowling.com/products/hammer-hammerhead-pearl.htm",
-   "hook_potential": null,
-   "hook_potential_scale": null,
-   "hook_potential_label": "High",
-   "length": null,
-   "length_scale": null,
-   "length_label": "Late",
-   "reaction_label": "Length with aggressive backend"
-  },
-  "reaction_description": "Pearl benchmark for medium to broken-down lanes with an explosive backend.",
-  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Hammerhead_Pearl_1600x1600_71c42bf4-c9b0-40ec-bfec-3c33d60afe24.png?v=1765292164",
-  "image_source": "manufacturer",
-  "product_url": "https://hammerbowling.com/products/hammerhead-pearl",
-  "spec_source_urls": [
-   "https://hammerbowling.com/products/hammerhead-pearl",
-   "https://www.bowwwl.com/bowling-ball-database/hammer/hammerhead-pearl",
-   "https://www.bowling.com/products/hammer-hammerhead-pearl.htm"
-  ],
-  "missing": [
-   "mfr_ratings.hook",
-   "mfr_ratings.length",
-   "mfr_ratings.backend",
-   "retailer_ratings.hook_potential",
-   "retailer_ratings.length"
-  ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75",
   "status": "current"
  },
  {
@@ -1188,7 +1031,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/nu-2-0",
    "https://www.bowwwl.com/bowling-ball-database/hammer/nu-20",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-nu-2-0.htm"
   ],
   "missing": [
@@ -1200,7 +1043,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 6 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 17.25, Finish- 9, Core- 3.75, Cover- 4.5; Hammer cover type \"Not Urethane\" (NU Active reactive cover meant to mimic urethane) mapped to other",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 5 (scale 1 light oil-16 heavy oil) x shape 6 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 17.25, Finish- 9, Core- 3.75, Cover- 4.5; Hammer cover type \"Not Urethane\" (NU Active reactive cover meant to mimic urethane) mapped to other Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 5,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 6,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1245,7 +1096,7 @@
   "product_url": "https://hammerbowling.com/products/purple-pearl-urethane",
   "spec_source_urls": [
    "https://hammerbowling.com/products/purple-pearl-urethane",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-purple-pearl-urethane.htm"
   ],
   "missing": [
@@ -1258,7 +1109,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 7 (scale 1 light oil-16 heavy oil) x shape 2 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14.5, Finish- 9, Core- 2, Cover- 3.5",
+  "notes": "Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 7 (scale 1 light oil-16 heavy oil) x shape 2 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 14.5, Finish- 9, Core- 2, Cover- 3.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 7,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 2,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1304,7 +1163,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/purple-pearl-urethane-78d",
    "https://www.bowwwl.com/bowling-ball-database/hammer/purple-pearl-urethane-78d",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-purple-pearl-urethane-78d.htm"
   ],
   "missing": [
@@ -1317,7 +1176,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 6 (scale 1 light oil-16 heavy oil) x shape 3 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 15, Finish- 10, Core- 3, Cover- 2",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 6 (scale 1 light oil-16 heavy oil) x shape 3 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total- 15, Finish- 10, Core- 3, Cover- 2 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 6,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 3,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1363,7 +1230,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/raw-hammer-black-grey",
    "https://www.bowwwl.com/bowling-ball-database/hammer/raw-hammer-blackgrey",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-raw-solid-black-grey.htm"
   ],
   "missing": [
@@ -1375,7 +1242,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 9 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-27.75, Finish-8.5, Core-5.25, Cover-9; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 3 (scale 1 light oil-16 heavy oil) x shape 9 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-27.75, Finish-8.5, Core-5.25, Cover-9; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 3,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 9,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1592,7 +1467,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/raw-hammer-red-white-purple",
    "https://www.bowwwl.com/bowling-ball-database/hammer/raw-hammer-redwhitepurple",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-raw-pearl-red-white-purple.htm"
   ],
   "missing": [
@@ -1604,7 +1479,15 @@
    "retailer_ratings.length",
    "retailer_ratings.length_label"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 1 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com page shows no Hook Potential/Length rating; bowling.com lists FCC Rating: Total-20.75, Finish-7, Core-5.25, Cover-8.5; Hammer performance category is \"Lower Mid\" (mapped to entry); Raw Hammer colorways share the same core/RG/diff; each colorway is a separate Hammer listing with its own cover/finish Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 1,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 14,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1707,7 +1590,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/reckoning",
    "https://www.bowwwl.com/bowling-ball-database/hammer/reckoning",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-reckoning.htm"
   ],
   "missing": [
@@ -1718,7 +1601,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 12 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30.5, Finish- 9.5, Core- 9, Cover- 12; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release)",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 12 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30.5, Finish- 9.5, Core- 9, Cover- 12; Listed on hammerbowling.com as of 2026-10-21 with a future release date of November 19, 2026 (pre-release) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 16,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 12,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1764,7 +1655,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/spawn",
    "https://www.bowwwl.com/bowling-ball-database/hammer/spawn",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-spawn.htm"
   ],
   "missing": [
@@ -1775,7 +1666,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30, Finish- 9.5, Core- 8.5, Cover- 12",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 30, Finish- 9.5, Core- 8.5, Cover- 12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 14,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 14,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1883,7 +1782,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/zero-mercy-hybrid",
    "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-hybrid",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-zero-mercy-hybrid.htm"
   ],
   "missing": [
@@ -1893,7 +1792,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 16 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 7.75, Core- 8.25, Cover- 11.75",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 16 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 7.75, Core- 8.25, Cover- 11.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 14,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 16,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1939,7 +1846,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/zero-mercy-pearl",
    "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-pearl",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-zero-mercy-pearl.htm"
   ],
   "missing": [
@@ -1949,7 +1856,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.5, Finish- 7.75, Core- 8.25, Cover- 11.5",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 14 (scale 1 light oil-16 heavy oil) x shape 18 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.5, Finish- 7.75, Core- 8.25, Cover- 11.5 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 14,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 18,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -1995,7 +1910,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/zero-mercy-solid",
    "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-solid",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-zero-mercy-solid.htm"
   ],
   "missing": [
@@ -2005,7 +1920,15 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 29.5, Finish- 9.25, Core- 8.25, Cover- 12",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 16 (scale 1 light oil-16 heavy oil) x shape 14 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 29.5, Finish- 9.25, Core- 8.25, Cover- 12 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 16,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 14,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
  },
  {
@@ -2051,7 +1974,7 @@
   "spec_source_urls": [
    "https://hammerbowling.com/products/zero-mercy-tour",
    "https://www.bowwwl.com/bowling-ball-database/hammer/zero-mercy-tour",
-   "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Ball_Motion_Comparison_Chart_Poster_Oct-Nov_0826-11.pdf?v=1789749357",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
    "https://www.bowling.com/products/hammer-zero-mercy-tour.htm"
   ],
   "missing": [
@@ -2061,7 +1984,248 @@
    "retailer_ratings.hook_potential",
    "retailer_ratings.length"
   ],
-  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 11 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 9.5, Core- 7, Cover- 10.75; Hammer text ties it to both the Zero Mercy line (cover) and the Obsession/Envy Tour series (core)",
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 12 (scale 1 light oil-16 heavy oil) x shape 11 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total- 27.75, Finish- 9.5, Core- 7, Cover- 10.75; Hammer text ties it to both the Zero Mercy line (cover) and the Obsession/Envy Tour series (core) Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.",
+  "motion_chart": {
+   "oil": 12,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 11,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
   "status": "current"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Black Widow 2.0 Hybrid",
+  "product_line": "Black Widow",
+  "performance_tier": "upper_mid",
+  "release_date": "2022-02",
+  "colors": "Red / Black",
+  "coverstock_name": "HK22 - Aggression Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Gas Mask",
+  "core_type": "asymmetric",
+  "rg_15": 2.5,
+  "diff_15": 0.058,
+  "int_diff_15": 0.016,
+  "factory_finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
+  "recommended_oil": "Medium to heavy oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with aggressive backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with aggressive backend"
+  },
+  "reaction_description": "Hybrid Widow that goes farther down the lane than the Ghost with a considerably sharper breakpoint.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_2_0_Hybrid_1600x1707_website.png?v=1709759850",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/black-widow-2-0-hybrid",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/black-widow-2-0-hybrid",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-20-hybrid",
+   "https://www.bowling.com/products/hammer-black-widow-2-0-hybrid.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-26.25, Finish-7.75, Core-8.75, Cover-9.75; Hammer page states RELEASE DATE February 23, 2022, but the product listing was first published 2023-01-24; value recorded as published; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Black Widow Tour V1",
+  "product_line": "Black Widow",
+  "performance_tier": "upper_mid",
+  "release_date": "2025-09",
+  "colors": "Black / Blue / Purple",
+  "coverstock_name": "HK22 - Aggression Hybrid",
+  "cover_type": "hybrid",
+  "core_name": "Gas Mask Low Diff",
+  "core_type": "asymmetric",
+  "rg_15": 2.5,
+  "diff_15": 0.034,
+  "int_diff_15": 0.016,
+  "factory_finish": "500, 1000, 3000 Siaair Micro Pad",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with continuous backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium-High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with continuous backend"
+  },
+  "reaction_description": "Lower-differential Gas Mask core for a more controlled Widow motion with length and a continuous backend.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Black_Widow_Tour_V1_1600x1707_website.png?v=1754663967",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/black-widow-tour-v1",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/black-widow-tour-v1",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/black-widow-tour-v1",
+   "https://www.bowling.com/products/hammer-black-widow-tour-v1.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total-24.5, Finish-8.5, Core-6.25, Cover-9.75; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Bubblegum Vibe",
+  "product_line": "Vibe",
+  "performance_tier": "mid",
+  "release_date": "2025-07",
+  "colors": "Hot Pink",
+  "coverstock_name": "HK22 - CT Max Pearl",
+  "cover_type": "pearl",
+  "core_name": "Vibe",
+  "core_type": "symmetric",
+  "rg_15": 2.51,
+  "diff_15": 0.042,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 2000 Siaair / Factory Compound",
+  "recommended_oil": "Light to medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Skid / Flip"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-bubblegum-vibe.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "Medium",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Long",
+   "reaction_label": "Skid/Flip"
+  },
+  "reaction_description": "Effortless front-end length with a flippy, angular backend for lighter oil.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Bubblegum_VIBE_1600x1707_website.png?v=1749480405",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/bubblegum-vibe",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/bubblegum-vibe",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/bubblegum-vibe",
+   "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf",
+   "https://www.bowling.com/products/hammer-bubblegum-vibe.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); Brunswick Ball Motion Comparison Chart (Oct-Nov 2026, linked from Hammer product pages) plots this ball at oil 4 (scale 1 light oil-16 heavy oil) x shape 15 (scale 1 smooth-18 angular); not a hook/length rating, so mfr_ratings.hook/length left null; bowling.com lists FCC Rating: Total-19.75, Finish-7.5, Core-6.5, Cover-5.75 Re-read on the December 2026 Ball Motion Comparison Chart (Form #1126-01) on 2026-12-06: same position.; not in the manufacturer's current lineup as of 2026-12-27",
+  "motion_chart": {
+   "oil": 4,
+   "oil_scale": "1 light - 16 heavy",
+   "shape": 15,
+   "shape_scale": "1 smooth - 18 angular",
+   "source": "Brunswick Ball Motion Comparison Chart",
+   "source_url": "https://brunswickbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Posters/Ball_Motion_Comparison_Chart_Poster_December_1126-01.pdf"
+  },
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
+ },
+ {
+  "manufacturer": "Hammer",
+  "parent_company": "Brunswick",
+  "name": "Hammerhead Pearl",
+  "product_line": "Hammerhead",
+  "performance_tier": "mid",
+  "release_date": "2026-01",
+  "colors": "Onyx / Silver / Yellow",
+  "coverstock_name": "HK22 - Aggression Pearl",
+  "cover_type": "pearl",
+  "core_name": "Spheroid",
+  "core_type": "symmetric",
+  "rg_15": 2.481,
+  "diff_15": 0.048,
+  "int_diff_15": null,
+  "factory_finish": "500, 1000, 1500 Siaair / Factory Compound",
+  "recommended_oil": "Medium oil",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": null,
+   "length_scale": null,
+   "backend": null,
+   "backend_scale": null,
+   "reaction_shape": "Length with aggressive backend"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/hammer-hammerhead-pearl.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": "High",
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Length with aggressive backend"
+  },
+  "reaction_description": "Pearl benchmark for medium to broken-down lanes with an explosive backend.",
+  "image_url": "https://cdn.shopify.com/s/files/1/0030/3330/1104/files/Hammerhead_Pearl_1600x1600_71c42bf4-c9b0-40ec-bfec-3c33d60afe24.png?v=1765292164",
+  "image_source": "manufacturer",
+  "product_url": "https://hammerbowling.com/products/hammerhead-pearl",
+  "spec_source_urls": [
+   "https://hammerbowling.com/products/hammerhead-pearl",
+   "https://www.bowwwl.com/bowling-ball-database/hammer/hammerhead-pearl",
+   "https://www.bowling.com/products/hammer-hammerhead-pearl.htm"
+  ],
+  "missing": [
+   "mfr_ratings.hook",
+   "mfr_ratings.length",
+   "mfr_ratings.backend",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.length"
+  ],
+  "notes": "core_type from bowwwl.com database (not stated on Hammer page); bowling.com lists FCC Rating: Total- 25.5, Finish- 7.75, Core- 8, Cover- 9.75; not in the manufacturer's current lineup as of 2026-12-27",
+  "status": "discontinued",
+  "discontinued_on": "2026-12-27"
  }
 ]

@@ -108,6 +108,61 @@
  {
   "manufacturer": "Roto Grip",
   "parent_company": "Storm Products",
+  "name": "Gremlin STP",
+  "product_line": "HP3",
+  "performance_tier": "upper_mid",
+  "release_date": "2027-01",
+  "colors": "Shadow/Teal/Platinum",
+  "coverstock_name": "V-R2 Pearl Reactive",
+  "cover_type": "pearl",
+  "core_name": "Rondure MaxD Core",
+  "core_type": "asymmetric",
+  "rg_15": 2.5,
+  "diff_15": 0.058,
+  "int_diff_15": 0.01,
+  "factory_finish": "Power Edge",
+  "recommended_oil": "Medium to Medium/Heavy",
+  "mfr_ratings": {
+   "hook": null,
+   "hook_scale": null,
+   "length": "8-10",
+   "length_scale": "Storm 'Hook Length' slider segment(s), 1-11 (1=Early, 11=Late)",
+   "backend": "8-10",
+   "backend_scale": "Storm 'Ball Shape' slider segment(s), 1-11 (1=Smooth, 11=Angular)",
+   "reaction_shape": "Angular"
+  },
+  "retailer_ratings": {
+   "source_url": "https://www.bowling.com/products/roto-grip-gremlin-stp.htm",
+   "hook_potential": null,
+   "hook_potential_scale": null,
+   "hook_potential_label": null,
+   "length": null,
+   "length_scale": null,
+   "length_label": "Late",
+   "reaction_label": "Angular"
+  },
+  "reaction_description": "Polished pearl asymmetric that clears the front, saves energy and makes a quick, angular move downlane.",
+  "image_url": "https://assets.1.commercebuild.com/d186dcd2044cf54d8e48876defef4907/contents/BBMRGJ/BBMRGJ.png",
+  "image_source": "manufacturer",
+  "product_url": "https://www.stormbowling.com/roto-grip-gremlin-stp-bowling-ball",
+  "spec_source_urls": [
+   "https://www.stormbowling.com/roto-grip-gremlin-stp-bowling-ball",
+   "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Roto_Grip/Gremlin_STP/TECH%20DOC_GREMLIN-STP.pdf",
+   "https://www.bowling.com/products/roto-grip-gremlin-stp.htm"
+  ],
+  "motion_chart": null,
+  "missing": [
+   "mfr_ratings.hook",
+   "retailer_ratings.hook_potential",
+   "retailer_ratings.hook_potential_label",
+   "retailer_ratings.length"
+  ],
+  "notes": "performance_tier from bowling.com category 'Upper Mid-Performance Balls'; manufacturer line code HP3. Storm page spec block shows the 16 lb ball (RG 2.5, diff 0.056); 15 lb values (2.50 / .058 / PSA .010) from the Roto Grip tech sheet, matching the page's headline specs and bowling.com's 15 lb figures. int_diff_15 is Storm's 15 lb 'PSA'. Same cover family and core as Gremlin, with the next-generation V-R2 cover. Factory finish: tech sheet, page text and bowling.com say Power Edge; the page's spec block says '2000 Grit', so the tech sheet value is used. Storm ball profile: Responsive Asymmetrical; flare potential High; durometer 73-75. mfr_ratings are the Hook Length and Ball Shape slider segments embedded in the stormbowling.com product page (labels 'Mid-lane-Late' and 'Angular'). Release date 01/15/27 per Storm page.",
+  "status": "current"
+ },
+ {
+  "manufacturer": "Roto Grip",
+  "parent_company": "Storm Products",
   "name": "Gremlin Tour-X",
   "product_line": "HP3",
   "performance_tier": "upper_mid",
